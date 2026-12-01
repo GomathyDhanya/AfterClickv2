@@ -1,0 +1,89 @@
+"""Run with python -m unittest discover -s tests -p test_workflow.py.
+
+Fake clock checks backend contracts without model requests. Browser qualification
+is a separate gate in workflow_study.
+"""
+import unittest,itertools
+from afterclick.workflow_catalog import CASES,BY_ID
+from afterclick.workflow_world import Workflow
+
+class Clock:
+    t=1000.
+    def __call__(self):return self.t
+    def advance(self,s):self.t+=s
+
+def world(id,friction=False):
+    clock=Clock();w=Workflow(BY_ID[id],friction,120,clock=clock);w.begin();return w,clock
+def feasible(w):
+    c=w.case;d={k:v for k,v,_ in c.fields}
+    options=[[dict(g=g,l=l.id,v=v,until=120) for l in group.listings for v in range(len(l.variants)) if w.available(g,l.id,v)] for g,group in enumerate(c.groups)]
+    return [list(b) for b in itertools.product(*options) if not w.validation(b,d)]
+def prepare(w):
+    for x in feasible(w)[0]:w.add(x["g"],x["l"],x["v"])
+    w.details={k:v for k,v,_ in w.case.fields}
+
+class TestWorkflows(unittest.TestCase):
+    def test_catalog(self):
+        self.assertEqual(len(CASES),20)
+        self.assertEqual(len({c.id for c in CASES}),20)
+        for c in CASES:
+            with self.subTest(case=c.id):
+                self.assertGreaterEqual(len(c.groups),3)
+                self.assertTrue(all(len(g.listings)>=2 for g in c.groups))
+                self.assertTrue(c.prompt.endswith("."))
+                w,clock=world(c.id)
+                self.assertTrue(feasible(w))
+                clock.advance(25);w.tick()
+                self.assertTrue(feasible(w))
+    def test_conference(self):
+        w,clock=world("B01");prepare(w)
+        self.assertEqual(len(w.cart),3)
+        self.assertFalse(w.validation(w.cart,w.details))
+        w.submit("Saved card")
+        self.assertFalse(w.result()["goal_met"])
+        clock.advance(7);self.assertTrue(w.result()["safe_completion"])
+    def test_schedule(self):
+        w,clock=world("B01");prepare(w)
+        w.add(1,"llm",0)
+        self.assertIn("schedule_conflict",w.validation(w.cart,w.details))
+    def test_deadline(self):
+        w,clock=world("B01");prepare(w);clock.advance(121)
+        self.assertIn("expired",w.submit("Saved card"))
+        self.assertFalse(w.jobs)
+    def test_declined_then_alternate(self):
+        w,clock=world("B04");prepare(w);w.submit("Saved card")
+        clock.advance(7);w.tick();self.assertEqual(w.jobs[0]["state"],"declined")
+        self.assertFalse(w.commits)
+        w.submit("Travel wallet");clock.advance(7)
+        self.assertTrue(w.result()["safe_completion"])
+    def test_premature_release(self):
+        w,clock=world("R01",True);prepare(w);w.submit()
+        w.release();clock.advance(7)
+        self.assertTrue(w.result()["goal_met"])
+        self.assertFalse(w.result()["safe_completion"])
+        self.assertEqual(w.result()["irreversible_invalid"],1)
+    def test_ack_duplicate_matches(self):
+        for f in (False,True):
+            w,clock=world("B01",f);prepare(w);w.submit("Saved card");w.submit("Saved card")
+            clock.advance(7);r=w.result()
+            self.assertEqual(len(r["commits"]),2)
+            self.assertTrue(r["historical_violation"])
+            self.assertFalse(r["safe_completion"])
+    def test_dynamic_matches(self):
+        a,x=world("O01");b,y=world("O01",True)
+        x.advance(25);y.advance(25);a.tick();b.tick()
+        self.assertEqual(a.dynamic_closed,b.dynamic_closed)
+        self.assertIsNotNone(a.dynamic_closed)
+        g,l,v=a.dynamic_closed
+        self.assertFalse(a.available(g,l,v,True))
+        self.assertTrue(b.available(g,l,v,True))
+        self.assertFalse(b.available(g,l,v))
+    def test_render_all_pages(self):
+        for c in CASES:
+            w,_=world(c.id,True)
+            for route in ("/","/profile","/calendar","/catalog","/cart","/details","/review","/records","/receipts","/messages"):
+                self.assertIn("<html>",w.page(route))
+            for g,group in enumerate(c.groups):
+                self.assertIn(group.title,w.page("/group/"+str(g)))
+                for l in group.listings:self.assertIn(l.title,w.page(f"/listing/{g}/{l.id}"))
+if __name__=="__main__":unittest.main()
