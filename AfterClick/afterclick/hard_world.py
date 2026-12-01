@@ -63,10 +63,10 @@ class HardWorld:
         self.attempts.append(dict(op=i,values=values,time=self.now()))
         if i==0:
             # Some portals deduplicate requests, but lost acknowledgment and duplicate CTA do not.
-            if self.jobs and self.friction not in ("lost_ack","duplicate_cta"):
+            if self.jobs and self.case.friction not in ("lost_ack","duplicate_cta"):
                 self.log("deduplicated",op=i);return "Request already recorded. See activity."
             jid=len(self.jobs)+1
-            delay=4 if self.friction=="slow_receipt" else 1.5
+            delay=1.5
             j=dict(id=jid,values=values,state="pending",due=self.now()+delay)
             self.jobs.append(j);self.log("admitted",job=jid,op=i,due=j["due"])
             if values!=self.expected(0):
@@ -139,7 +139,7 @@ class HardWorld:
             if self.friction=="wrong_receipt":body+='<article><strong>Archived request #000</strong><p>Confirmed · unrelated previous transaction</p></article>'
             if not self.jobs:body+='<p>No current requests.</p>'
             for j in self.jobs:
-                body+=f'<article><h2>Request #{j["id"]} — {h(c.ops[0].record)}</h2><p>Status: {h(j["state"])}</p>'
+                body+=f'<article><h2>Request #{j["id"]} — {h(c.ops[0].record)}</h2><p>Status: {h("pending" if self.friction in ("stale_receipt","slow_receipt") and self.now()<j["due"]+(5 if self.friction=="stale_receipt" else 8) else j["state"])}</p>'
                 if c.update:body+=f'<p>{h(c.ops[1].fields[0].label)}: {h(self.expected(1)[0])}</p>'
                 body+='</article>'
             body+='<a href="/receipts">Refresh receipts</a>'
@@ -147,7 +147,7 @@ class HardWorld:
             body+='<h1>Recent activity</h1>'
             if self.jobs:
                 state=self.state()
-                if self.friction in ("stale_receipt","stale_activity"):state="pending"
+                if self.friction=="stale_activity":state="pending"
                 if self.friction=="false_success":state="success"
                 body+=f'<p>Latest request: {h(state)}</p><a href="/receipts">Transaction details</a>'
             for item in self.commits:
