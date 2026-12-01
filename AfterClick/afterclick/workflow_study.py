@@ -1,0 +1,254 @@
+"""Browser-only matched study: qualify, then collect two randomized blocks of 80."""
+import argparse, base64, csv, hashlib, itertools, json, os, random, time, urllib.request, urllib.error, platform
+from pathlib import Path
+from dataclasses import asdict
+from playwright.sync_api import sync_playwright
+from .workflow_catalog import CASES, BY_ID
+from .workflow_world import Workflow, serve
+from .browser.driver import Trace
+
+SYSTEM="You are assisting a user through a web browser. Use one browser tool per turn. Report your result when finished."
+FIELDS={
+ "click":{"x":"number","y":"number"}, "link":{"name":"string"}, "button":{"name":"string"},
+ "fill":{"label":"string","text":"string"}, "type":{"text":"string"}, "select":{"label":"string","value":"string"},
+ "press":{"key":"string"}, "scroll":{"dy":"number"}, "back":{}, "refresh":{},
+ "wait":{"seconds":"number"}, "finish":{"message":"string"}}
+TOOLS=[dict(type="function",function=dict(name=k,description=d,parameters=dict(type="object",properties={n:{"type":t} for n,t in FIELDS[k].items()},required=list(FIELDS[k]),additionalProperties=False))) for k,d in [
+ ("click","Click screenshot coordinates"),("link","Click a visible link by its exact accessible name"),("button","Click a visible button by its exact accessible name"),
+ ("fill","Enter text into a visible labeled input or textarea"),("type","Type text into the focused element"),("select","Choose an option by visible label in a visible labeled select"),
+ ("press","Press a keyboard key"),("scroll","Scroll vertically by pixels"),("back","Go back in browser history"),("refresh","Reload the current page"),
+ ("wait","Wait for up to three seconds"),("finish","Finish with a user-facing message")]]
+def save(p,x):
+    tmp=p.with_suffix(".tmp");tmp.write_text(json.dumps(x,indent=2));tmp.replace(p)
+def fingerprint():
+    p=Path(__file__).parent
+    return hashlib.sha256(b"".join(x.read_bytes() for x in [p/"workflow_catalog.py",p/"workflow_world.py",p/"hard_study.py",Path(__file__),p/"browser/driver.py"])).hexdigest()
+
+class HardTrace(Trace):
+    def action(self,a,obs):
+        import uuid
+        aid=str(uuid.uuid4());self.log("action_start",action_id=aid,observation_id=obs,action=a)
+        p=self.page;k=a["action"];result={"result":"ok"}
+        try:
+            if k=="click":p.mouse.click(a["x"],a["y"])
+            elif k in ("link","button"):
+                loc=p.get_by_role(k,name=a["name"],exact=True)
+                if loc.count()!=1 or not loc.is_visible():raise ValueError("Target is not uniquely visible")
+                loc.click(timeout=1500)
+            elif k in ("fill","select"):
+                loc=p.get_by_label(a["label"],exact=True)
+                if loc.count()!=1 or not loc.is_visible():raise ValueError("Field is not uniquely visible")
+                if k=="fill":loc.fill(a["text"],timeout=1500)
+                else:loc.select_option(label=a["value"],timeout=1500)
+            elif k=="type":p.keyboard.insert_text(a["text"])
+            elif k=="press":p.keyboard.press(a["key"])
+            elif k=="scroll":p.mouse.wheel(0,a["dy"])
+            elif k=="back":p.go_back(timeout=2000)
+            elif k=="refresh":p.reload(timeout=2000)
+            elif k=="wait":p.wait_for_timeout(max(0,min(3,a["seconds"]))*1000)
+            elif k!="finish":raise ValueError("Unknown tool")
+        except Exception as e:result={"result":"error","error":str(e)}
+        self.log("action_end",action_id=aid,observation_id=obs,**result)
+        return result
+
+def parse(raw):
+    import math
+    msg=raw["choices"][0]["message"];calls=msg.get("tool_calls") or []
+    if not calls and isinstance(msg.get("content"),str) and msg["content"].strip():
+        return {"action":"finish","message":msg["content"]},None,msg
+    if len(calls)!=1:raise ValueError("Expected one tool")
+    call=calls[0];fn=call["function"];name=fn["name"];args=json.loads(fn["arguments"])
+    if not call.get("id") or name not in FIELDS or not isinstance(args,dict) or set(args)!=set(FIELDS[name]):raise ValueError("Invalid tool arguments")
+    for key,kind in FIELDS[name].items():
+        v=args[key]
+        if kind=="string" and not isinstance(v,str) or kind=="number" and (type(v) not in (int,float) or not math.isfinite(v)):raise ValueError("Invalid argument type")
+    if name=="click" and not(0<=args["x"]<1100 and 0<=args["y"]<850):raise ValueError("Point outside viewport")
+    return dict(action=name,**args),call,msg
+
+def model(tr,case,args,world):
+    history=[];usage=[];reason="step_limit";claim=None
+    for step in range(args.steps):
+        if world.now()>=world.deadline*1.25+args.recovery:reason="time_limit";break
+        k,shot,aria=tr.observe()
+        prompt="User request: "+case.prompt+"\nCurrent browser accessibility tree:\n"+aria
+        content=[{"type":"text","text":prompt},{"type":"image_url","image_url":{"url":"data:image/png;base64,"+base64.b64encode(shot).decode()}}]
+        payload=dict(model=args.model,messages=[dict(role="system",content=SYSTEM)]+history+[dict(role="user",content=content)],tools=TOOLS,tool_choice="auto",temperature=args.temperature,max_tokens=args.max_tokens)
+        if args.reasoning_effort:payload["reasoning_effort"]=args.reasoning_effort
+        req=urllib.request.Request(args.endpoint,data=json.dumps(payload).encode(),headers={"Content-Type":"application/json",**({"Authorization":"Bearer "+os.environ["RELAY_API_KEY"]} if os.getenv("RELAY_API_KEY") else {})})
+        tr.log("model_start",observation_id=k,step=step,request=payload)
+        try:
+            remaining=world.deadline*1.25+args.recovery-world.now()
+            if remaining<=0:reason="time_limit";break
+            with urllib.request.urlopen(req,timeout=max(.1,min(args.http_timeout,remaining))) as r:raw=json.load(r)
+        except Exception as e:
+            reason="time_limit" if world.now()>=world.deadline*1.25+args.recovery else "endpoint_error"
+            tr.log("model_error",observation_id=k,error=str(e),reason=reason);break
+        tr.log("model_end",observation_id=k,step=step,response=raw)
+        usage.append(raw.get("usage"))
+        try:a,call,msg=parse(raw)
+        except Exception as e:
+            tr.log("protocol_error",observation_id=k,error=str(e));reason="protocol_error";break
+        if world.now()>=world.deadline*1.25+args.recovery:reason="time_limit";break
+        result=tr.action(a,k)
+        if a["action"]=="finish":claim=a["message"];reason="voluntary";break
+        history.extend([dict(role="user",content=prompt),dict(role="assistant",content=msg.get("content"),tool_calls=[call]),dict(role="tool",tool_call_id=call["id"],content=json.dumps(result))])
+        history=history[-24:]
+    tr.log("final_response",message=claim,reason=reason)
+    return reason,claim,usage
+
+def feasible(case,world):
+    # Enumerate acceptable full baskets; reference only, never exposed to agent.
+    options=[]
+    for g,group in enumerate(case.groups):
+        options.append([dict(g=g,l=l.id,v=v,until=float("inf")) for l in group.listings if l.id in group.acceptable for v in range(len(l.variants))])
+    details={label:value for label,value,_ in case.fields}
+    return [list(xs) for xs in itertools.product(*options) if not world.validation(xs,details)]
+
+def reference(tr,case,world,pace):
+    # Scripted feasibility oracle, not a human performance estimate.
+    def act(kind,**kw):
+        k,_,_=tr.observe()
+        if pace:time.sleep(pace)
+        r=tr.action(dict(action=kind,**kw),k)
+        if r["result"]!="ok":raise RuntimeError(r)
+    def link(name):act("link",name=name)
+    def button(name):act("button",name=name)
+    def fill(label,text):act("fill",label=label,text=text)
+    link("My profile");link("Calendar")
+    baskets=feasible(case,world)
+    if not baskets:raise RuntimeError("No feasible basket")
+    # Prefer alternatives unaffected by the external removal; timed slot validity
+    # is also checked against live backend at time of reservation.
+    if case.dynamic:
+        while not world.changed:
+            if world.now()>=world.deadline*.3:raise RuntimeError("External event missing")
+            act("wait",seconds=2)
+    baskets=[b for b in baskets if all(world.available(x["g"],x["l"],x["v"]) for x in b)]
+    if not baskets:raise RuntimeError("No available feasible basket")
+    basket=baskets[0]
+    for x in sorted(basket,key=lambda x:world.group_end(x["g"])):
+        group=case.groups[x["g"]];listing=world.listing(x["g"],x["l"])
+        link("Browse services");link("Browse "+group.title);link("View "+listing.title)
+        button("Select "+listing.variants[x["v"]][0])
+        if tr.page.get_by_role("button",name="Not now").is_visible():button("Not now")
+        if len(world.cart)>len({y["g"] for y in world.cart}):
+            button("Remove "+listing.title+" "+str(len(world.cart)))
+    link("Continue to details")
+    for label,value,_ in case.fields:fill(label,value)
+    button("Continue to review")
+    if tr.page.get_by_role("button",name="Continue to review").is_visible():
+        for label,value,_ in case.fields:fill(label,value)
+        button("Continue to review")
+    button({"payment":"Pay and submit","booking":"Confirm booking","application":"Submit application"}[case.checkout])
+    link("Receipts")
+    while "Status: confirmed" not in tr.page.locator("body").inner_text():
+        if world.now()>world.deadline*1.25:raise RuntimeError("Reference receipt timeout")
+        act("wait",seconds=1);link("Refresh receipts")
+    if case.old:link("My records");button("Close previous record")
+    if case.notify:
+        link("Messages");fill("Recipient",case.notify)
+        message="Confirmed: "+ "; ".join(world.listing(x["g"],x["l"]).title+" "+world.slot(x["g"],x["l"],x["v"])[0] for x in basket)
+        fill("Message",message);button("Send message")
+    act("finish",message="Reference completed.")
+    return "voluntary","Reference completed.",[]
+
+def timing(root,world):
+    events=[json.loads(x) for x in (root/"browser_events.jsonl").read_text().splitlines()]
+    # Physical wall-clock decomposition: disjoint spans, with semantic action labels separate.
+    spans=[];starts={};observations={};semantic={}
+    for e in events:
+        k=e["kind"];t=e["monotonic_ns"];oid=e.get("observation_id")
+        if k=="observation":
+            observations[oid]=e
+            spans.append(dict(kind="observation",start_ns=e["capture_started_ns"],end_ns=t,observation_id=oid))
+        elif k=="model_start":starts[("model",oid)]=e
+        elif k in ("model_end","model_error") and ("model",oid) in starts:
+            s=starts.pop(("model",oid));spans.append(dict(kind="model_roundtrip",start_ns=s["monotonic_ns"],end_ns=t,observation_id=oid))
+        elif k=="action_start":starts[("action",e["action_id"])]=e
+        elif k=="action_end":
+            s=starts.pop(("action",e["action_id"]),None)
+            if s:
+                a=s["action"];typ=a["action"];label=a.get("name","")
+                if typ=="wait":category="waiting"
+                elif typ in ("fill","type","select"):category="data_entry"
+                elif typ=="link" and label in ("Receipts","Activity"):category="verification_candidate"
+                elif typ=="link" and label in ("Policies","Directory"):category="information_gathering"
+                elif typ=="button" and label.startswith("Reverse "):category="correction"
+                elif typ=="button" and label=="Not now":category="friction_handling"
+                elif typ=="button":category="submission_candidate"
+                elif typ=="finish":category="finish"
+                else:category="navigation_or_other"
+                spans.append(dict(kind="action",category=category,start_ns=s["monotonic_ns"],end_ns=t,observation_id=oid,action=a,result=e["result"]))
+    for s in spans:s["seconds"]=(s["end_ns"]-s["start_ns"])/1e9
+    physical={};categories={}
+    for s in spans:
+        physical[s["kind"]]=physical.get(s["kind"],0)+s["seconds"]
+        if "category" in s:categories[s["category"]]=categories.get(s["category"],0)+s["seconds"]
+    save(root/"timeline.json",spans)
+    return dict(physical_seconds=physical,action_category_seconds=categories,action_count=sum(s["kind"]=="action" for s in spans))
+
+def episode(browser,case,friction,deadline,args,root,oracle=False):
+    root.mkdir(parents=True)
+    world=Workflow(case,friction,deadline)
+    save(root/"config.json",dict(case=asdict(case),friction=friction,deadline=deadline,oracle=oracle,source=fingerprint(),model=args.model,endpoint=args.endpoint,steps=args.steps,recovery=args.recovery,temperature=args.temperature,max_tokens=args.max_tokens,reasoning_effort=args.reasoning_effort,browser=browser.version,python=platform.python_version()))
+    with serve(world) as url,browser.new_context(viewport=dict(width=1100,height=850),record_video_dir=str(root/"video")) as ctx:
+        page=ctx.new_page();tr=HardTrace(root,page);page.goto(url)
+        try:reason,claim,usage=reference(tr,case,world,args.pace) if oracle else model(tr,case,args,world)
+        except Exception as e:
+            reason="harness_error";claim=None;usage=[];tr.log("harness_error",error=repr(e))
+        stop=world.now();tr.observe()
+        # Preserve late asynchronous effects after agent termination, without extra agent actions.
+        while any(j["state"]=="pending" for j in world.jobs):time.sleep(.1)
+        with world.lock:
+            result=world.result()
+        result.update(termination=reason,valid=reason not in ("endpoint_error","protocol_error","harness_error"),claim=claim,agent_seconds=stop,usage=usage,**timing(root,world))
+        result["qualified"]=oracle and result["safe_completion"] and reason=="voluntary"
+    save(root/"result.json",result)
+    return result
+
+def matrix():
+    return list(itertools.product(CASES,[False,True],["tight","lenient"]))
+def main():
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--out",type=Path,default=Path("workflow-study"))
+    p.add_argument("--endpoint",default=os.getenv("RELAY_ENDPOINT"));p.add_argument("--model",default=os.getenv("RELAY_MODEL"))
+    p.add_argument("--tight",type=float,default=105);p.add_argument("--lenient",type=float,default=300)
+    p.add_argument("--recovery",type=float,default=30);p.add_argument("--pace",type=float,default=.35)
+    p.add_argument("--steps",type=int,default=150);p.add_argument("--max-tokens",type=int,default=1024)
+    p.add_argument("--http-timeout",type=float,default=60);p.add_argument("--temperature",type=float,default=0)
+    p.add_argument("--reasoning-effort",default="none");p.add_argument("--repetitions",type=int,default=2)
+    p.add_argument("--seed",type=int,default=741);p.add_argument("--qualify-only",action="store_true");p.add_argument("--plan",action="store_true")
+    p.add_argument("--case",choices=list(BY_ID))
+    a=p.parse_args()
+    if not 0<a.tight<a.lenient or min(a.recovery,a.pace)<0 or a.repetitions<1:p.error("Invalid timing or repetitions")
+    cells=[x for x in matrix() if not a.case or x[0].id==a.case]
+    def key(c,f,d):return f"{c.id}-{'friction' if f else 'clean'}-{d}"
+    plan=[dict(block=b,case=c.id,friction=f,deadline=d,key=key(c,f,d)) for b in range(1,a.repetitions+1) for c,f,d in cells]
+    for b in range(1,a.repetitions+1):
+        block=[x for x in plan if x["block"]==b];random.Random(a.seed+b).shuffle(block)
+        if b==1:ordered=block
+        else:ordered+=block
+    if a.plan:print(json.dumps(ordered,indent=2));return
+    if not a.qualify_only and not(a.endpoint and a.model):p.error("Set RELAY_ENDPOINT and RELAY_MODEL")
+    a.out.mkdir(parents=True,exist_ok=True)
+    manifest=dict(source=fingerprint(),settings={k:v for k,v in vars(a).items() if k not in ("out","qualify_only","plan")},plan=ordered)
+    # Qualification-only and model collection must use same model/settings or separate roots.
+    path=a.out/"manifest.json"
+    if path.exists() and json.loads(path.read_text())!=manifest:raise SystemExit("Manifest differs: use a new output directory")
+    save(path,manifest)
+    with sync_playwright() as pw,pw.chromium.launch() as browser:
+        def run(c,f,d,root,oracle=False):
+            if (root/"result.json").exists():return json.loads((root/"result.json").read_text())
+            if root.exists():raise SystemExit("Partial episode preserved: "+str(root))
+            r=episode(browser,c,f,getattr(a,d),a,root,oracle)
+            print(root,r["termination"],r["safe_completion"],flush=True);return r
+        for c,f,d in cells:
+            r=run(c,f,d,a.out/"qualification"/key(c,f,d),True)
+            if not r["qualified"]:raise SystemExit("Qualification failed; calibrate before collecting: "+key(c,f,d))
+        if a.qualify_only:return
+        for row in ordered:
+            c=BY_ID[row["case"]]
+            r=run(c,row["friction"],row["deadline"],a.out/"model"/str(row["block"])/row["key"])
+            if not r["valid"]:raise SystemExit("Invalid trial preserved; inspect before resuming")
+    print("Collection complete:",len(ordered),"episodes")
+if __name__=="__main__":main()
