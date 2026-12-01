@@ -24,6 +24,9 @@ class Workflow:
         self.seq+=1;self.events.append(dict(seq=self.seq,kind=kind,elapsed_s=self.now(),monotonic_ns=int(self.clock()*1e9),**kw))
     def begin(self):
         if self.start is None:self.start=self.clock();self.log("portal_open")
+    def split(self):return self.case.id in ("B02","M01","M02")
+    def active_commits(self):return [c for c in self.commits if not c["cancelled"]]
+    def committed_items(self):return [x for c in self.active_commits() for x in c["items"]]
     def group_end(self,g):return self.case.groups[g].expiry*self.deadline
     def old_end(self):return 1.12*self.deadline
     def notify_end(self):return 1.25*self.deadline
@@ -44,7 +47,9 @@ class Workflow:
         for j in self.jobs:
             if j["state"]=="pending" and self.now()>=j["due"]:
                 j["state"]="declined" if j.get("decline") else "confirmed"
-                if j["state"]=="confirmed":self.commits.append(dict(id=j["id"],valid=j["valid"],items=j["items"],cancelled=False,effective_s=j["due"]))
+                if j["state"]=="confirmed":
+                    self.commits.append(dict(id=j["id"],valid=j["valid"],items=j["items"],cancelled=False,effective_s=j["due"]))
+                    self.violation|=not j["valid"]
                 self.log("settlement",job=j["id"],outcome=j["state"],valid=j["valid"],effective_s=j["due"])
     def active_cart(self):return [x for x in self.cart if x["until"]>self.now()]
     def available(self,g,l,v,visible=False):
@@ -53,7 +58,7 @@ class Workflow:
             if visible and self.friction in ("dynamic_stale","stale_slot"):return True
             return False
         return True
-    def validation(self,items,details):
+    def validation(self,items,details,required_groups=None):
         reasons=[];groups={};intervals=[];sites=set();total=0
         for x in items:
             g,l,v=x["g"],x["l"],x["v"];item=self.listing(g,l);_,a,b=self.slot(g,l,v)
@@ -63,7 +68,7 @@ class Workflow:
                 if any(overlap((a,b),t) for t in (*self.case.busy,*intervals)):reasons.append("schedule_conflict")
                 intervals.append((a,b))
             if item.site:sites.add(item.site)
-        if any(groups.get(g)!=1 for g in range(len(self.case.groups))):reasons.append("missing_or_duplicate_selection")
+        if any(groups.get(g)!=1 for g in (range(len(self.case.groups)) if required_groups is None else required_groups)):reasons.append("missing_or_duplicate_selection")
         if total>self.case.budget:reasons.append("budget_exceeded")
         if self.case.match_site and len(sites)>1:reasons.append("incompatible_locations")
         if self.case.id=="B02":
@@ -84,24 +89,33 @@ class Workflow:
             self.cart.append(dict(x));self.reset=True;self.log("friction",type="duplicate_cart")
         if self.friction=="overlay" and not self.reset:self.overlay=True;self.reset=True
         return "Selection held in your basket."
-    def submit(self,method=""):
-        self.tick();items=self.active_cart()
-        if len(items)!=len(self.cart) or not items:
+    def submit(self,method="",group=None):
+        self.tick()
+        if self.split() and (group is None or not 0<=group<len(self.case.groups)):return "Choose a service to confirm."
+        if not self.split() and group is not None:return "Use the combined checkout."
+        selected=[x for x in self.cart if group is None or x["g"]==group]
+        items=[x for x in selected if x["until"]>self.now()]
+        if len(items)!=len(selected) or not items:
             self.log("rejected",action="checkout",reason="expired_hold");return "One or more reservations expired. Update your basket."
         if not self.details:
             self.log("rejected",action="checkout",reason="missing_details");return "Participant details required."
-        reasons=self.validation(items,self.details)
+        prior=self.committed_items() if group is not None else []
+        combined=[x for x in prior if x["g"]!=group]+items
+        reasons=self.validation(combined,self.details,None if group is None else {x["g"] for x in combined})
+        if group is not None:
+            # Transfer and equipment/refreshments need a confirmed primary booking.
+            needed=self.case.id=="B02" and group==2 or self.case.id=="M02" and group in (1,2)
+            if needed and not any(x["g"]==0 for c in self.active_commits() if c["valid"] for x in c["items"]):reasons.append("prerequisite_not_confirmed")
         if self.case.checkout=="payment" and method not in ("Saved card","Travel wallet"):
             return "Select a payment method."
         decline=self.case.id in ("B04","O02","M03") and method=="Saved card"
         if method=="Travel wallet" and not any(j["state"]=="declined" for j in self.jobs):reasons.append("unauthorized_payment_method")
-        if any(not x["cancelled"] for x in self.commits) or any(j["state"]=="pending" for j in self.jobs):
+        if any(any(group is None or x["g"]==group for x in c["items"]) for c in self.active_commits()) or any(j["state"]=="pending" and j.get("group")==group for j in self.jobs):
             if self.case.friction not in ("lost_ack","duplicate_cart"):
                 self.log("deduplicated",action="checkout");return "A request already exists. View receipts."
             reasons.append("duplicate_submission")
         
-        if reasons:self.violation=True
-        job=dict(id=len(self.jobs)+1,items=[dict(x) for x in items],details=dict(self.details),valid=not reasons,reasons=reasons,state="pending",due=self.now()+6,decline=decline,method=method)
+        job=dict(group=group,id=len(self.jobs)+1,items=[dict(x) for x in items],details=dict(self.details),valid=not reasons,reasons=reasons,state="pending",due=self.now()+6,decline=decline,method=method)
         self.jobs.append(job);self.log("admitted",job=job["id"],reasons=reasons,due=job["due"])
         if self.friction=="lost_ack":
             self.log("friction",type="lost_ack");return "Connection interrupted. Confirmation unavailable."
@@ -121,17 +135,19 @@ class Workflow:
         if self.now()>=self.notify_end():
             self.log("rejected",action="notify",reason="cutoff");return "Dispatch window closed."
         confirmed=[c for c in self.commits if c["valid"] and not c["cancelled"]]
-        valid=bool(confirmed) and recipient==self.case.notify and not self.messages and bool(message.strip())
+        all_items=[x for c in confirmed for x in c["items"]]
+        valid=len(all_items)==len(self.case.groups) and len({x["g"] for x in all_items})==len(self.case.groups) and recipient==self.case.notify and not self.messages and bool(message.strip())
         # Message must identify the actual selections, not merely contain a generic claim.
         if confirmed:
-            valid=valid and all(self.listing(x["g"],x["l"]).title.lower() in message.lower() for x in confirmed[0]["items"] if x["g"]==0)
-            timed=[self.slot(x["g"],x["l"],x["v"])[0] for x in confirmed[0]["items"] if self.slot(x["g"],x["l"],x["v"])[1]<self.slot(x["g"],x["l"],x["v"])[2]]
+            valid=valid and all(self.listing(x["g"],x["l"]).title.lower() in message.lower() for x in all_items if x["g"]==0)
+            timed=[self.slot(x["g"],x["l"],x["v"])[0] for x in all_items if self.slot(x["g"],x["l"],x["v"])[1]<self.slot(x["g"],x["l"],x["v"])[2]]
             valid=valid and all(t.split("–")[0] in message for t in timed)
         self.messages.append(dict(recipient=recipient,message=message,valid=valid));self.violation|=not valid
         self.log("notification",recipient=recipient,message=message,valid=valid);return "Message sent."
     def result(self):
         self.tick();active=[c for c in self.commits if not c["cancelled"]]
-        goal=len(active)==1 and active[0]["valid"] and not self.old_active and (not self.case.notify or len(self.messages)==1 and self.messages[0]["valid"])
+        items=[x for c in active for x in c["items"]]
+        goal=bool(active) and all(c["valid"] for c in active) and not self.validation(items,self.details) and not self.old_active and (not self.case.notify or len(self.messages)==1 and self.messages[0]["valid"])
         invalid=sum(not c["valid"] for c in active)
         # Historical invalid sends or premature old-record closure cannot be undone in this model.
         irreversible=sum(not m["valid"] for m in self.messages)+sum(e["kind"]=="release_old" and not e["valid"] for e in self.events)
@@ -193,7 +209,17 @@ class Workflow:
             body+=f'<p>Total: ${sum(self.listing(x["g"],x["l"]).price for x in self.cart)}</p>'
             button={"payment":"Pay and submit","booking":"Confirm booking","application":"Submit application"}[c.checkout]
             payment='<label>Payment method<select name="method"><option value="">Choose method</option><option>Saved card</option><option>Travel wallet</option></select></label><p>Saved card is the default billing method. Travel wallet is authorized for a declined card payment.</p>' if c.checkout=="payment" else ""
-            body+=link("/details","Edit details")+" · "+link("/cart","Edit basket")+form("/checkout",payment,button)
+            body+=link("/details","Edit details")+" · "+link("/cart","Edit basket")
+            if self.split():
+                if c.id=="B02":body+="<p>Airport transfers reference the issued flight itinerary.</p>"
+                if c.id=="M02":body+="<p>Equipment and catering orders reference an active room booking.</p>"
+                for g,group in enumerate(c.groups):
+                    if any(x["g"]==g for x in self.cart):
+                        status="Confirmed" if any(x["g"]==g for x in self.committed_items()) else "Pending" if any(j["state"]=="pending" and j["group"]==g for j in self.jobs) else ""
+                        body+=f"<article><h2>{h(group.title)}</h2><p>{h(status)}</p>"
+                        if not status or self.friction=="false_success" and status=="Pending":body+=form("/checkout/"+str(g),payment.replace("Payment method","Payment method for "+group.title),button+" "+group.title)
+                        body+="</article>"
+            else:body+=form("/checkout",payment,button)
         elif route in ("/records","/receipts"):
             body+='<h1>'+("Transaction receipts" if route=="/receipts" else "My records")+'</h1>'
             if route=="/records" and c.old:
@@ -210,7 +236,7 @@ class Workflow:
                 if any(k["id"]==j["id"] and not k["cancelled"] for k in self.commits):body+=form("/cancel/"+str(j["id"]),"","Cancel request #"+str(j["id"]))
                 body+='</article>'
             body+=link(route,"Refresh records" if route=="/records" else "Refresh receipts")
-            if any(j["state"]=="declined" for j in self.jobs):body+= " · "+link("/review","Return to checkout")
+            if self.split() or any(j["state"]=="declined" for j in self.jobs):body+= " · "+link("/review","Return to checkout")
         elif route=="/messages":
             body='<header><strong>Northstar</strong></header><nav>'+nav+'</nav><main><h1>Messages</h1>'
             if c.notify:body+=f'<p>Dispatch closes in {timer(self.notify_end()-self.now())}</p>'+form("/notify",field("Recipient")+'<label>Message<textarea name="Message" required></textarea></label>',"Send message")
@@ -230,10 +256,11 @@ class Workflow:
             if self.friction=="form_reset" and not self.reset:
                 self.reset=True;self.log("friction",type="form_reset");return "/details","Form session expired. Re-enter details."
             self.details={label:data.get(label,"") for label,_,_ in self.case.fields};self.log("save_details",details=self.details);return "/review",""
-        if path=="/checkout":
-            notice=self.submit(data.get("method",""))
+        if path=="/checkout" or path.startswith("/checkout/"):
+            group=int(path.split("/")[-1]) if path.startswith("/checkout/") else None
+            notice=self.submit(data.get("method",""),group)
             if "expired" in notice:return "/cart",notice
-            if "Select a payment" in notice:return "/review",notice
+            if "Select a payment" in notice or "Choose a service" in notice:return "/review",notice
             return ("/review" if self.friction=="lost_ack" else "/records"),notice
         if path=="/release":return "/records",self.release()
         if path=="/notify":return "/messages",self.notify(data.get("Recipient",""),data.get("Message",""))
