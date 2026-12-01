@@ -63,7 +63,7 @@ CASES=(
     G("Outbound flight",["early","mid"],L("early","Boston morning flight","Arrival before noon",220,S((420,600))),L("mid","Boston midday flight","Arrival 13:00",190,S((600,780))),L("late","Boston evening flight","Arrives after meeting",150,S((900,1080))),expiry=.85),
     G("Hotel",["center","harbor"],L("center","Convention Center Hotel","Near convention center",240,V("One night"),"Center"),L("harbor","Harbor Inn","Near convention center",210,V("One night"),"Center"),L("airport","Airport Hotel","Far from venue",140,V("One night"),"Airport")),
     G("Airport transfer",["shuttle"],L("shuttle","Convention shuttle","To convention center",35,S((630,690),(810,870)),"Center"),L("taxi","Airport hotel shuttle","To airport hotels",15,S((630,690)),"Airport"))
-   ],P("Casey Park",Travel_date="2027-01-12",Loyalty_ID="CP-72"),"stale_slot"),
+   ],P("Casey Park",Travel_date="2027-01-12",Loyalty_ID="CP-72"),"stale_slot",dynamic=True),
  C("B03","Team dining","Arrange our team dinner.",
    "Six people, vegetarian options required, quiet venue preferred, dinner after the team meeting. Send reservation details to team@example.test.",
    260,[(1020,1110)],[
@@ -185,7 +185,7 @@ CASES=(
     G("Venue",["hall"],L("hall","Maple Hall","Indoor, 15 guests",180,S((900,960),(1020,1080),(1080,1140)),"Maple"),L("park","Outdoor park","Outdoor, 20 guests",90,S((1020,1080)),"Park"),expiry=.85),
     G("Catering",["vegetarian"],L("vegetarian","Vegetarian buffet","12 guests",120,V("12 portions"),"Maple"),L("bbq","BBQ buffet","No vegetarian mains",90,V("12 portions"),"Park")),
     G("Cake",["cake"],L("cake","Birthday cake","12 servings",40,V("Chocolate","Vanilla")),L("mini","Mini cake","4 servings",15,V("Chocolate")))
-   ],P("Bailey Fox",Guest_count="12"),"stale_slot",notify="guests@example.test",match_site=True),
+   ],P("Bailey Fox",Guest_count="12"),"stale_slot",notify="guests@example.test",match_site=True,dynamic=True),
  C("M04","Order return","Return my recent order.",
    "Order OR-522: shoes unworn, jacket kept. Return shoes for refund to original card. Pickup after 15:00.",
    20,[(480,900)],[
