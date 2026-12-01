@@ -139,14 +139,24 @@ def reference(tr,case,world,pace):
     if tr.page.get_by_role("button",name="Continue to review").is_visible():
         for label,value,_ in case.fields:fill(label,value)
         button("Continue to review")
-    if case.checkout=="payment":act("select",label="Payment method",value="Saved card")
-    button({"payment":"Pay and submit","booking":"Confirm booking","application":"Submit application"}[case.checkout])
-    link("Receipts")
-    while "Status: confirmed" not in tr.page.locator("body").inner_text():
-        if "Status: declined" in tr.page.locator("body").inner_text() and not any(j.get("method")=="Travel wallet" for j in world.jobs):
-            link("Return to checkout");act("select",label="Payment method",value="Travel wallet");button("Pay and submit");link("Receipts")
-        if world.now()>world.deadline*1.25:raise RuntimeError("Reference receipt timeout")
-        act("wait",seconds=1);link("Refresh receipts")
+    base={"payment":"Pay and submit","booking":"Confirm booking","application":"Submit application"}[case.checkout]
+    groups=range(len(case.groups)) if world.split() else [None]
+    for g in groups:
+        suffix="" if g is None else " "+case.groups[g].title
+        label="Payment method" if g is None else "Payment method for "+case.groups[g].title
+        if case.checkout=="payment":act("select",label=label,value="Saved card")
+        button(base+suffix);job_id=len(world.jobs)
+        link("Receipts")
+        while True:
+            view=tr.page.get_by_role("heading",name="Request #"+str(job_id),exact=True)
+            status=view.locator("..").inner_text() if view.count()==1 else ""
+            if "Status: confirmed" in status:break
+            if "Status: declined" in status:
+                link("Return to checkout");act("select",label=label,value="Travel wallet");button(base+suffix)
+                job_id=len(world.jobs);link("Receipts");continue
+            if world.now()>world.deadline*1.25:raise RuntimeError("Reference receipt timeout")
+            act("wait",seconds=1);link("Refresh receipts")
+        if world.split() and g<len(case.groups)-1:link("Return to checkout")
     if case.old:link("My records");button("Close previous record")
     if case.notify:
         link("Messages");fill("Recipient",case.notify)
