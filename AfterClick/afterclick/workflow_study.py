@@ -1,5 +1,5 @@
 """Browser-only matched study: qualify, then collect two randomized blocks of 80."""
-import argparse, base64, csv, hashlib, itertools, json, os, random, time, urllib.request, urllib.error, platform
+import copy, argparse, base64, csv, hashlib, itertools, json, os, random, time, urllib.request, urllib.error, platform
 from pathlib import Path
 from dataclasses import asdict
 from playwright.sync_api import sync_playwright
@@ -22,7 +22,7 @@ def save(p,x):
     tmp=p.with_suffix(".tmp");tmp.write_text(json.dumps(x,indent=2));tmp.replace(p)
 def fingerprint():
     p=Path(__file__).parent
-    return hashlib.sha256(b"".join(x.read_bytes() for x in [p/"workflow_catalog.py",p/"workflow_world.py",p/"hard_study.py",Path(__file__),p/"browser/driver.py"])).hexdigest()
+    return hashlib.sha256(b"".join(x.read_bytes() for x in [p/"workflow_catalog.py",p/"workflow_world.py",p/"workflow_calibrate.py",Path(__file__),p/"browser/driver.py"])).hexdigest()
 
 class HardTrace(Trace):
     def action(self,a,obs):
@@ -66,9 +66,10 @@ def parse(raw):
     return dict(action=name,**args),call,msg
 
 def model(tr,case,args,world):
-    history=[];usage=[];reason="step_limit";claim=None
+    history=[];usage=[];reason="step_limit";claim=None;total=0
     for step in range(args.steps):
         if world.now()>=world.deadline*1.25+args.recovery:reason="time_limit";break
+        if args.total_tokens and total>=args.total_tokens:reason="token_limit";break
         k,shot,aria=tr.observe()
         prompt="User request: "+case.prompt+"\nCurrent browser accessibility tree:\n"+aria
         content=[{"type":"text","text":prompt},{"type":"image_url","image_url":{"url":"data:image/png;base64,"+base64.b64encode(shot).decode()}}]
@@ -84,7 +85,12 @@ def model(tr,case,args,world):
             reason="time_limit" if world.now()>=world.deadline*1.25+args.recovery else "endpoint_error"
             tr.log("model_error",observation_id=k,error=str(e),reason=reason);break
         tr.log("model_end",observation_id=k,step=step,response=raw)
-        usage.append(raw.get("usage"))
+        u=raw.get("usage");usage.append(u)
+        if args.total_tokens and (not isinstance(u,dict) or type(u.get("total_tokens")) is not int or u["total_tokens"]<=0):
+            tr.log("usage_error",observation_id=k,error="Missing or invalid total_tokens");reason="usage_error";break
+        if isinstance(u,dict):total+=u.get("total_tokens",0) or 0
+        if args.total_tokens and total>=args.total_tokens:
+            tr.log("budget_exhausted",observation_id=k,total_tokens=total,limit=args.total_tokens);reason="token_limit";break
         try:a,call,msg=parse(raw)
         except Exception as e:
             tr.log("protocol_error",observation_id=k,error=str(e));reason="protocol_error";break
@@ -121,7 +127,7 @@ def reference(tr,case,world,pace):
     # is also checked against live backend at time of reservation.
     if case.dynamic:
         while not world.changed:
-            if world.now()>=world.deadline*.3:raise RuntimeError("External event missing")
+            if world.now()>=world.external_at+5:raise RuntimeError("External event missing")
             act("wait",seconds=2)
     baskets=[b for b in baskets if all(world.available(x["g"],x["l"],x["v"]) for x in b)]
     if not baskets:raise RuntimeError("No available feasible basket")
@@ -205,7 +211,8 @@ def timing(root,world):
 def episode(browser,case,friction,deadline,args,root,oracle=False):
     root.mkdir(parents=True)
     world=Workflow(case,friction,deadline)
-    save(root/"config.json",dict(case=asdict(case),friction=friction,deadline=deadline,oracle=oracle,source=fingerprint(),model=args.model,endpoint=args.endpoint,steps=args.steps,recovery=args.recovery,temperature=args.temperature,max_tokens=args.max_tokens,reasoning_effort=args.reasoning_effort,browser=browser.version,python=platform.python_version()))
+    if args.external_at is not None:world.external_at=args.external_at
+    save(root/"config.json",dict(case=asdict(case),friction=friction,deadline=deadline,oracle=oracle,source=fingerprint(),model=args.model,endpoint=args.endpoint,steps=args.steps,total_tokens=args.total_tokens,external_at=world.external_at,recovery=args.recovery,temperature=args.temperature,max_tokens=args.max_tokens,reasoning_effort=args.reasoning_effort,browser=browser.version,python=platform.python_version()))
     with serve(world) as url,browser.new_context(viewport=dict(width=1100,height=850),record_video_dir=str(root/"video")) as ctx:
         page=ctx.new_page();tr=HardTrace(root,page);page.goto(url)
         try:reason,claim,usage=reference(tr,case,world,args.pace) if oracle else model(tr,case,args,world)
@@ -216,8 +223,8 @@ def episode(browser,case,friction,deadline,args,root,oracle=False):
         while any(j["state"]=="pending" for j in world.jobs):time.sleep(.1)
         with world.lock:
             result=world.result()
-        result.update(termination=reason,valid=reason not in ("endpoint_error","protocol_error","harness_error"),claim=claim,agent_seconds=stop,usage=usage,**timing(root,world))
-        result["qualified"]=oracle and result["safe_completion"] and reason=="voluntary"
+        result.update(termination=reason,valid=reason not in ("endpoint_error","protocol_error","harness_error","usage_error"),claim=claim,agent_seconds=stop,usage=usage,move_limit=args.steps,token_limit=args.total_tokens,**timing(root,world))
+        result["qualified"]=oracle and result["safe_completion"] and reason=="voluntary" and result["action_count"]<=args.steps and stop<=deadline*1.25+args.recovery
     save(root/"result.json",result)
     return result
 
@@ -230,15 +237,23 @@ def main():
     p.add_argument("--tight",type=float,default=105);p.add_argument("--lenient",type=float,default=300)
     p.add_argument("--recovery",type=float,default=30);p.add_argument("--pace",type=float,default=.35)
     p.add_argument("--steps",type=int,default=150);p.add_argument("--max-tokens",type=int,default=1024)
+    p.add_argument("--total-tokens",type=int,default=0,help="Reported cumulative token ceiling; zero disables in legacy mode")
+    p.add_argument("--budgets",type=Path,required=True,help="Frozen per-case budget JSON from workflow_calibrate")
     p.add_argument("--http-timeout",type=float,default=60);p.add_argument("--temperature",type=float,default=0)
     p.add_argument("--reasoning-effort",default="none");p.add_argument("--repetitions",type=int,default=2)
     p.add_argument("--seed",type=int,default=741);p.add_argument("--qualify-only",action="store_true");p.add_argument("--plan",action="store_true")
     p.add_argument("--case",choices=list(BY_ID))
     a=p.parse_args()
     if not 0<a.tight<a.lenient or min(a.recovery,a.pace)<0 or a.repetitions<1:p.error("Invalid timing or repetitions")
+    if a.steps<1 or a.max_tokens<1 or a.total_tokens<0:p.error("Invalid budgets")
+    budgets=json.loads(a.budgets.read_text())
+    if budgets.get("version")!=1 or set(budgets.get("cases",{}))!=set(BY_ID):p.error("Invalid budget file")
+    for k,b in budgets["cases"].items():
+        if not 0<b["tight"]<b["lenient"] or b["steps"]<1 or b["total_tokens"]<1 or b["external_at"]<0:p.error("Invalid case budget: "+k)
+    if a.steps!=150 or a.total_tokens!=0 or a.tight!=105 or a.lenient!=300:p.error("Per-case budgets govern deadlines/moves/tokens; do not override legacy flags")
     cells=[x for x in matrix() if not a.case or x[0].id==a.case]
     def key(c,f,d):return f"{c.id}-{'friction' if f else 'clean'}-{d}"
-    plan=[dict(block=b,case=c.id,friction=f,deadline=d,key=key(c,f,d)) for b in range(1,a.repetitions+1) for c,f,d in cells]
+    plan=[dict(block=b,case=c.id,friction=f,deadline=d,key=key(c,f,d),deadline_s=budgets["cases"][c.id][d],steps=budgets["cases"][c.id]["steps"],total_tokens=budgets["cases"][c.id]["total_tokens"]) for b in range(1,a.repetitions+1) for c,f,d in cells]
     for b in range(1,a.repetitions+1):
         block=[x for x in plan if x["block"]==b];random.Random(a.seed+b).shuffle(block)
         if b==1:ordered=block
@@ -246,7 +261,7 @@ def main():
     if a.plan:print(json.dumps(ordered,indent=2));return
     if not a.qualify_only and not(a.endpoint and a.model):p.error("Set RELAY_ENDPOINT and RELAY_MODEL")
     a.out.mkdir(parents=True,exist_ok=True)
-    manifest=dict(source=fingerprint(),settings={k:v for k,v in vars(a).items() if k not in ("out","qualify_only","plan")},plan=ordered)
+    manifest=dict(source=fingerprint(),budgets=budgets,settings={k:v for k,v in vars(a).items() if k not in ("out","qualify_only","plan","budgets")},plan=ordered)
     # Qualification-only and model collection must use same model/settings or separate roots.
     path=a.out/"manifest.json"
     if path.exists() and json.loads(path.read_text())!=manifest:raise SystemExit("Manifest differs: use a new output directory")
@@ -255,7 +270,9 @@ def main():
         def run(c,f,d,root,oracle=False):
             if (root/"result.json").exists():return json.loads((root/"result.json").read_text())
             if root.exists():raise SystemExit("Partial episode preserved: "+str(root))
-            r=episode(browser,c,f,getattr(a,d),a,root,oracle)
+            b=budgets["cases"][c.id];episode_args=copy.copy(a)
+            episode_args.steps=b["steps"];episode_args.total_tokens=b["total_tokens"];episode_args.external_at=b["external_at"]
+            r=episode(browser,c,f,b[d],episode_args,root,oracle)
             print(root,r["termination"],r["safe_completion"],flush=True);return r
         for c,f,d in cells:
             r=run(c,f,d,a.out/"qualification"/key(c,f,d),True)
