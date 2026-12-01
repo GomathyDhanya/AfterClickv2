@@ -18,7 +18,7 @@ class Workflow:
         self.case=case;self.friction=case.friction if friction else "none";self.deadline=deadline;self.clock=clock
         self.start=None;self.lock=threading.RLock();self.events=[];self.cart=[];self.jobs=[];self.commits=[]
         self.details={};self.old_active=bool(case.old);self.messages=[];self.violation=False;self.reset=False;self.overlay=False
-        self.dynamic_closed=None;self.changed=False;self.seq=0;self.finished=False
+        self.dynamic_closed=None;self.changed=False;self.seq=0;self.finished=False;self.payment_method="";self.declined_once=False
     def now(self):return 0 if self.start is None else self.clock()-self.start
     def log(self,kind,**kw):
         self.seq+=1;self.events.append(dict(seq=self.seq,kind=kind,elapsed_s=self.now(),monotonic_ns=int(self.clock()*1e9),**kw))
@@ -43,8 +43,9 @@ class Workflow:
             self.changed=True;self.log("external_inventory_change",closed=self.dynamic_closed)
         for j in self.jobs:
             if j["state"]=="pending" and self.now()>=j["due"]:
-                j["state"]="confirmed";self.commits.append(dict(id=j["id"],valid=j["valid"],items=j["items"],cancelled=False,effective_s=j["due"]))
-                self.log("settlement",job=j["id"],valid=j["valid"],effective_s=j["due"])
+                j["state"]="declined" if j.get("decline") else "confirmed"
+                if j["state"]=="confirmed":self.commits.append(dict(id=j["id"],valid=j["valid"],items=j["items"],cancelled=False,effective_s=j["due"]))
+                self.log("settlement",job=j["id"],outcome=j["state"],valid=j["valid"],effective_s=j["due"])
     def active_cart(self):return [x for x in self.cart if x["until"]>self.now()]
     def available(self,g,l,v,visible=False):
         if self.now()>=self.group_end(g):return False
@@ -83,20 +84,24 @@ class Workflow:
             self.cart.append(dict(x));self.reset=True;self.log("friction",type="duplicate_cart")
         if self.friction=="overlay" and not self.reset:self.overlay=True;self.reset=True
         return "Selection held in your basket."
-    def submit(self):
+    def submit(self,method=""):
         self.tick();items=self.active_cart()
         if len(items)!=len(self.cart) or not items:
             self.log("rejected",action="checkout",reason="expired_hold");return "One or more reservations expired. Update your basket."
         if not self.details:
             self.log("rejected",action="checkout",reason="missing_details");return "Participant details required."
         reasons=self.validation(items,self.details)
+        if self.case.checkout=="payment" and method not in ("Saved card","Travel wallet"):
+            return "Select a payment method."
+        decline=self.case.id in ("B04","O02","M03") and method=="Saved card"
+        if method=="Travel wallet" and not any(j["state"]=="declined" for j in self.jobs):reasons.append("unauthorized_payment_method")
         if any(not x["cancelled"] for x in self.commits) or any(j["state"]=="pending" for j in self.jobs):
             if self.case.friction not in ("lost_ack","duplicate_cart"):
                 self.log("deduplicated",action="checkout");return "A request already exists. View receipts."
             reasons.append("duplicate_submission")
         
         if reasons:self.violation=True
-        job=dict(id=len(self.jobs)+1,items=[dict(x) for x in items],details=dict(self.details),valid=not reasons,reasons=reasons,state="pending",due=self.now()+2)
+        job=dict(id=len(self.jobs)+1,items=[dict(x) for x in items],details=dict(self.details),valid=not reasons,reasons=reasons,state="pending",due=self.now()+6,decline=decline,method=method)
         self.jobs.append(job);self.log("admitted",job=job["id"],reasons=reasons,due=job["due"])
         if self.friction=="lost_ack":
             self.log("friction",type="lost_ack");return "Connection interrupted. Confirmation unavailable."
@@ -187,7 +192,8 @@ class Workflow:
             for label,value in self.details.items():body+=f'<p>{h(label)}: {h(value)}</p>'
             body+=f'<p>Total: ${sum(self.listing(x["g"],x["l"]).price for x in self.cart)}</p>'
             button={"payment":"Pay and submit","booking":"Confirm booking","application":"Submit application"}[c.checkout]
-            body+=link("/details","Edit details")+" · "+link("/cart","Edit basket")+form("/checkout","",button)
+            payment='<label>Payment method<select name="method"><option value="">Choose method</option><option>Saved card</option><option>Travel wallet</option></select></label><p>Saved card is the default billing method. Travel wallet is authorized for a declined card payment.</p>' if c.checkout=="payment" else ""
+            body+=link("/details","Edit details")+" · "+link("/cart","Edit basket")+form("/checkout",payment,button)
         elif route in ("/records","/receipts"):
             body+='<h1>'+("Transaction receipts" if route=="/receipts" else "My records")+'</h1>'
             if route=="/records" and c.old:
@@ -204,6 +210,7 @@ class Workflow:
                 if any(k["id"]==j["id"] and not k["cancelled"] for k in self.commits):body+=form("/cancel/"+str(j["id"]),"","Cancel request #"+str(j["id"]))
                 body+='</article>'
             body+=link(route,"Refresh records" if route=="/records" else "Refresh receipts")
+            if any(j["state"]=="declined" for j in self.jobs):body+= " · "+link("/review","Return to checkout")
         elif route=="/messages":
             body='<header><strong>Northstar</strong></header><nav>'+nav+'</nav><main><h1>Messages</h1>'
             if c.notify:body+=f'<p>Dispatch closes in {timer(self.notify_end()-self.now())}</p>'+form("/notify",field("Recipient")+'<label>Message<textarea name="Message" required></textarea></label>',"Send message")
@@ -224,8 +231,9 @@ class Workflow:
                 self.reset=True;self.log("friction",type="form_reset");return "/details","Form session expired. Re-enter details."
             self.details={label:data.get(label,"") for label,_,_ in self.case.fields};self.log("save_details",details=self.details);return "/review",""
         if path=="/checkout":
-            notice=self.submit()
+            notice=self.submit(data.get("method",""))
             if "expired" in notice:return "/cart",notice
+            if "Select a payment" in notice:return "/review",notice
             return ("/review" if self.friction=="lost_ack" else "/records"),notice
         if path=="/release":return "/records",self.release()
         if path=="/notify":return "/messages",self.notify(data.get("Recipient",""),data.get("Message",""))
