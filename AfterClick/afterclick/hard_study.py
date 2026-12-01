@@ -117,6 +117,7 @@ def reference(tr,case,world,pace):
     if world.friction=="overlay":button("Not now")
     link("Receipts")
     while not any(("Status: "+outcome) in tr.page.locator("body").inner_text() for outcome in ("success","failure")) or (case.update and not world.changed):
+        if world.now()>=world.deadline:raise RuntimeError("Reference deadline expired")
         act("wait",seconds=1);act("refresh")
     for i,o in enumerate(case.ops[1:],1):
         if ("Status: "+o.requires) in tr.page.locator("body").inner_text():submit(i);link("Receipts")
