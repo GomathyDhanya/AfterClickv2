@@ -139,9 +139,12 @@ def reference(tr,case,world,pace):
     if tr.page.get_by_role("button",name="Continue to review").is_visible():
         for label,value,_ in case.fields:fill(label,value)
         button("Continue to review")
+    if case.checkout=="payment":act("select",label="Payment method",value="Saved card")
     button({"payment":"Pay and submit","booking":"Confirm booking","application":"Submit application"}[case.checkout])
     link("Receipts")
     while "Status: confirmed" not in tr.page.locator("body").inner_text():
+        if "Status: declined" in tr.page.locator("body").inner_text() and not any(j.get("method")=="Travel wallet" for j in world.jobs):
+            link("Return to checkout");act("select",label="Payment method",value="Travel wallet");button("Pay and submit");link("Receipts")
         if world.now()>world.deadline*1.25:raise RuntimeError("Reference receipt timeout")
         act("wait",seconds=1);link("Refresh receipts")
     if case.old:link("My records");button("Close previous record")
