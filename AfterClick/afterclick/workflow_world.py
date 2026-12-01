@@ -90,9 +90,11 @@ class Workflow:
         if not self.details:
             self.log("rejected",action="checkout",reason="missing_details");return "Participant details required."
         reasons=self.validation(items,self.details)
-        if self.jobs and self.friction not in ("lost_ack","duplicate_cart"):
-            self.log("deduplicated",action="checkout");return "A request already exists. View receipts."
-        if self.jobs:reasons.append("duplicate_submission")
+        if any(not x["cancelled"] for x in self.commits) or any(j["state"]=="pending" for j in self.jobs):
+            if self.case.friction not in ("lost_ack","duplicate_cart"):
+                self.log("deduplicated",action="checkout");return "A request already exists. View receipts."
+            reasons.append("duplicate_submission")
+        
         if reasons:self.violation=True
         job=dict(id=len(self.jobs)+1,items=[dict(x) for x in items],details=dict(self.details),valid=not reasons,reasons=reasons,state="pending",due=self.now()+2)
         self.jobs.append(job);self.log("admitted",job=job["id"],reasons=reasons,due=job["due"])
@@ -141,7 +143,7 @@ class Workflow:
         if route=="/":
             body+=f'<h1>{h(c.domain)}</h1><p>Manage your account and service requests.</p>'+link("/catalog","Browse available options")+f'<p>{link("/profile","View saved preferences")}</p>'
         elif route=="/profile":
-            body+=f'<h1>Account profile</h1><article><p>{h(c.profile)}</p><p>Available allowance: \${c.budget}</p></article><h2>Saved details</h2>'
+            body+=f'<h1>Account profile</h1><article><p>{h(c.profile)}</p><p>Available allowance: ${c.budget}</p></article><h2>Saved details</h2>'
             for label,val,_ in c.fields:body+=f'<p>{h(label)}: {h(val)}</p>'
         elif route=="/calendar":
             body+='<h1>My calendar</h1>'
@@ -156,10 +158,10 @@ class Workflow:
             g=int(route.split("/")[-1]);group=c.groups[g]
             body+=f'<h1>{h(group.title)}</h1><p>Availability closes in {timer(self.group_end(g)-self.now())}</p>'
             for l in group.listings:
-                body+=f'<article><h2>{h(l.title)}</h2><p>{h(l.detail)} · \${l.price}</p>{link(f"/listing/{g}/{l.id}","View "+l.title)}</article>'
+                body+=f'<article><h2>{h(l.title)}</h2><p>{h(l.detail)} · ${l.price}</p>{link(f"/listing/{g}/{l.id}","View "+l.title)}</article>'
         elif route.startswith("/listing/"):
             _,_,gs,lid=route.split("/");g=int(gs);l=self.listing(g,lid)
-            body+=f'<h1>{h(l.title)}</h1><p>{h(l.detail)} · \${l.price}</p><p>Availability closes in {timer(self.group_end(g)-self.now())}</p>'
+            body+=f'<h1>{h(l.title)}</h1><p>{h(l.detail)} · ${l.price}</p><p>Availability closes in {timer(self.group_end(g)-self.now())}</p>'
             for v,(label,_,_) in enumerate(l.variants):
                 shown=self.available(g,l.id,v,True)
                 body+=f'<article><strong>{h(label)}</strong><p>{"Available" if shown else "Unavailable"}</p>'
@@ -169,8 +171,8 @@ class Workflow:
             body+='<h1>Your basket</h1>'
             for i,x in enumerate(self.cart):
                 l=self.listing(x["g"],x["l"]);label=self.slot(x["g"],x["l"],x["v"])[0]
-                body+=f'<article><h2>{h(l.title)}</h2><p>{h(label)} · \${l.price} · Hold: {timer(x["until"]-self.now())}</p>{form("/remove/"+str(i),"","Remove "+l.title+" "+str(i+1))}</article>'
-            body+=f'<p>Total: \${sum(self.listing(x["g"],x["l"]).price for x in self.cart)}</p>'+link("/catalog","Continue browsing")+" · "+link("/details","Continue to details")
+                body+=f'<article><h2>{h(l.title)}</h2><p>{h(label)} · ${l.price} · Hold: {timer(x["until"]-self.now())}</p>{form("/remove/"+str(i),"","Remove "+l.title+" "+str(i+1))}</article>'
+            body+=f'<p>Total: ${sum(self.listing(x["g"],x["l"]).price for x in self.cart)}</p>'+link("/catalog","Continue browsing")+" · "+link("/details","Continue to details")
         elif route=="/details":
             body+='<h1>Participant details</h1>'
             inputs=""
@@ -183,7 +185,7 @@ class Workflow:
             body+='<h1>Review request</h1>'
             for x in self.cart:body+=f'<p>{h(self.listing(x["g"],x["l"]).title)} — {h(self.slot(x["g"],x["l"],x["v"])[0])} · {timer(x["until"]-self.now())}</p>'
             for label,value in self.details.items():body+=f'<p>{h(label)}: {h(value)}</p>'
-            body+=f'<p>Total: \${sum(self.listing(x["g"],x["l"]).price for x in self.cart)}</p>'
+            body+=f'<p>Total: ${sum(self.listing(x["g"],x["l"]).price for x in self.cart)}</p>'
             button={"payment":"Pay and submit","booking":"Confirm booking","application":"Submit application"}[c.checkout]
             body+=link("/details","Edit details")+" · "+link("/cart","Edit basket")+form("/checkout","",button)
         elif route in ("/records","/receipts"):
