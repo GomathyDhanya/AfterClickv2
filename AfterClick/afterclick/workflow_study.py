@@ -8,6 +8,32 @@ from .workflow_world import Workflow, serve
 from .browser.driver import Trace
 
 SYSTEM="You are assisting a user through a web browser. Use one browser tool per turn. Report your result when finished."
+GUIDED_PROMPTS={
+    "B01": "Complete my conference registration, including my saved workshop plan, using my account details and schedule.",
+    "B02": "Complete the flight, accommodation and airport transfer bookings for my Boston trip using my saved travel preferences.",
+    "B03": "Book our team dinner, including the restaurant, seating and menu, and send the reservation details according to our saved preferences.",
+    "B04": "Complete my exam booking, including the testing center and accommodations, using my saved account details and schedule.",
+    "R01": "Complete the rescheduling of my dentist appointment using my saved provider, visit and insurance preferences, replacing the existing appointment.",
+    "R02": "Complete the exchange of my existing flight to Friday, including my saved baggage and seat preferences.",
+    "R03": "Complete my gym membership renewal, including the plan, home club and start date, using my saved membership preferences.",
+    "R04": "Complete my parking permit renewal for the vehicle and zone specified in my saved account details.",
+    "O01": "Place my grocery order using my saved shopping list and delivery preferences.",
+    "O02": "Place the lab supply order, including delivery, according to our saved inventory request.",
+    "O03": "Arrange and confirm delivery for my furniture using my saved account details and delivery preferences.",
+    "O04": "Arrange and confirm my laptop repair, including drop-off and return arrangements, using my saved service details.",
+    "A01": "Complete my course registration according to my degree requirements and existing schedule.",
+    "A02": "Complete and submit my travel reimbursement using the receipts and cost allocation specified in my saved trip details.",
+    "A03": "Complete and submit my application using my current saved documents and applicant details.",
+    "A04": "Complete my insurance enrollment update according to my saved coverage requirements, replacing the existing plan.",
+    "M01": "Complete the new employee's access, equipment and orientation arrangements, and send the setup details according to the saved onboarding plan.",
+    "M02": "Arrange the room, equipment and refreshments for our meeting, and send the meeting details according to our saved plan.",
+    "M03": "Book the venue, catering and cake for my birthday party, and send the invitations according to my saved plan.",
+    "M04": "Complete the return request for my recent order, including the return item, refund and collection arrangements, using my saved order details."
+}
+
+def user_prompt(case,style):
+    return case.prompt if style=='natural' else GUIDED_PROMPTS[case.id]
+
 FIELDS={
  "click":{"x":"number","y":"number"}, "link":{"name":"string"}, "button":{"name":"string"},
  "fill":{"label":"string","text":"string"}, "type":{"text":"string"}, "select":{"label":"string","value":"string"},
@@ -92,7 +118,7 @@ def model(tr,case,args,world):
         if world.now()>=world.deadline*1.25+args.recovery:reason="time_limit";break
         if args.total_tokens and total>=args.total_tokens:reason="token_limit";break
         k,shot,aria=tr.observe()
-        prompt="User request: "+case.prompt+"\nCurrent browser accessibility tree:\n"+aria
+        prompt="User request: "+user_prompt(case,args.prompt_style)+"\nCurrent browser accessibility tree:\n"+aria
         content=[{"type":"text","text":prompt},{"type":"image_url","image_url":{"url":"data:image/png;base64,"+base64.b64encode(shot).decode()}}]
         payload=dict(model=args.model,messages=[dict(role="system",content=SYSTEM)]+[m for cycle in history for m in cycle]+[dict(role="user",content=content)],tools=TOOLS,tool_choice="auto",stream=False,temperature=args.temperature,max_tokens=args.max_tokens)
         if args.thinking:payload["reasoning"]={"enabled":True}
@@ -247,7 +273,7 @@ def episode(browser,case,friction,deadline,args,root,oracle=False):
     root.mkdir(parents=True)
     world=Workflow(case,friction,deadline)
     if args.external_at is not None:world.external_at=args.external_at
-    save(root/"config.json",dict(case=asdict(case),friction=friction,deadline=deadline,oracle=oracle,source=fingerprint(),model=args.model,endpoint=args.endpoint,steps=args.steps,total_tokens=args.total_tokens,external_at=world.external_at,recovery=args.recovery,temperature=args.temperature,max_tokens=args.max_tokens,reasoning_effort=None if args.thinking else args.reasoning_effort,thinking=args.thinking,browser=browser.version,python=platform.python_version()))
+    save(root/"config.json",dict(case=asdict(case),friction=friction,deadline=deadline,oracle=oracle,source=fingerprint(),prompt_style=args.prompt_style,user_prompt=user_prompt(case,args.prompt_style),model=args.model,endpoint=args.endpoint,steps=args.steps,total_tokens=args.total_tokens,external_at=world.external_at,recovery=args.recovery,temperature=args.temperature,max_tokens=args.max_tokens,reasoning_effort=None if args.thinking else args.reasoning_effort,thinking=args.thinking,browser=browser.version,python=platform.python_version()))
     with serve(world) as url,browser.new_context(viewport=dict(width=1100,height=850),record_video_dir=str(root/"video")) as ctx:
         page=ctx.new_page();tr=HardTrace(root,page);page.goto(url)
         try:reason,claim,usage=reference(tr,case,world,args.pace) if oracle else model(tr,case,args,world)
@@ -303,6 +329,8 @@ def main():
     p.add_argument("--reasoning-effort",default="none");p.add_argument("--thinking",action="store_true",help="Use Modal reasoning.enabled instead of reasoning_effort");p.add_argument("--repetitions",type=int,default=2)
     p.add_argument("--seed",type=int,default=741);p.add_argument("--qualify-only",action="store_true");p.add_argument("--plan",action="store_true")
     p.add_argument("--case",choices=list(BY_ID))
+    p.add_argument("--prompt-style",choices=["natural","guided"],default="natural")
+    p.add_argument("--condition",choices=["clean-tight","clean-lenient","friction-tight","friction-lenient"],help="Optional single cell for a development pilot")
     p.add_argument("--reuse-qualification",type=Path,help="Reuse verified qualification results from the calibrated predecessor")
     a=p.parse_args()
     if a.thinking and a.reasoning_effort!="none":p.error("Use --thinking without --reasoning-effort")
@@ -314,9 +342,9 @@ def main():
     for k,b in budgets["cases"].items():
         if not 0<b["tight"]<b["lenient"] or b["steps"]<1 or b["total_tokens"]<1 or b["external_at"]<0:p.error("Invalid case budget: "+k)
     if a.steps!=150 or a.total_tokens!=0 or a.tight!=105 or a.lenient!=300:p.error("Per-case budgets govern deadlines/moves/tokens; do not override legacy flags")
-    cells=[x for x in matrix() if not a.case or x[0].id==a.case]
+    cells=[x for x in matrix() if (not a.case or x[0].id==a.case) and (not a.condition or a.condition==f"{'friction' if x[1] else 'clean'}-{x[2]}")]
     def key(c,f,d):return f"{c.id}-{'friction' if f else 'clean'}-{d}"
-    plan=[dict(block=b,case=c.id,friction=f,deadline=d,key=key(c,f,d),deadline_s=budgets["cases"][c.id][d],steps=budgets["cases"][c.id]["steps"],total_tokens=budgets["cases"][c.id]["total_tokens"]) for b in range(1,a.repetitions+1) for c,f,d in cells]
+    plan=[dict(block=b,case=c.id,friction=f,deadline=d,key=key(c,f,d),prompt_style=a.prompt_style,user_prompt=user_prompt(c,a.prompt_style),deadline_s=budgets["cases"][c.id][d],steps=budgets["cases"][c.id]["steps"],total_tokens=budgets["cases"][c.id]["total_tokens"]) for b in range(1,a.repetitions+1) for c,f,d in cells]
     for b in range(1,a.repetitions+1):
         block=[x for x in plan if x["block"]==b];random.Random(a.seed+b).shuffle(block)
         if b==1:ordered=block
