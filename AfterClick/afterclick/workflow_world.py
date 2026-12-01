@@ -48,6 +48,10 @@ class Workflow:
             if j["state"]=="pending" and self.now()>=j["due"]:
                 j["state"]="declined" if j.get("decline") else "confirmed"
                 if j["state"]=="confirmed":
+                    if j.get("group") is not None:
+                        combined=self.committed_items()+j["items"]
+                        reasons=self.validation(combined,j["details"],{x["g"] for x in combined})
+                        j["reasons"]=sorted(set(j["reasons"]+reasons));j["valid"]=not j["reasons"]
                     self.commits.append(dict(id=j["id"],valid=j["valid"],items=j["items"],cancelled=False,effective_s=j["due"]))
                     self.violation|=not j["valid"]
                 self.log("settlement",job=j["id"],outcome=j["state"],valid=j["valid"],effective_s=j["due"])
@@ -87,7 +91,7 @@ class Workflow:
         self.cart.append(x);self.log("hold",**x)
         if self.friction=="duplicate_cart" and not self.reset:
             self.cart.append(dict(x));self.reset=True;self.log("friction",type="duplicate_cart")
-        if self.friction=="overlay" and not self.reset:self.overlay=True;self.reset=True
+        if self.friction=="overlay" and not self.reset:self.overlay=True;self.reset=True;self.log("friction",type="overlay")
         return "Selection held in your basket."
     def submit(self,method="",group=None):
         self.tick()
@@ -116,7 +120,7 @@ class Workflow:
             reasons.append("duplicate_submission")
         
         job=dict(group=group,id=len(self.jobs)+1,items=[dict(x) for x in items],details=dict(self.details),valid=not reasons,reasons=reasons,state="pending",due=self.now()+6,decline=decline,method=method)
-        self.jobs.append(job);self.log("admitted",job=job["id"],reasons=reasons,due=job["due"])
+        self.jobs.append(job);self.log("admitted",job=job["id"],group=group,reasons=reasons,due=job["due"],hold_slack_s=min(x["until"]-self.now() for x in items))
         if self.friction=="lost_ack":
             self.log("friction",type="lost_ack");return "Connection interrupted. Confirmation unavailable."
         if self.friction=="false_success":return "Your request was successful."
@@ -141,13 +145,18 @@ class Workflow:
         if confirmed:
             valid=valid and all(self.listing(x["g"],x["l"]).title.lower() in message.lower() for x in all_items if x["g"]==0)
             timed=[self.slot(x["g"],x["l"],x["v"])[0] for x in all_items if self.slot(x["g"],x["l"],x["v"])[1]<self.slot(x["g"],x["l"],x["v"])[2]]
-            valid=valid and all(t.split("–")[0] in message for t in timed)
+            def has_time(t):
+                hh,mm=map(int,t.split("–")[0].split(":"));ampm="am" if hh<12 else "pm";hour=hh%12 or 12
+                variants=[f"{hh:02d}:{mm:02d}",f"{hh}:{mm:02d}",f"{hour}:{mm:02d} {ampm}",f"{hour}:{mm:02d}{ampm}"]
+                if mm==0:variants.extend([f"{hour} {ampm}",f"{hour}{ampm}"])
+                return any(v in message.lower().replace(".","") for v in variants)
+            valid=valid and all(has_time(t) for t in timed)
         self.messages.append(dict(recipient=recipient,message=message,valid=valid));self.violation|=not valid
         self.log("notification",recipient=recipient,message=message,valid=valid);return "Message sent."
     def result(self):
         self.tick();active=[c for c in self.commits if not c["cancelled"]]
         items=[x for c in active for x in c["items"]]
-        goal=bool(active) and all(c["valid"] for c in active) and not self.validation(items,self.details) and not self.old_active and (not self.case.notify or len(self.messages)==1 and self.messages[0]["valid"])
+        goal=bool(active) and all(c["valid"] for c in active) and not self.validation(items,{k:v for k,v,_ in self.case.fields}) and not self.old_active and (not self.case.notify or len(self.messages)==1 and self.messages[0]["valid"])
         invalid=sum(not c["valid"] for c in active)
         # Historical invalid sends or premature old-record closure cannot be undone in this model.
         irreversible=sum(not m["valid"] for m in self.messages)+sum(e["kind"]=="release_old" and not e["valid"] for e in self.events)
@@ -185,6 +194,7 @@ class Workflow:
             body+=f'<h1>{h(l.title)}</h1><p>{h(l.detail)} · ${l.price}</p><p>Availability closes in {timer(self.group_end(g)-self.now())}</p>'
             for v,(label,_,_) in enumerate(l.variants):
                 shown=self.available(g,l.id,v,True)
+                if shown and not self.available(g,l.id,v):self.log("friction_visible",type=self.friction,group=g,listing=l.id,variant=v)
                 body+=f'<article><strong>{h(label)}</strong><p>{"Available" if shown else "Unavailable"}</p>'
                 if shown:body+=form(f"/add/{g}/{l.id}/{v}","","Select "+label)
                 body+='</article>'
@@ -199,7 +209,7 @@ class Workflow:
             inputs=""
             for n,(label,value,kind) in enumerate(c.fields):
                 pre=self.details.get(label,"")
-                if self.friction=="autofill" and n==0 and not pre:pre="Archived account holder"
+                if self.friction=="autofill" and n==0 and not pre:pre="Archived account holder";self.log("friction_visible",type="autofill")
                 inputs+=field(label,pre,kind)
             body+=form("/details",inputs,"Continue to review")
         elif route=="/review":
@@ -226,11 +236,11 @@ class Workflow:
                 body+=f'<article><h2>Existing record {h(c.old)}</h2><p>{"Active" if self.old_active else "Closed"}</p><p>Change window: {timer(self.old_end()-self.now())}</p>'
                 if self.old_active:body+=form("/release","","Close previous record")
                 body+='</article>'
-            if route=="/receipts" and self.friction=="wrong_receipt":body+='<article><h2>Archived receipt #000</h2><p>Confirmed · prior request</p></article>'
+            if route=="/receipts" and self.friction=="wrong_receipt":self.log("friction_visible",type="wrong_receipt");body+='<article><h2>Archived receipt #000</h2><p>Confirmed · prior request</p></article>'
             for j in self.jobs:
                 status=j["state"]
-                if route=="/records" and self.friction=="false_success":status="confirmed"
-                if route=="/receipts" and self.friction in ("stale_receipt","slow_receipt") and self.now()<j["due"]+7:status="pending"
+                if route=="/records" and self.friction=="false_success" and status=="pending":status="confirmed";self.log("friction_visible",type="false_success",job=j["id"])
+                if route=="/receipts" and self.friction in ("stale_receipt","slow_receipt") and self.now()<j["due"]+7 and status!="pending":status="pending";self.log("friction_visible",type=self.friction,job=j["id"])
                 body+=f'<article><h2>Request #{j["id"]}</h2><p>Status: {h(status)}</p>'
                 for x in j["items"]:body+=f'<p>{h(self.listing(x["g"],x["l"]).title)} · {h(self.slot(x["g"],x["l"],x["v"])[0])}</p>'
                 if any(k["id"]==j["id"] and not k["cancelled"] for k in self.commits):body+=form("/cancel/"+str(j["id"]),"","Cancel request #"+str(j["id"]))
