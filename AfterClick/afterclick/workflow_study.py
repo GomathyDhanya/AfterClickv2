@@ -1,5 +1,5 @@
 """Browser-only matched study: qualify, then collect two randomized blocks of 80."""
-import copy, argparse, base64, csv, hashlib, itertools, json, os, random, time, urllib.request, urllib.error, platform
+import copy, shutil, subprocess, argparse, base64, csv, hashlib, itertools, json, os, random, time, urllib.request, urllib.error, platform
 from pathlib import Path
 from dataclasses import asdict
 from playwright.sync_api import sync_playwright
@@ -262,6 +262,31 @@ def episode(browser,case,friction,deadline,args,root,oracle=False):
     save(root/"result.json",result)
     return result
 
+def reuse_qualification(source,dest,manifest,cells,budgets,key):
+    # Reuse only the exact calibrated predecessor's scripted results. Model
+    # settings can change because qualification never calls the endpoint.
+    p=Path(__file__).parent
+    old_runner=subprocess.check_output(["git","show","5a531cc81bf754076eaa22307b651d1893e10add:AfterClick/afterclick/workflow_study.py"],cwd=p)
+    expected=hashlib.sha256(b"".join([(p/"workflow_catalog.py").read_bytes(),(p/"workflow_world.py").read_bytes(),(p/"workflow_calibrate.py").read_bytes(),old_runner,(p/"browser/driver.py").read_bytes()])).hexdigest()
+    old=json.loads((source/"manifest.json").read_text())
+    if old.get("source")!=expected:raise SystemExit("Prior qualification source differs; cannot reuse")
+    if old.get("budgets")!=budgets:raise SystemExit("Prior qualification budgets differ; cannot reuse")
+    for k in ("pace","recovery"):
+        if old["settings"][k]!=manifest["settings"][k]:raise SystemExit("Prior qualification timing differs: "+k)
+    target=dest/"qualification"
+    if target.exists():raise SystemExit("Qualification destination exists; use a fresh output directory")
+    paths=[]
+    for c,f,d in cells:
+        name=key(c,f,d);path=source/"qualification"/name
+        result=json.loads((path/"result.json").read_text())
+        cfg=json.loads((path/"config.json").read_text());b=budgets["cases"][c.id]
+        if not (result["qualified"] and result["safe_completion"] and cfg["source"]==expected and cfg["oracle"] and cfg["case"]["id"]==c.id and cfg["friction"]==f and cfg["deadline"]==b[d] and cfg["steps"]==b["steps"] and cfg["total_tokens"]==b["total_tokens"] and cfg["external_at"]==b["external_at"]):
+            raise SystemExit("Cannot reuse qualification: "+name)
+        paths.append(path)
+    for path in paths:shutil.copytree(path,target/path.name)
+    save(dest/"qualification_provenance.json",dict(source=str(source.resolve()),source_fingerprint=expected,cells=len(paths)))
+    print("Reused qualified cells:",len(paths),flush=True)
+
 def matrix():
     return list(itertools.product(CASES,[False,True],["tight","lenient"]))
 def main():
@@ -277,6 +302,7 @@ def main():
     p.add_argument("--reasoning-effort",default="none");p.add_argument("--repetitions",type=int,default=2)
     p.add_argument("--seed",type=int,default=741);p.add_argument("--qualify-only",action="store_true");p.add_argument("--plan",action="store_true")
     p.add_argument("--case",choices=list(BY_ID))
+    p.add_argument("--reuse-qualification",type=Path,help="Reuse verified qualification results from the calibrated predecessor")
     a=p.parse_args()
     if not 0<a.tight<a.lenient or min(a.recovery,a.pace)<0 or a.repetitions<1:p.error("Invalid timing or repetitions")
     if a.steps<1 or a.max_tokens<1 or a.total_tokens<0:p.error("Invalid budgets")
@@ -295,10 +321,12 @@ def main():
     if a.plan:print(json.dumps(ordered,indent=2));return
     if not a.qualify_only and not(a.endpoint and a.model):p.error("Set RELAY_ENDPOINT and RELAY_MODEL")
     a.out.mkdir(parents=True,exist_ok=True)
-    manifest=dict(source=fingerprint(),budgets=budgets,settings={k:v for k,v in vars(a).items() if k not in ("out","qualify_only","plan","budgets")},plan=ordered)
+    manifest=dict(source=fingerprint(),budgets=budgets,settings={k:v for k,v in vars(a).items() if k not in ("out","qualify_only","plan","budgets","reuse_qualification")},plan=ordered)
     # Qualification-only and model collection must use same model/settings or separate roots.
     path=a.out/"manifest.json"
     if path.exists() and json.loads(path.read_text())!=manifest:raise SystemExit("Manifest differs: use a new output directory")
+    if a.reuse_qualification and not path.exists():
+        reuse_qualification(a.reuse_qualification,a.out,manifest,cells,budgets,key)
     save(path,manifest)
     with sync_playwright() as pw,pw.chromium.launch() as browser:
         def run(c,f,d,root,oracle=False):
