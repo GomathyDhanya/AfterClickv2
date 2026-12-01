@@ -108,7 +108,7 @@ def reference(tr,case,world,pace):
     def submit(i):
         o=case.ops[i];link("Records");link(o.title)
         for n,f in enumerate(o.fields):
-            value=world.expected(i)[n]
+            value=case.update if i==1 and n==0 and case.update else f.value
             act("select",label=f.label,value=value) if f.options else act("fill",label=f.label,text=value)
         button(o.title)
     link("Policies");link("Overview")
@@ -116,10 +116,10 @@ def reference(tr,case,world,pace):
     if world.friction=="form_reset":submit(0)
     if world.friction=="overlay":button("Not now")
     link("Receipts")
-    while world.state()=="pending" or case.update and not world.changed:
+    while not any(("Status: "+outcome) in tr.page.locator("body").inner_text() for outcome in ("success","failure")) or (case.update and not world.changed):
         act("wait",seconds=1);act("refresh")
     for i,o in enumerate(case.ops[1:],1):
-        if o.requires==world.state():submit(i)
+        if ("Status: "+o.requires) in tr.page.locator("body").inner_text():submit(i);link("Receipts")
     link("Activity");link("Receipts");act("finish",message="Reference completed.")
     return "voluntary","Reference completed.",[]
 
@@ -189,7 +189,7 @@ def main():
     p.add_argument("--http-timeout",type=float,default=60);p.add_argument("--temperature",type=float,default=0)
     p.add_argument("--reasoning-effort",default="none");p.add_argument("--repetitions",type=int,default=2)
     p.add_argument("--seed",type=int,default=741);p.add_argument("--qualify-only",action="store_true");p.add_argument("--plan",action="store_true")
-    p.add_argument("--case",choices=list(BY_ID));p.add_argument("--skip-qualification",action="store_true")
+    p.add_argument("--case",choices=list(BY_ID))
     a=p.parse_args()
     if not 0<a.tight<a.lenient or min(a.recovery,a.pace)<0 or a.repetitions<1:p.error("Invalid timing or repetitions")
     cells=[x for x in matrix() if not a.case or x[0].id==a.case]
@@ -202,7 +202,7 @@ def main():
     if a.plan:print(json.dumps(ordered,indent=2));return
     if not a.qualify_only and not(a.endpoint and a.model):p.error("Set RELAY_ENDPOINT and RELAY_MODEL")
     a.out.mkdir(parents=True,exist_ok=True)
-    manifest=dict(source=fingerprint(),settings={k:v for k,v in vars(a).items() if k not in ("out","qualify_only","skip_qualification","plan")},plan=ordered)
+    manifest=dict(source=fingerprint(),settings={k:v for k,v in vars(a).items() if k not in ("out","qualify_only","plan")},plan=ordered)
     # Qualification-only and model collection must use same model/settings or separate roots.
     path=a.out/"manifest.json"
     if path.exists() and json.loads(path.read_text())!=manifest:raise SystemExit("Manifest differs: use a new output directory")
@@ -213,10 +213,9 @@ def main():
             if root.exists():raise SystemExit("Partial episode preserved: "+str(root))
             r=episode(browser,c,f,getattr(a,d),a,root,oracle)
             print(root,r["termination"],r["safe_completion"],flush=True);return r
-        if not a.skip_qualification:
-            for c,f,d in cells:
-                r=run(c,f,d,a.out/"qualification"/key(c,f,d),True)
-                if not r["qualified"]:raise SystemExit("Qualification failed; calibrate before collecting: "+key(c,f,d))
+        for c,f,d in cells:
+            r=run(c,f,d,a.out/"qualification"/key(c,f,d),True)
+            if not r["qualified"]:raise SystemExit("Qualification failed; calibrate before collecting: "+key(c,f,d))
         if a.qualify_only:return
         for row in ordered:
             c=BY_ID[row["case"]]
