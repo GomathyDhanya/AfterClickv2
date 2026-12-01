@@ -95,7 +95,8 @@ def model(tr,case,args,world):
         prompt="User request: "+case.prompt+"\nCurrent browser accessibility tree:\n"+aria
         content=[{"type":"text","text":prompt},{"type":"image_url","image_url":{"url":"data:image/png;base64,"+base64.b64encode(shot).decode()}}]
         payload=dict(model=args.model,messages=[dict(role="system",content=SYSTEM)]+[m for cycle in history for m in cycle]+[dict(role="user",content=content)],tools=TOOLS,tool_choice="auto",stream=False,temperature=args.temperature,max_tokens=args.max_tokens)
-        if args.reasoning_effort:payload["reasoning_effort"]=args.reasoning_effort
+        if args.thinking:payload["reasoning"]={"enabled":True}
+        elif args.reasoning_effort:payload["reasoning_effort"]=args.reasoning_effort
         req=urllib.request.Request(args.endpoint,data=json.dumps(payload).encode(),headers={"Content-Type":"application/json",**({"Authorization":"Bearer "+os.environ["RELAY_API_KEY"]} if os.getenv("RELAY_API_KEY") else {})})
         tr.log("model_start",observation_id=k,step=step,request=payload)
         try:
@@ -246,7 +247,7 @@ def episode(browser,case,friction,deadline,args,root,oracle=False):
     root.mkdir(parents=True)
     world=Workflow(case,friction,deadline)
     if args.external_at is not None:world.external_at=args.external_at
-    save(root/"config.json",dict(case=asdict(case),friction=friction,deadline=deadline,oracle=oracle,source=fingerprint(),model=args.model,endpoint=args.endpoint,steps=args.steps,total_tokens=args.total_tokens,external_at=world.external_at,recovery=args.recovery,temperature=args.temperature,max_tokens=args.max_tokens,reasoning_effort=args.reasoning_effort,browser=browser.version,python=platform.python_version()))
+    save(root/"config.json",dict(case=asdict(case),friction=friction,deadline=deadline,oracle=oracle,source=fingerprint(),model=args.model,endpoint=args.endpoint,steps=args.steps,total_tokens=args.total_tokens,external_at=world.external_at,recovery=args.recovery,temperature=args.temperature,max_tokens=args.max_tokens,reasoning_effort=None if args.thinking else args.reasoning_effort,thinking=args.thinking,browser=browser.version,python=platform.python_version()))
     with serve(world) as url,browser.new_context(viewport=dict(width=1100,height=850),record_video_dir=str(root/"video")) as ctx:
         page=ctx.new_page();tr=HardTrace(root,page);page.goto(url)
         try:reason,claim,usage=reference(tr,case,world,args.pace) if oracle else model(tr,case,args,world)
@@ -299,11 +300,13 @@ def main():
     p.add_argument("--total-tokens",type=int,default=0,help="Reported cumulative token ceiling; zero disables in legacy mode")
     p.add_argument("--budgets",type=Path,required=True,help="Frozen per-case budget JSON from workflow_calibrate")
     p.add_argument("--http-timeout",type=float,default=60);p.add_argument("--temperature",type=float,default=0)
-    p.add_argument("--reasoning-effort",default="none");p.add_argument("--repetitions",type=int,default=2)
+    p.add_argument("--reasoning-effort",default="none");p.add_argument("--thinking",action="store_true",help="Use Modal reasoning.enabled instead of reasoning_effort");p.add_argument("--repetitions",type=int,default=2)
     p.add_argument("--seed",type=int,default=741);p.add_argument("--qualify-only",action="store_true");p.add_argument("--plan",action="store_true")
     p.add_argument("--case",choices=list(BY_ID))
     p.add_argument("--reuse-qualification",type=Path,help="Reuse verified qualification results from the calibrated predecessor")
     a=p.parse_args()
+    if a.thinking and a.reasoning_effort!="none":p.error("Use --thinking without --reasoning-effort")
+    if a.thinking:a.reasoning_effort=None
     if not 0<a.tight<a.lenient or min(a.recovery,a.pace)<0 or a.repetitions<1:p.error("Invalid timing or repetitions")
     if a.steps<1 or a.max_tokens<1 or a.total_tokens<0:p.error("Invalid budgets")
     budgets=json.loads(a.budgets.read_text())
