@@ -78,6 +78,25 @@ class TestWorkflows(unittest.TestCase):
         self.assertFalse(a.available(g,l,v,True))
         self.assertTrue(b.available(g,l,v,True))
         self.assertFalse(b.available(g,l,v))
+    def test_split_independent_commitments(self):
+        w,clock=world("B02");prepare(w)
+        w.submit("Saved card",0);w.submit("Saved card",1)
+        clock.advance(7);w.tick()
+        self.assertEqual(len(w.commits),2)
+        self.assertFalse(w.result()["goal_met"])
+        w.submit("Saved card",2);clock.advance(7)
+        self.assertTrue(w.result()["safe_completion"])
+    def test_transfer_before_flight_confirmation(self):
+        w,clock=world("B02");prepare(w)
+        w.submit("Saved card",0);w.submit("Saved card",2)
+        clock.advance(7);w.tick()
+        self.assertIn("prerequisite_not_confirmed",w.jobs[1]["reasons"])
+        self.assertTrue(w.result()["historical_violation"])
+    def test_independent_resource_cutoffs(self):
+        w,clock=world("B01")
+        clock.advance(105)
+        self.assertFalse(w.available(1,"llm",1))
+        self.assertTrue(w.available(0,"student",0))
     def test_render_all_pages(self):
         for c in CASES:
             w,_=world(c.id,True)
