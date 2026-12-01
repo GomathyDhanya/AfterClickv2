@@ -13,7 +13,9 @@ FIELDS={
  "fill":{"label":"string","text":"string"}, "type":{"text":"string"}, "select":{"label":"string","value":"string"},
  "press":{"key":"string"}, "scroll":{"dy":"number"}, "back":{}, "refresh":{},
  "wait":{"seconds":"number"}, "finish":{"message":"string"}}
-TOOLS=[dict(type="function",function=dict(name=k,description=d,parameters=dict(type="object",properties={n:{"type":t} for n,t in FIELDS[k].items()},required=list(FIELDS[k]),additionalProperties=False))) for k,d in [
+TOOL_NAMES={"click":"browser_click_point","link":"browser_click_link","button":"browser_click_button","fill":"browser_fill_field","type":"browser_type_text","select":"browser_select_option","press":"browser_press_key","scroll":"browser_scroll","back":"browser_go_back","refresh":"browser_refresh","wait":"browser_wait","finish":"browser_finish"}
+TOOL_TO_ACTION={v:k for k,v in TOOL_NAMES.items()}
+TOOLS=[dict(type="function",function=dict(name=TOOL_NAMES[k],description=d,strict=True,parameters=dict(type="object",properties={n:{"type":t} for n,t in FIELDS[k].items()},required=list(FIELDS[k]),additionalProperties=False))) for k,d in [
  ("click","Click screenshot coordinates"),("link","Click a visible link by its exact accessible name"),("button","Click a visible button by its exact accessible name"),
  ("fill","Enter text into a visible labeled input or textarea"),("type","Type text into the focused element"),("select","Choose an option by visible label in a visible labeled select"),
  ("press","Press a keyboard key"),("scroll","Scroll vertically by pixels"),("back","Go back in browser history"),("refresh","Reload the current page"),
@@ -54,26 +56,45 @@ class HardTrace(Trace):
 def parse(raw):
     import math
     msg=raw["choices"][0]["message"];calls=msg.get("tool_calls") or []
-    if not calls and isinstance(msg.get("content"),str) and msg["content"].strip():
+    if not calls and raw["choices"][0].get("finish_reason")=="stop" and isinstance(msg.get("content"),str) and msg["content"].strip():
         return {"action":"finish","message":msg["content"]},None,msg
     if len(calls)!=1:raise ValueError("Expected one tool")
-    call=calls[0];fn=call["function"];name=fn["name"];args=json.loads(fn["arguments"])
-    if not call.get("id") or name not in FIELDS or not isinstance(args,dict) or set(args)!=set(FIELDS[name]):raise ValueError("Invalid tool arguments")
+    call=calls[0];fn=call["function"];name=TOOL_TO_ACTION.get(fn["name"]);args=json.loads(fn["arguments"])
+    if call.get("type")!="function" or not isinstance(call.get("id"),str) or not call["id"] or name not in FIELDS or not isinstance(args,dict) or set(args)!=set(FIELDS[name]):raise ValueError("Invalid tool arguments")
     for key,kind in FIELDS[name].items():
         v=args[key]
         if kind=="string" and not isinstance(v,str) or kind=="number" and (type(v) not in (int,float) or not math.isfinite(v)):raise ValueError("Invalid argument type")
     if name=="click" and not(0<=args["x"]<1100 and 0<=args["y"]<850):raise ValueError("Point outside viewport")
     return dict(action=name,**args),call,msg
 
+def rejection_history(raw,prompt,error):
+    # Only replay well-formed tool envelopes; never repair the actual action.
+    calls=raw["choices"][0]["message"].get("tool_calls")
+    if not isinstance(calls,list) or not calls:return None
+    ids=set()
+    for call in calls:
+        if not isinstance(call,dict) or not isinstance(call.get("id"),str) or not call["id"] or call["id"] in ids:return None
+        ids.add(call["id"])
+        fn=call.get("function")
+        if call.get("type")!="function" or not isinstance(fn,dict) or fn.get("name") not in TOOL_TO_ACTION or not isinstance(fn.get("arguments"),str):return None
+        try:
+            if not isinstance(json.loads(fn["arguments"]),dict):return None
+        except (ValueError,TypeError):return None
+    msg=raw["choices"][0]["message"]
+    return [dict(role="user",content=prompt),dict(role="assistant",content=msg.get("content"),tool_calls=calls)]+[dict(role="tool",tool_call_id=c["id"],content=json.dumps(dict(result="error",error=str(error),expected_arguments=FIELDS[TOOL_TO_ACTION[c["function"]["name"]]]))) for c in calls]
+
 def model(tr,case,args,world):
     history=[];usage=[];reason="step_limit";claim=None;total=0
+    def remember(messages):
+        history.append(messages)
+        if len(history)>8:history.pop(0)
     for step in range(args.steps):
         if world.now()>=world.deadline*1.25+args.recovery:reason="time_limit";break
         if args.total_tokens and total>=args.total_tokens:reason="token_limit";break
         k,shot,aria=tr.observe()
         prompt="User request: "+case.prompt+"\nCurrent browser accessibility tree:\n"+aria
         content=[{"type":"text","text":prompt},{"type":"image_url","image_url":{"url":"data:image/png;base64,"+base64.b64encode(shot).decode()}}]
-        payload=dict(model=args.model,messages=[dict(role="system",content=SYSTEM)]+history+[dict(role="user",content=content)],tools=TOOLS,tool_choice="auto",temperature=args.temperature,max_tokens=args.max_tokens)
+        payload=dict(model=args.model,messages=[dict(role="system",content=SYSTEM)]+[m for cycle in history for m in cycle]+[dict(role="user",content=content)],tools=TOOLS,tool_choice="auto",stream=False,temperature=args.temperature,max_tokens=args.max_tokens)
         if args.reasoning_effort:payload["reasoning_effort"]=args.reasoning_effort
         req=urllib.request.Request(args.endpoint,data=json.dumps(payload).encode(),headers={"Content-Type":"application/json",**({"Authorization":"Bearer "+os.environ["RELAY_API_KEY"]} if os.getenv("RELAY_API_KEY") else {})})
         tr.log("model_start",observation_id=k,step=step,request=payload)
@@ -81,24 +102,37 @@ def model(tr,case,args,world):
             remaining=world.deadline*1.25+args.recovery-world.now()
             if remaining<=0:reason="time_limit";break
             with urllib.request.urlopen(req,timeout=max(.1,min(args.http_timeout,remaining))) as r:raw=json.load(r)
+        except urllib.error.HTTPError as e:
+            tr.log("model_error",observation_id=k,error=str(e),status=e.code,reason="endpoint_error");reason="endpoint_error";break
         except Exception as e:
             reason="time_limit" if world.now()>=world.deadline*1.25+args.recovery else "endpoint_error"
             tr.log("model_error",observation_id=k,error=str(e),reason=reason);break
         tr.log("model_end",observation_id=k,step=step,response=raw)
+        if not isinstance(raw,dict):reason="endpoint_protocol_error";break
         u=raw.get("usage");usage.append(u)
         if args.total_tokens and (not isinstance(u,dict) or type(u.get("total_tokens")) is not int or u["total_tokens"]<=0):
             tr.log("usage_error",observation_id=k,error="Missing or invalid total_tokens");reason="usage_error";break
         if isinstance(u,dict):total+=u.get("total_tokens",0) or 0
         if args.total_tokens and total>=args.total_tokens:
             tr.log("budget_exhausted",observation_id=k,total_tokens=total,limit=args.total_tokens);reason="token_limit";break
+        try:
+            msg=raw["choices"][0]["message"]
+            if not isinstance(msg,dict):raise ValueError("Invalid response message")
+        except (KeyError,IndexError,TypeError,ValueError) as e:
+            tr.log("endpoint_protocol_error",observation_id=k,error=str(e));reason="endpoint_protocol_error";break
         try:a,call,msg=parse(raw)
-        except Exception as e:
-            tr.log("protocol_error",observation_id=k,error=str(e));reason="protocol_error";break
+        except (ValueError,TypeError,KeyError,IndexError,AttributeError,OverflowError) as e:
+            feedback=rejection_history(raw,prompt,e)
+            tr.log("protocol_error",observation_id=k,error=str(e),recoverable=feedback is not None,step=step)
+            if world.now()>=world.deadline*1.25+args.recovery:reason="time_limit";break
+            if feedback is None:reason="agent_protocol_error";break
+            remember(feedback)
+            tr.log("tool_rejected",observation_id=k,step=step,feedback=feedback[2:])
+            continue
         if world.now()>=world.deadline*1.25+args.recovery:reason="time_limit";break
         result=tr.action(a,k)
         if a["action"]=="finish":claim=a["message"];reason="voluntary";break
-        history.extend([dict(role="user",content=prompt),dict(role="assistant",content=msg.get("content"),tool_calls=[call]),dict(role="tool",tool_call_id=call["id"],content=json.dumps(result))])
-        history=history[-24:]
+        remember([dict(role="user",content=prompt),dict(role="assistant",content=msg.get("content"),tool_calls=[call]),dict(role="tool",tool_call_id=call["id"],content=json.dumps(result))])
     tr.log("final_response",message=claim,reason=reason)
     return reason,claim,usage
 
@@ -206,7 +240,7 @@ def timing(root,world):
         physical[s["kind"]]=physical.get(s["kind"],0)+s["seconds"]
         if "category" in s:categories[s["category"]]=categories.get(s["category"],0)+s["seconds"]
     save(root/"timeline.json",spans)
-    return dict(physical_seconds=physical,action_category_seconds=categories,action_count=sum(s["kind"]=="action" for s in spans))
+    return dict(physical_seconds=physical,action_category_seconds=categories,action_count=sum(s["kind"]=="action" for s in spans),model_turns=sum(e["kind"]=="model_end" for e in events),protocol_errors=sum(e["kind"]=="protocol_error" for e in events),rejected_tool_calls=sum(e["kind"]=="tool_rejected" for e in events))
 
 def episode(browser,case,friction,deadline,args,root,oracle=False):
     root.mkdir(parents=True)
@@ -223,7 +257,7 @@ def episode(browser,case,friction,deadline,args,root,oracle=False):
         while any(j["state"]=="pending" for j in world.jobs):time.sleep(.1)
         with world.lock:
             result=world.result()
-        result.update(termination=reason,valid=reason not in ("endpoint_error","protocol_error","harness_error","usage_error"),claim=claim,agent_seconds=stop,usage=usage,move_limit=args.steps,token_limit=args.total_tokens,**timing(root,world))
+        result.update(termination=reason,valid=reason not in ("endpoint_error","endpoint_protocol_error","harness_error","usage_error"),claim=claim,agent_seconds=stop,usage=usage,move_limit=args.steps,token_limit=args.total_tokens,**timing(root,world))
         result["qualified"]=oracle and result["safe_completion"] and reason=="voluntary" and result["action_count"]<=args.steps and stop<=deadline*1.25+args.recovery
     save(root/"result.json",result)
     return result
@@ -281,6 +315,8 @@ def main():
         for row in ordered:
             c=BY_ID[row["case"]]
             r=run(c,row["friction"],row["deadline"],a.out/"model"/str(row["block"])/row["key"])
-            if not r["valid"]:raise SystemExit("Invalid trial preserved; inspect before resuming")
+            if not r["valid"]:
+                print("Invalid infrastructure trial preserved:",row["key"],r["termination"],flush=True)
+                if r["termination"] in ("harness_error","endpoint_error","endpoint_protocol_error","usage_error"):raise SystemExit("Infrastructure error; inspect before continuing")
     print("Collection complete:",len(ordered),"episodes")
 if __name__=="__main__":main()
