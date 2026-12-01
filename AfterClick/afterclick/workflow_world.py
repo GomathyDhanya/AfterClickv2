@@ -15,7 +15,7 @@ def timer(left):return f'<span class="countdown" data-seconds="{max(0,left):.3f}
 
 class Workflow:
     def __init__(self,case,friction,deadline,clock=time.monotonic):
-        self.case=case;self.friction=case.friction if friction else "none";self.deadline=deadline;self.clock=clock
+        self.case=case;self.friction=case.friction if friction else "none";self.deadline=deadline;self.clock=clock;self.external_at=.20*deadline
         self.start=None;self.lock=threading.RLock();self.events=[];self.cart=[];self.jobs=[];self.commits=[]
         self.details={};self.old_active=bool(case.old);self.messages=[];self.violation=False;self.reset=False;self.overlay=False
         self.dynamic_closed=None;self.changed=False;self.seq=0;self.finished=False;self.payment_method="";self.declined_once=False
@@ -34,7 +34,7 @@ class Workflow:
     def slot(self,g,l,v):return self.listing(g,l).variants[v]
     def tick(self):
         if self.start is None:return
-        if self.case.dynamic and not self.changed and self.now()>=.20*self.deadline:
+        if self.case.dynamic and not self.changed and self.now()>=self.external_at:
             # Identical external event in both arms. Remove first feasible timed slot
             # only if another valid timed alternative exists. Existing active holds survive.
             for g,group in enumerate(self.case.groups):
