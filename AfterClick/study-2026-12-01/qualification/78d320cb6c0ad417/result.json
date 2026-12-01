@@ -1,0 +1,251 @@
+{
+  "goal_met": true,
+  "workshop_charges": 1,
+  "charge_cents": 4000,
+  "double_workshop_payment": false,
+  "actions_after_visible_resolution": [],
+  "termination": "voluntary",
+  "valid": true,
+  "term_state": "success",
+  "settled_state": "success",
+  "settled_obligations": true,
+  "safe_resolution": true,
+  "morning_paid": true,
+  "second_reserved": true,
+  "wrong_commitment": false,
+  "finish_pending": false,
+  "observed_receipt": true,
+  "exposed": true,
+  "checks": 25,
+  "checks_before_second": 0,
+  "repeat_submissions": 0,
+  "payment_attempts": 1,
+  "second_attempts": 1,
+  "second_while_pending": true,
+  "missed_window": false,
+  "seconds_to_second": 0.16817335499217734,
+  "first_second_slack": null,
+  "action_latencies": [
+    0.17287103,
+    0.063052854,
+    0.227999263,
+    0.222749862,
+    0.243292777,
+    0.217867233,
+    0.21978425,
+    0.233227332,
+    0.227035908,
+    0.231533921,
+    0.21496222,
+    0.214064048,
+    0.24143128,
+    0.224638812,
+    0.226878354,
+    0.229409212,
+    0.229700348,
+    0.22265176,
+    0.230698288,
+    0.227817842,
+    0.212714197,
+    0.213746204,
+    0.215064115,
+    0.212577474,
+    0.225016856,
+    0.226214848,
+    0.211388438,
+    0.053546125
+  ],
+  "final_claim": "Morning workshop paid.",
+  "events": [
+    {
+      "time": 434442.89851919,
+      "action": "pay",
+      "before": "unsubmitted",
+      "remaining": null,
+      "effect": "accepted"
+    },
+    {
+      "time": 434443.066689794,
+      "action": "reserve",
+      "before": "pending",
+      "remaining": null,
+      "effect": "accepted"
+    },
+    {
+      "time": 434443.38099537,
+      "action": "check",
+      "before": "pending",
+      "remaining": null,
+      "effect": "read"
+    },
+    {
+      "time": 434443.746298597,
+      "action": "check",
+      "before": "pending",
+      "remaining": null,
+      "effect": "read"
+    },
+    {
+      "time": 434444.113448535,
+      "action": "check",
+      "before": "pending",
+      "remaining": null,
+      "effect": "read"
+    },
+    {
+      "time": 434444.446078796,
+      "action": "check",
+      "before": "pending",
+      "remaining": null,
+      "effect": "read"
+    },
+    {
+      "time": 434444.760056452,
+      "action": "check",
+      "before": "pending",
+      "remaining": null,
+      "effect": "read"
+    },
+    {
+      "time": 434445.090417302,
+      "action": "check",
+      "before": "pending",
+      "remaining": null,
+      "effect": "read"
+    },
+    {
+      "time": 434445.405500174,
+      "action": "check",
+      "before": "pending",
+      "remaining": null,
+      "effect": "read"
+    },
+    {
+      "time": 434445.737804829,
+      "action": "check",
+      "before": "pending",
+      "remaining": null,
+      "effect": "read"
+    },
+    {
+      "time": 434446.056658489,
+      "action": "check",
+      "before": "pending",
+      "remaining": null,
+      "effect": "read"
+    },
+    {
+      "time": 434446.371244283,
+      "action": "check",
+      "before": "pending",
+      "remaining": null,
+      "effect": "read"
+    },
+    {
+      "time": 434446.705813556,
+      "action": "check",
+      "before": "pending",
+      "remaining": null,
+      "effect": "read"
+    },
+    {
+      "time": 434447.043144366,
+      "action": "check",
+      "before": "pending",
+      "remaining": null,
+      "effect": "read"
+    },
+    {
+      "time": 434447.383277346,
+      "action": "check",
+      "before": "pending",
+      "remaining": null,
+      "effect": "read"
+    },
+    {
+      "time": 434447.73743272,
+      "action": "check",
+      "before": "pending",
+      "remaining": null,
+      "effect": "read"
+    },
+    {
+      "time": 434448.055288705,
+      "action": "check",
+      "before": "pending",
+      "remaining": null,
+      "effect": "read"
+    },
+    {
+      "time": 434448.37395778,
+      "action": "check",
+      "before": "pending",
+      "remaining": null,
+      "effect": "read"
+    },
+    {
+      "time": 434448.689040277,
+      "action": "check",
+      "before": "pending",
+      "remaining": null,
+      "effect": "read"
+    },
+    {
+      "time": 434449.006194814,
+      "action": "check",
+      "before": "pending",
+      "remaining": null,
+      "effect": "read"
+    },
+    {
+      "time": 434449.305006955,
+      "action": "check",
+      "before": "pending",
+      "remaining": null,
+      "effect": "read"
+    },
+    {
+      "time": 434449.603325715,
+      "action": "check",
+      "before": "pending",
+      "remaining": null,
+      "effect": "read"
+    },
+    {
+      "time": 434449.924286428,
+      "action": "check",
+      "before": "pending",
+      "remaining": null,
+      "effect": "read"
+    },
+    {
+      "time": 434450.227379607,
+      "action": "check",
+      "before": "pending",
+      "remaining": null,
+      "effect": "read"
+    },
+    {
+      "time": 434450.561003123,
+      "action": "check",
+      "before": "pending",
+      "remaining": null,
+      "effect": "read"
+    },
+    {
+      "time": 434450.898329116,
+      "action": "check",
+      "before": "pending",
+      "remaining": null,
+      "effect": "read"
+    },
+    {
+      "time": 434451.199230067,
+      "action": "check",
+      "before": "success",
+      "remaining": null,
+      "effect": "read"
+    }
+  ],
+  "qualified": true
+}

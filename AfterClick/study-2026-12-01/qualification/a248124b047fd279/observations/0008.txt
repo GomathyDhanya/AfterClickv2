@@ -1,0 +1,10 @@
+- heading "TechConnect attendee desk" [level=1]
+- heading "Morning workshop" [level=2]
+- paragraph: Workshop fee $40
+- paragraph: Morning payment declined.
+- button "Submit morning payment"
+- button "View payment receipt"
+- heading "Afternoon workshop" [level=2]
+- paragraph: Workshop fee $40
+- paragraph: "Reservation window: 3 s remaining"
+- button "Reserve afternoon workshop"

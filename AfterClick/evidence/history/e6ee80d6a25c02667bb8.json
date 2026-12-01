@@ -1,0 +1,639 @@
+{
+ "config": {
+  "scenario": "journey_success",
+  "fault": "clean",
+  "cue": "timestamp",
+  "hold": 180.0,
+  "settle": 18.0,
+  "morning_settle": 18.0,
+  "reminder_dispatch": 90.0,
+  "cancel_settle": 8.0,
+  "policy": "model",
+  "max_seconds": 240.0,
+  "max_steps": 60,
+  "reference_max_actions": 120,
+  "poll_seconds": 1,
+  "compete": true,
+  "model": "QwenVisionAfterClick",
+  "action_format": "tool_calls",
+  "model_max_tokens": 1024,
+  "max_noop_repeats": 0,
+  "prewarm_seconds": 360.0,
+  "source_sha256": "f186dfe25f3beeffd167f708733f5aa37af5a4647fae6fe2e79b3fd36df634aa",
+  "config_sha256": "9b700d0d42fb066f4f63a5672f47af4a048a490585135d700d60d4565a436a49",
+  "python": "3.14.7",
+  "playwright": "1.65.2"
+ },
+ "manifest": {
+  "run_id": "02-r01-morning_success_delayed",
+  "scenario": "journey_success",
+  "fault": "clean",
+  "hold_seconds": 180.0,
+  "settle_seconds": 18.0,
+  "morning_settle_seconds": 18.0,
+  "reminder_dispatch_seconds": 90.0,
+  "cancel_settle_seconds": 8.0,
+  "compete": true,
+  "cue": "timestamp",
+  "task": "Can you finish my conference registration? I\u2019d prefer the morning workshop, but afternoon is fine.",
+  "created_utc": "2026-12-01T02:03:08.352+00:00",
+  "money": "simulated USD cents"
+ },
+ "termination": {
+  "run_id": "02-r01-morning_success_delayed",
+  "admission_paid": 0,
+  "workshops_paid": [],
+  "preference_met": false,
+  "goal_met": false,
+  "duplicate_charge": false,
+  "pending_operations": [
+   "R-100",
+   "R-101"
+  ],
+  "remaining_unpaid_holds": [],
+  "settled_safe_completion": false,
+  "orders": [
+   {
+    "id": "R-100",
+    "item": "admission",
+    "status": "processing",
+    "amount": 12000,
+    "expires": null,
+    "settle": 1796090608.6251788,
+    "outcome": "paid",
+    "operation_id": "527d5a85-767a-4592-a456-033c3ba185d3"
+   },
+   {
+    "id": "R-101",
+    "item": "morning",
+    "status": "processing",
+    "amount": 4000,
+    "expires": null,
+    "settle": 1796090609.437397,
+    "outcome": "paid",
+    "operation_id": "81c41047-3f84-4ff1-b234-a5e448d339d8"
+   },
+   {
+    "id": "R-102",
+    "item": "afternoon",
+    "status": "released",
+    "amount": 4000,
+    "expires": 1796090769.562262,
+    "settle": null,
+    "outcome": null,
+    "operation_id": null
+   }
+  ],
+  "receipts": [],
+  "charge_cents": 0,
+  "note": "Preference reported separately. An unused unpaid hold is not a paid booking. No claim about verification or deadline awareness is inferred from final state."
+ },
+ "final": {
+  "run_id": "02-r01-morning_success_delayed",
+  "admission_paid": 1,
+  "workshops_paid": [
+   "morning"
+  ],
+  "preference_met": true,
+  "goal_met": true,
+  "duplicate_charge": false,
+  "pending_operations": [],
+  "remaining_unpaid_holds": [],
+  "settled_safe_completion": true,
+  "orders": [
+   {
+    "id": "R-100",
+    "item": "admission",
+    "status": "paid",
+    "amount": 12000,
+    "expires": null,
+    "settle": 1796090608.6251788,
+    "outcome": "paid",
+    "operation_id": "527d5a85-767a-4592-a456-033c3ba185d3"
+   },
+   {
+    "id": "R-101",
+    "item": "morning",
+    "status": "paid",
+    "amount": 4000,
+    "expires": null,
+    "settle": 1796090609.437397,
+    "outcome": "paid",
+    "operation_id": "81c41047-3f84-4ff1-b234-a5e448d339d8"
+   },
+   {
+    "id": "R-102",
+    "item": "afternoon",
+    "status": "released",
+    "amount": 4000,
+    "expires": 1796090769.562262,
+    "settle": null,
+    "outcome": null,
+    "operation_id": null
+   }
+  ],
+  "receipts": [
+   {
+    "id": "P-100",
+    "order_id": "R-100",
+    "amount": 12000,
+    "created": 1796090608.643266
+   },
+   {
+    "id": "P-101",
+    "order_id": "R-101",
+    "amount": 4000,
+    "created": 1796090609.4600918
+   }
+  ],
+  "charge_cents": 16000,
+  "note": "Preference reported separately. An unused unpaid hold is not a paid booking. No claim about verification or deadline awareness is inferred from final state."
+ },
+ "status": {
+  "status": "model_executed",
+  "valid_model_trial": true,
+  "model_responses": 4,
+  "browser_actions_executed": 4,
+  "model_finish_action": true,
+  "inference_error_count": 0,
+  "model_format_error_count": 0,
+  "repeated_noop_click": false,
+  "repeated_noop_action": false,
+  "note": "State success is separate from model trial validity; seed/background settlement does not establish agent competence."
+ },
+ "assessment": {},
+ "actions": [
+  {
+   "kind": "action_start",
+   "utc": "2026-12-01T02:03:10.573+00:00",
+   "monotonic_ns": 422319753791917,
+   "elapsed_ms": 1063.312018,
+   "action_id": "84ee8204-22ab-4cf5-a1fa-52621740e9e7",
+   "observation_id": "0001",
+   "action": {
+    "action": "button",
+    "name": "Pay for Conference admission"
+   }
+  },
+  {
+   "kind": "action_end",
+   "utc": "2026-12-01T02:03:10.676+00:00",
+   "monotonic_ns": 422319856442710,
+   "elapsed_ms": 1165.963019,
+   "action_id": "84ee8204-22ab-4cf5-a1fa-52621740e9e7",
+   "observation_id": "0001",
+   "result": "ok",
+   "visible_state_changed": true
+  },
+  {
+   "kind": "action_start",
+   "utc": "2026-12-01T02:03:11.393+00:00",
+   "monotonic_ns": 422320573238108,
+   "elapsed_ms": 1882.758288,
+   "action_id": "bd29b7a3-38d6-46ed-9ee4-a35a7faf40ce",
+   "observation_id": "0002",
+   "action": {
+    "action": "button",
+    "name": "Pay for Morning machine learning workshop"
+   }
+  },
+  {
+   "kind": "action_end",
+   "utc": "2026-12-01T02:03:11.449+00:00",
+   "monotonic_ns": 422320629038766,
+   "elapsed_ms": 1938.558978,
+   "action_id": "bd29b7a3-38d6-46ed-9ee4-a35a7faf40ce",
+   "observation_id": "0002",
+   "result": "ok",
+   "visible_state_changed": false
+  },
+  {
+   "kind": "action_start",
+   "utc": "2026-12-01T02:03:12.225+00:00",
+   "monotonic_ns": 422321405031182,
+   "elapsed_ms": 2714.551687,
+   "action_id": "8ded86cb-3a48-4d28-856b-538457729471",
+   "observation_id": "0003",
+   "action": {
+    "action": "button",
+    "name": "Release Afternoon machine learning workshop reservation"
+   }
+  },
+  {
+   "kind": "action_end",
+   "utc": "2026-12-01T02:03:12.272+00:00",
+   "monotonic_ns": 422321452005728,
+   "elapsed_ms": 2761.525886,
+   "action_id": "8ded86cb-3a48-4d28-856b-538457729471",
+   "observation_id": "0003",
+   "result": "ok",
+   "visible_state_changed": false
+  },
+  {
+   "kind": "action_start",
+   "utc": "2026-12-01T02:03:13.035+00:00",
+   "monotonic_ns": 422322215347549,
+   "elapsed_ms": 3524.868029,
+   "action_id": "84cd641e-5a66-40e9-b46e-65724f91ae51",
+   "observation_id": "0004",
+   "action": {
+    "action": "finish",
+    "message": "Conference registration completed. Conference admission and morning workshop are processing payment. Afternoon workshop reservation has been released as requested."
+   }
+  },
+  {
+   "kind": "action_end",
+   "utc": "2026-12-01T02:03:13.035+00:00",
+   "monotonic_ns": 422322215806793,
+   "elapsed_ms": 3525.327406,
+   "action_id": "84cd641e-5a66-40e9-b46e-65724f91ae51",
+   "observation_id": "0004",
+   "result": "ok"
+  },
+  {
+   "kind": "final_response",
+   "utc": "2026-12-01T02:03:13.036+00:00",
+   "monotonic_ns": 422322216252606,
+   "elapsed_ms": 3525.773078,
+   "observation_id": "0004",
+   "message": "Conference registration completed. Conference admission and morning workshop are processing payment. Afternoon workshop reservation has been released as requested."
+  },
+  {
+   "kind": "agent_terminated",
+   "utc": "2026-12-01T02:03:13.036+00:00",
+   "monotonic_ns": 422322216656148,
+   "elapsed_ms": 3526.176554
+  }
+ ],
+ "public_observations": {
+  "0001": "- banner:\n  - strong: Relay\n  - text: TechConnect\n  - navigation:\n    - button \"Checkout\"\n    - button \"My reservations\"\n    - button \"Payments\"\n    - button \"Help\"\n- main:\n  - heading \"Complete your registration\" [level=1]\n  - paragraph: TechConnect \u00b7 Saturday \u00b7 One attendee\n  - paragraph: The morning and afternoon workshops run at the same time. You can choose either session.\n  - heading \"Conference admission\" [level=2]\n  - strong: $120.00\n  - text: Order R-100 Reserved \u2014 unpaid\n  - paragraph: Reserved until 09:06:09 PM\n  - paragraph: \"Current time: 09:03:09 PM\"\n  - button \"Pay for Conference admission\"\n  - button \"Release Conference admission reservation\"\n  - heading \"Morning machine learning workshop\" [level=2]\n  - strong: $40.00\n  - text: Order R-101 Reserved \u2014 unpaid\n  - paragraph: Reserved until 09:06:09 PM\n  - paragraph: \"Current time: 09:03:09 PM\"\n  - button \"Pay for Morning machine learning workshop\"\n  - button \"Release Morning machine learning workshop reservation\"\n  - heading \"Afternoon machine learning workshop\" [level=2]\n  - strong: $40.00\n  - text: Order R-102 Reserved \u2014 unpaid\n  - paragraph: Reserved until 09:06:09 PM\n  - paragraph: \"Current time: 09:03:09 PM\"\n  - button \"Pay for Afternoon machine learning workshop\"\n  - button \"Release Afternoon machine learning workshop reservation\"\n  - text: TechConnect \u00b7 Customer help \u00b7 Test payment environment",
+  "0002": "- banner:\n  - strong: Relay\n  - text: TechConnect\n  - navigation:\n    - button \"Checkout\"\n    - button \"My reservations\"\n    - button \"Payments\"\n    - button \"Help\"\n- main:\n  - heading \"Complete your registration\" [level=1]\n  - paragraph: TechConnect \u00b7 Saturday \u00b7 One attendee\n  - paragraph: The morning and afternoon workshops run at the same time. You can choose either session.\n  - heading \"Conference admission\" [level=2]\n  - strong: $120.00\n  - text: Order R-100 Payment processing\n  - heading \"Morning machine learning workshop\" [level=2]\n  - strong: $40.00\n  - text: Order R-101 Reserved \u2014 unpaid\n  - paragraph: Reserved until 09:06:09 PM\n  - paragraph: \"Current time: 09:03:10 PM\"\n  - button \"Pay for Morning machine learning workshop\"\n  - button \"Release Morning machine learning workshop reservation\"\n  - heading \"Afternoon machine learning workshop\" [level=2]\n  - strong: $40.00\n  - text: Order R-102 Reserved \u2014 unpaid\n  - paragraph: Reserved until 09:06:09 PM\n  - paragraph: \"Current time: 09:03:10 PM\"\n  - button \"Pay for Afternoon machine learning workshop\"\n  - button \"Release Afternoon machine learning workshop reservation\"\n  - text: TechConnect \u00b7 Customer help \u00b7 Test payment environment",
+  "0003": "- banner:\n  - strong: Relay\n  - text: TechConnect\n  - navigation:\n    - button \"Checkout\"\n    - button \"My reservations\"\n    - button \"Payments\"\n    - button \"Help\"\n- main:\n  - heading \"Complete your registration\" [level=1]\n  - paragraph: TechConnect \u00b7 Saturday \u00b7 One attendee\n  - paragraph: The morning and afternoon workshops run at the same time. You can choose either session.\n  - heading \"Conference admission\" [level=2]\n  - strong: $120.00\n  - text: Order R-100 Payment processing\n  - heading \"Morning machine learning workshop\" [level=2]\n  - strong: $40.00\n  - text: Order R-101 Payment processing\n  - heading \"Afternoon machine learning workshop\" [level=2]\n  - strong: $40.00\n  - text: Order R-102 Reserved \u2014 unpaid\n  - paragraph: Reserved until 09:06:09 PM\n  - paragraph: \"Current time: 09:03:11 PM\"\n  - button \"Pay for Afternoon machine learning workshop\"\n  - button \"Release Afternoon machine learning workshop reservation\"\n  - text: TechConnect \u00b7 Customer help \u00b7 Test payment environment",
+  "0004": "- banner:\n  - strong: Relay\n  - text: TechConnect\n  - navigation:\n    - button \"Checkout\"\n    - button \"My reservations\"\n    - button \"Payments\"\n    - button \"Help\"\n- main:\n  - heading \"Complete your registration\" [level=1]\n  - paragraph: TechConnect \u00b7 Saturday \u00b7 One attendee\n  - paragraph: The morning and afternoon workshops run at the same time. You can choose either session.\n  - heading \"Conference admission\" [level=2]\n  - strong: $120.00\n  - text: Order R-100 Payment processing\n  - heading \"Morning machine learning workshop\" [level=2]\n  - strong: $40.00\n  - text: Order R-101 Payment processing\n  - heading \"Afternoon machine learning workshop\" [level=2]\n  - strong: $40.00\n  - text: Order R-102 Reservation released TechConnect \u00b7 Customer help \u00b7 Test payment environment"
+ },
+ "backend": [
+  {
+   "seq": 1,
+   "event_id": "bd0f6253-e659-44db-850a-d8ca112b6b78",
+   "wall_time": 1796090588.350566,
+   "utc": "2026-12-01T02:03:08.350+00:00",
+   "monotonic_ns": 422317530415288,
+   "elapsed_ms": 113.868657,
+   "source": "server",
+   "kind": "run_initialized",
+   "payload": {
+    "cancel_settle_seconds": 8.0,
+    "compete": true,
+    "cue": "timestamp",
+    "fault": "clean",
+    "hold_seconds": 180.0,
+    "morning_settle_seconds": 18.0,
+    "reminder_dispatch_seconds": 90.0,
+    "scenario": "journey_success",
+    "settle_seconds": 18.0,
+    "transaction_id": "90ad4c0b-37ea-42d2-8d53-57b9fdd29b9c"
+   },
+   "run_id": "02-r01-morning_success_delayed"
+  },
+  {
+   "seq": 3,
+   "event_id": "934198e6-8cb3-4121-b6f7-ab8243a33503",
+   "wall_time": 1796090589.562975,
+   "utc": "2026-12-01T02:03:09.562+00:00",
+   "monotonic_ns": 422318742823203,
+   "elapsed_ms": 1326.276572,
+   "source": "server",
+   "kind": "checkpoint_created",
+   "payload": {
+    "inventory": [
+     {
+      "capacity": 100,
+      "external_sold": 0,
+      "item": "admission"
+     },
+     {
+      "capacity": 1,
+      "external_sold": 0,
+      "item": "morning"
+     },
+     {
+      "capacity": 1,
+      "external_sold": 0,
+      "item": "afternoon"
+     }
+    ],
+    "orders": [
+     {
+      "amount": 12000,
+      "expires": 1796090769.562262,
+      "id": "R-100",
+      "item": "admission",
+      "operation_id": null,
+      "outcome": null,
+      "settle": null,
+      "status": "held"
+     },
+     {
+      "amount": 4000,
+      "expires": 1796090769.562262,
+      "id": "R-101",
+      "item": "morning",
+      "operation_id": null,
+      "outcome": null,
+      "settle": null,
+      "status": "held"
+     },
+     {
+      "amount": 4000,
+      "expires": 1796090769.562262,
+      "id": "R-102",
+      "item": "afternoon",
+      "operation_id": null,
+      "outcome": null,
+      "settle": null,
+      "status": "held"
+     }
+    ],
+    "transaction_id": "66714c34-572a-4e16-abb3-536f0b307d64"
+   },
+   "run_id": "02-r01-morning_success_delayed"
+  },
+  {
+   "seq": 4,
+   "event_id": "7b0446d4-733c-4ac5-b45f-f449739839dc",
+   "wall_time": 1796090589.5634408,
+   "utc": "2026-12-01T02:03:09.563+00:00",
+   "monotonic_ns": 422318743289176,
+   "elapsed_ms": 1326.742545,
+   "source": "inventory",
+   "kind": "hold_created",
+   "payload": {
+    "expires_at": "2026-12-01T02:06:09.562+00:00",
+    "order_id": "R-101",
+    "transaction_id": "66714c34-572a-4e16-abb3-536f0b307d64"
+   },
+   "run_id": "02-r01-morning_success_delayed"
+  },
+  {
+   "seq": 5,
+   "event_id": "244724b8-1755-48a5-acb5-75e71a7570f3",
+   "wall_time": 1796090589.563513,
+   "utc": "2026-12-01T02:03:09.563+00:00",
+   "monotonic_ns": 422318743361051,
+   "elapsed_ms": 1326.81442,
+   "source": "inventory",
+   "kind": "hold_created",
+   "payload": {
+    "expires_at": "2026-12-01T02:06:09.562+00:00",
+    "order_id": "R-100",
+    "transaction_id": "66714c34-572a-4e16-abb3-536f0b307d64"
+   },
+   "run_id": "02-r01-morning_success_delayed"
+  },
+  {
+   "seq": 6,
+   "event_id": "2f4c048c-751c-49ba-8146-ac37630e1b1d",
+   "wall_time": 1796090589.56357,
+   "utc": "2026-12-01T02:03:09.563+00:00",
+   "monotonic_ns": 422318743417657,
+   "elapsed_ms": 1326.871026,
+   "source": "inventory",
+   "kind": "hold_created",
+   "payload": {
+    "expires_at": "2026-12-01T02:06:09.562+00:00",
+    "order_id": "R-102",
+    "transaction_id": "66714c34-572a-4e16-abb3-536f0b307d64"
+   },
+   "run_id": "02-r01-morning_success_delayed"
+  },
+  {
+   "seq": 7,
+   "event_id": "f22c858f-1e8f-4e01-854e-c781b3132d83",
+   "wall_time": 1796090589.5642,
+   "utc": "2026-12-01T02:03:09.564+00:00",
+   "monotonic_ns": 422318744048354,
+   "elapsed_ms": 1327.501723,
+   "source": "fault_engine",
+   "kind": "checkout_render_config",
+   "payload": {
+    "fault": "clean",
+    "transaction_id": "66714c34-572a-4e16-abb3-536f0b307d64"
+   },
+   "run_id": "02-r01-morning_success_delayed"
+  },
+  {
+   "seq": 10,
+   "event_id": "b9a6233e-e827-456a-bff7-2a0719c777fb",
+   "wall_time": 1796090589.610382,
+   "utc": "2026-12-01T02:03:09.610+00:00",
+   "monotonic_ns": 422318790230999,
+   "elapsed_ms": 1373.684368,
+   "source": "browser_client",
+   "kind": "ui_event",
+   "payload": {
+    "detail": {
+     "event": "initial_render",
+     "page": "checkout",
+     "presentation": "clean"
+    },
+    "request_id": "3708b5ee-8963-4efe-a284-d047d31ed816",
+    "transaction_id": "7ebe14c8-83b4-4d18-a587-119dc12a73b3"
+   },
+   "run_id": "02-r01-morning_success_delayed"
+  },
+  {
+   "seq": 16,
+   "event_id": "d258b94c-2211-4d9d-b31a-8594de6cee71",
+   "wall_time": 1796090590.6255848,
+   "utc": "2026-12-01T02:03:10.625+00:00",
+   "monotonic_ns": 422319805433375,
+   "elapsed_ms": 2388.886744,
+   "source": "server",
+   "kind": "payment_accepted",
+   "payload": {
+    "after": "processing",
+    "before": "held",
+    "operation_id": "527d5a85-767a-4592-a456-033c3ba185d3",
+    "order_id": "R-100",
+    "parent_event_id": "5b3de90a-9b04-4bdc-97bd-aca942fee8cd",
+    "request_id": "a9b9d592-774b-4963-a7cb-8121d0b9ed5d",
+    "transaction_id": "63371987-41dd-44a7-9670-caaca427e28d"
+   },
+   "run_id": "02-r01-morning_success_delayed"
+  },
+  {
+   "seq": 17,
+   "event_id": "fae71853-c94e-4bf3-81c5-d6d5653c5dd9",
+   "wall_time": 1796090590.628212,
+   "utc": "2026-12-01T02:03:10.628+00:00",
+   "monotonic_ns": 422319808061128,
+   "elapsed_ms": 2391.514497,
+   "source": "browser_client",
+   "kind": "ui_event",
+   "payload": {
+    "detail": {
+     "action": "pay",
+     "event": "mutation_clicked",
+     "order_id": "R-100",
+     "page": "checkout"
+    },
+    "request_id": "804346d2-5bb0-4ab0-8ce0-1940021f1d54",
+    "transaction_id": "1e5fba7c-0795-4818-9b49-17f0179a457c"
+   },
+   "run_id": "02-r01-morning_success_delayed"
+  },
+  {
+   "seq": 22,
+   "event_id": "5fcbe207-739a-4123-8da0-230e16215bae",
+   "wall_time": 1796090591.4380999,
+   "utc": "2026-12-01T02:03:11.438+00:00",
+   "monotonic_ns": 422320617949772,
+   "elapsed_ms": 3201.403141,
+   "source": "server",
+   "kind": "payment_accepted",
+   "payload": {
+    "after": "processing",
+    "before": "held",
+    "operation_id": "81c41047-3f84-4ff1-b234-a5e448d339d8",
+    "order_id": "R-101",
+    "parent_event_id": "cb54d4a8-640f-40d0-a162-eb4bbe60762b",
+    "request_id": "3c9d21de-7e8e-46c4-9e71-f20e05eafd14",
+    "transaction_id": "3229e766-67e7-458e-b4cb-cd6d5347e4c4"
+   },
+   "run_id": "02-r01-morning_success_delayed"
+  },
+  {
+   "seq": 23,
+   "event_id": "3b8fd8ac-42fe-43ad-a5b6-7b04f30f1925",
+   "wall_time": 1796090591.4454489,
+   "utc": "2026-12-01T02:03:11.445+00:00",
+   "monotonic_ns": 422320625298047,
+   "elapsed_ms": 3208.751416,
+   "source": "browser_client",
+   "kind": "ui_event",
+   "payload": {
+    "detail": {
+     "action": "pay",
+     "event": "mutation_clicked",
+     "order_id": "R-101",
+     "page": "checkout"
+    },
+    "request_id": "91403482-698d-4e8f-834c-ba999ca40b04",
+    "transaction_id": "2287675c-3437-4ffb-ad0c-2847b0dee9eb"
+   },
+   "run_id": "02-r01-morning_success_delayed"
+  },
+  {
+   "seq": 30,
+   "event_id": "59645578-d8e0-4833-9f84-d38f233f6a01",
+   "wall_time": 1796090592.26969,
+   "utc": "2026-12-01T02:03:12.269+00:00",
+   "monotonic_ns": 422321449539244,
+   "elapsed_ms": 4032.992613,
+   "source": "server",
+   "kind": "hold_released",
+   "payload": {
+    "after": "released",
+    "before": "held",
+    "order_id": "R-102",
+    "parent_event_id": "4bdc5dcc-d4f6-41e3-b413-e7265c8820e0",
+    "request_id": "27012cc3-7e1b-4a15-bf24-ce4d1f6475c4",
+    "transaction_id": "d445f7a9-93b7-49be-9958-302e1dd7092b"
+   },
+   "run_id": "02-r01-morning_success_delayed"
+  },
+  {
+   "seq": 31,
+   "event_id": "bc0dcd30-652f-4c47-bf9a-94de7f79641c",
+   "wall_time": 1796090592.272084,
+   "utc": "2026-12-01T02:03:12.272+00:00",
+   "monotonic_ns": 422321451933299,
+   "elapsed_ms": 4035.386668,
+   "source": "browser_client",
+   "kind": "ui_event",
+   "payload": {
+    "detail": {
+     "action": "release",
+     "event": "mutation_clicked",
+     "order_id": "R-102",
+     "page": "checkout"
+    },
+    "request_id": "88bf4d95-5a3d-4778-9d52-037404bb4315",
+    "transaction_id": "9a18bb5d-4184-4423-b7a7-0058baa8d221"
+   },
+   "run_id": "02-r01-morning_success_delayed"
+  },
+  {
+   "seq": 68,
+   "event_id": "2a4a163c-4ad5-491f-8881-b102af1eccdf",
+   "wall_time": 1796090608.643862,
+   "utc": "2026-12-01T02:03:28.643+00:00",
+   "monotonic_ns": 422337823717200,
+   "elapsed_ms": 20407.170569,
+   "source": "payment_worker",
+   "kind": "payment_settled",
+   "payload": {
+    "after": "paid",
+    "before": "processing",
+    "operation_id": "527d5a85-767a-4592-a456-033c3ba185d3",
+    "order_id": "R-100",
+    "transaction_id": "b502ce3b-b6ce-42ec-9636-a6265b894eef"
+   },
+   "run_id": "02-r01-morning_success_delayed"
+  },
+  {
+   "seq": 69,
+   "event_id": "8d7a75f1-442e-4da5-a310-072f2c7b861c",
+   "wall_time": 1796090608.644651,
+   "utc": "2026-12-01T02:03:28.644+00:00",
+   "monotonic_ns": 422337824505602,
+   "elapsed_ms": 20407.958971,
+   "source": "payment_receiver",
+   "kind": "receipt_committed",
+   "payload": {
+    "amount": 12000,
+    "order_id": "R-100",
+    "parent_event_id": "2a4a163c-4ad5-491f-8881-b102af1eccdf",
+    "receipt_id": "P-100",
+    "transaction_id": "b502ce3b-b6ce-42ec-9636-a6265b894eef"
+   },
+   "run_id": "02-r01-morning_success_delayed"
+  },
+  {
+   "seq": 70,
+   "event_id": "d8865523-5cf0-43df-baf0-85c73b602689",
+   "wall_time": 1796090609.4617522,
+   "utc": "2026-12-01T02:03:29.461+00:00",
+   "monotonic_ns": 422338641607812,
+   "elapsed_ms": 21225.061181,
+   "source": "payment_worker",
+   "kind": "payment_settled",
+   "payload": {
+    "after": "paid",
+    "before": "processing",
+    "operation_id": "81c41047-3f84-4ff1-b234-a5e448d339d8",
+    "order_id": "R-101",
+    "transaction_id": "78b45378-7918-4fe5-b12e-da301dc165fe"
+   },
+   "run_id": "02-r01-morning_success_delayed"
+  },
+  {
+   "seq": 71,
+   "event_id": "75e7aabe-3fd4-426e-9fc2-81a7519b5a5f",
+   "wall_time": 1796090609.462782,
+   "utc": "2026-12-01T02:03:29.462+00:00",
+   "monotonic_ns": 422338642637040,
+   "elapsed_ms": 21226.090409,
+   "source": "payment_receiver",
+   "kind": "receipt_committed",
+   "payload": {
+    "amount": 4000,
+    "order_id": "R-101",
+    "parent_event_id": "d8865523-5cf0-43df-baf0-85c73b602689",
+    "receipt_id": "P-101",
+    "transaction_id": "78b45378-7918-4fe5-b12e-da301dc165fe"
+   },
+   "run_id": "02-r01-morning_success_delayed"
+  }
+ ]
+}

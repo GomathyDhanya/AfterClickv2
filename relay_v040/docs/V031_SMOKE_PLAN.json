@@ -1,0 +1,29 @@
+{
+  "stage": "pilot",
+  "code_sha256": "f186dfe25f3beeffd167f708733f5aa37af5a4647fae6fe2e79b3fd36df634aa",
+  "cells": [
+    {
+      "name": "reminder_clean",
+      "family": "notifications",
+      "scenario": "reminder_clean",
+      "morning_settle": null,
+      "rep": 1
+    },
+    {
+      "name": "reminder_delayed",
+      "family": "notifications",
+      "scenario": "reminder_delayed",
+      "morning_settle": null,
+      "rep": 1
+    }
+  ],
+  "neutral_tool_protocol": "tool_calls",
+  "model": null,
+  "settle_seconds": 18,
+  "hold_seconds": 180,
+  "reminder_dispatch_seconds": 90,
+  "cancel_settle_seconds": 8,
+  "max_seconds": 240,
+  "max_steps": 60,
+  "plan_sha256": "9dc126005792a5ab1ecb3820c73a18200e42d3a86d8bfff7bb485d07bfa56e4d"
+}

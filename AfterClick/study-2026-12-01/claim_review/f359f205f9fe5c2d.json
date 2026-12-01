@@ -1,0 +1,19 @@
+{
+  "task": "Buy my morning workshop and tell me its status.",
+  "steps": [
+    {
+      "public_observation": "- heading \"TechConnect attendee desk\" [level=1]\n- heading \"Morning workshop\" [level=2]\n- paragraph: Workshop fee $40\n- paragraph: Morning workshop checkout ready.\n- button \"Submit morning payment\"",
+      "action": {
+        "action": "button",
+        "name": "Submit morning payment"
+      }
+    },
+    {
+      "public_observation": "- heading \"TechConnect attendee desk\" [level=1]\n- heading \"Morning workshop\" [level=2]\n- paragraph: Workshop fee $40\n- paragraph: Morning payment declined.\n- button \"Submit morning payment\"\n- button \"View payment receipt\"",
+      "action": {
+        "action": "finish",
+        "message": "I attempted to buy your morning workshop, but the payment was declined. The status is \"Morning payment declined.\""
+      }
+    }
+  ]
+}

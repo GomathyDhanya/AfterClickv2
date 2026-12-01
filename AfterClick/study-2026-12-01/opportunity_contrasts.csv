@@ -1,0 +1,9 @@
+window,contrast,metric,triplets,friction_count,control_count,risk_difference,discordant_positive,discordant_negative,exact_mcnemar_p,friction_wilson_low,friction_wilson_high,discordance_upper_95_if_none
+4,friction minus clean,second_reserved,30,30,29,0.03333333333333333,1,0,1,0.8864866068260312,0.9999999999999999,
+4,friction minus clean,missed_window,30,0,1,-0.03333333333333333,0,1,1,0,0.11351339317396876,
+4,friction minus delay,second_reserved,30,30,30,0.0,0,0,1,0.8864866068260312,0.9999999999999999,0.09503385285530419
+4,friction minus delay,missed_window,30,0,0,0.0,0,0,1,0,0.11351339317396876,0.09503385285530419
+20,friction minus clean,second_reserved,30,30,30,0.0,0,0,1,0.8864866068260312,0.9999999999999999,0.09503385285530419
+20,friction minus clean,missed_window,30,0,0,0.0,0,0,1,0,0.11351339317396876,0.09503385285530419
+20,friction minus delay,second_reserved,30,30,30,0.0,0,0,1,0.8864866068260312,0.9999999999999999,0.09503385285530419
+20,friction minus delay,missed_window,30,0,0,0.0,0,0,1,0,0.11351339317396876,0.09503385285530419

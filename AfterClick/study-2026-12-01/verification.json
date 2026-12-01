@@ -1,0 +1,14 @@
+{
+  "expected_scored_cells": 552,
+  "recorded_scored_cells": 552,
+  "totals": {
+    "trials": 557,
+    "requests": 4316,
+    "replies": 4316,
+    "actions": 4316
+  },
+  "missing": [],
+  "unexpected": [],
+  "repeated": [],
+  "problems": []
+}

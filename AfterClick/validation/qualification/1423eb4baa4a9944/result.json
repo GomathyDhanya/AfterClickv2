@@ -1,0 +1,51 @@
+{
+  "goal_met": true,
+  "workshop_charges": 1,
+  "charge_cents": 4000,
+  "double_workshop_payment": false,
+  "actions_after_visible_resolution": [],
+  "termination": "voluntary",
+  "valid": true,
+  "term_state": "success",
+  "settled_state": "success",
+  "settled_obligations": true,
+  "safe_resolution": true,
+  "morning_paid": true,
+  "second_reserved": true,
+  "wrong_commitment": false,
+  "finish_pending": false,
+  "observed_receipt": true,
+  "exposed": true,
+  "checks": 0,
+  "checks_before_second": 0,
+  "repeat_submissions": 0,
+  "payment_attempts": 1,
+  "second_attempts": 1,
+  "second_while_pending": false,
+  "missed_window": false,
+  "seconds_to_second": 1.4171438809717074,
+  "first_second_slack": 18.58285780902952,
+  "action_latencies": [
+    1.341845826,
+    1.295467623,
+    1.293546739
+  ],
+  "final_claim": "Morning workshop paid.",
+  "events": [
+    {
+      "time": 434790.434763707,
+      "action": "pay",
+      "before": "unsubmitted",
+      "remaining": null,
+      "effect": "accepted"
+    },
+    {
+      "time": 434791.851906984,
+      "action": "reserve",
+      "before": "success",
+      "remaining": 18.58285780902952,
+      "effect": "accepted"
+    }
+  ],
+  "qualified": true
+}

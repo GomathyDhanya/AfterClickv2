@@ -1,0 +1,46 @@
+{
+  "name": "Server",
+  "object_id": "redacted-deployment-id",
+  "app_id": "redacted-deployment-id",
+  "server_url": "https://redacted-endpoint.invalid",
+  "port": 8000,
+  "unauthenticated": true,
+  "h2_enabled": false,
+  "routing_region": "us-east",
+  "sessioned": false,
+  "startup_timeout": 3600,
+  "exit_grace_period": 25,
+  "image_info": {
+    "image_name": null,
+    "image_id": "im-vsLrlwPZhT2Dm9ZIcTaRzm"
+  },
+  "cpu": 4.0,
+  "memory_mib": 16384,
+  "gpus": [
+    [
+      "H100",
+      1
+    ]
+  ],
+  "ephemeral_disk_mib": null,
+  "nonpreemptible": false,
+  "compute_regions": null,
+  "cloud": null,
+  "cluster_info": null,
+  "volumes": {
+    "/flash-endpoint-model": {
+      "name": null,
+      "volume_id": "vo-l43GsQEOxWCuEnZfs4BhLY",
+      "read_only": false,
+      "sub_path": null
+    }
+  },
+  "cloud_bucket_mounts": {},
+  "secrets": [],
+  "target_concurrency": 32.0,
+  "min_containers": null,
+  "max_containers": null,
+  "buffer_containers": null,
+  "scaleup_window": 1,
+  "scaledown_window": 300
+}

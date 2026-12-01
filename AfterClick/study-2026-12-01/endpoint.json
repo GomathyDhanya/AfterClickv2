@@ -1,0 +1,22 @@
+{
+  "name": "QwenVisionAfterClick",
+  "endpoint_id": "redacted-deployment-id",
+  "model_name": "QwenVisionAfterClick",
+  "repo_id": "Qwen/Qwen3.5-9B",
+  "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "volume_id": null,
+  "model_path": null,
+  "service_url": "https://redacted-endpoint.invalid",
+  "requires_proxy_auth": false,
+  "serving_mode": "dedicated",
+  "status": "live",
+  "lifecycle": {
+    "created_at": "2026-11-30 16:03:12-05:00",
+    "created_by": "gsankarasubr",
+    "stopped_at": null,
+    "stopped_by": null
+  },
+  "app_id": "redacted-deployment-id",
+  "server_id": "redacted-deployment-id",
+  "environment_name": "main"
+}

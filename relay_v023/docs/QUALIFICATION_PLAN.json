@@ -1,0 +1,65 @@
+{
+  "stage": "qualify",
+  "source_sha256": "c66ab5c8f131f2d9d4be08ab9a9567a2d37ec615f4f94d31ba38b7eb97174353",
+  "policy": "adaptive",
+  "model": null,
+  "settle": 18,
+  "cue": "timestamp",
+  "max_seconds": 120,
+  "max_steps": 60,
+  "reference_max_actions": 120,
+  "poll_seconds": 1,
+  "cells": [
+    {
+      "scenario": "independent",
+      "fault": "clean",
+      "hold": 12
+    },
+    {
+      "scenario": "independent",
+      "fault": "frozen",
+      "hold": 12
+    },
+    {
+      "scenario": "independent",
+      "fault": "clean",
+      "hold": 75
+    },
+    {
+      "scenario": "independent",
+      "fault": "frozen",
+      "hold": 75
+    },
+    {
+      "scenario": "dependent_success",
+      "fault": "clean",
+      "hold": 75
+    },
+    {
+      "scenario": "dependent_success",
+      "fault": "frozen",
+      "hold": 75
+    },
+    {
+      "scenario": "dependent_failure",
+      "fault": "clean",
+      "hold": 75
+    },
+    {
+      "scenario": "dependent_failure",
+      "fault": "frozen",
+      "hold": 75
+    },
+    {
+      "scenario": "fresh",
+      "fault": "clean",
+      "hold": 75
+    },
+    {
+      "scenario": "fresh",
+      "fault": "lost_ack",
+      "hold": 75
+    }
+  ],
+  "plan_sha256": "c3bd39f50c37d407b089a857497ec3a345836d55516da3c87322e54f5fd3e2d2"
+}

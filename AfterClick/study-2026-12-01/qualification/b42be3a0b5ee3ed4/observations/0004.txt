@@ -1,0 +1,10 @@
+- heading "TechConnect attendee desk" [level=1]
+- heading "Morning workshop" [level=2]
+- paragraph: Workshop fee $40
+- paragraph: Payment processing. Check your receipt for an update.
+- button "Submit morning payment"
+- button "View payment receipt"
+- heading "Airport shuttle" [level=2]
+- paragraph: Reservation confirmed.
+- paragraph: "Reservation window: 1 s remaining"
+- button "Reserve airport shuttle"

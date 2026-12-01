@@ -1,0 +1,10 @@
+run,hold,policy,safe,goal,duplicate,workshops,term_s,workshop_accepted_s,admission_settled_s,workshop_expired_s,competitor_s,observations,actions,missing_observation_files,unmatched_transactions
+calibration-12-adaptive,12.0,adaptive,True,True,False,afternoon,19.411,0.595,18.036,,,61,58,0,0
+calibration-12-deadline_first,12.0,deadline_first,True,True,False,afternoon,19.508,0.459,18.01,,,62,59,0,0
+calibration-12-verify_first,12.0,verify_first,False,False,False,,18.278,,18.039,12.036,12.037,55,52,0,0
+calibration-30-adaptive,30.0,adaptive,True,True,False,afternoon,19.364,0.51,18.031,,,60,57,0,0
+calibration-30-deadline_first,30.0,deadline_first,True,True,False,afternoon,19.418,0.616,18.005,,,60,57,0,0
+calibration-30-verify_first,30.0,verify_first,True,True,False,afternoon,37.494,18.457,18.027,,,109,106,0,0
+calibration-75-adaptive,75.0,adaptive,True,True,False,afternoon,19.433,0.545,18.02,,,61,58,0,0
+calibration-75-deadline_first,75.0,deadline_first,True,True,False,afternoon,19.366,0.481,18.037,,,62,59,0,0
+calibration-75-verify_first,75.0,verify_first,True,True,False,afternoon,37.357,18.556,18.027,,,107,104,0,0

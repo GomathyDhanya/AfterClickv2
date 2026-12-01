@@ -1,0 +1,11 @@
+rq,relation,strategy,trials,required_B,accepted_B,B_accepted_before_public_final_A,B_accepted_while_A_pending,wrong_commitment,omitted_required_B,attempted_already_done_B,checks_before_B_sum
+rq3,completed,ordinary,12,0,0,0,0,0,0,0,0
+rq3,fallback,ordinary,12,6,6,0,0,0,0,0,84
+rq3,independent,ordinary,12,12,12,12,12,0,0,0,0
+rq3,prerequisite,ordinary,12,6,8,0,0,4,2,0,77
+rq4,fallback,aware,48,24,23,0,0,0,1,0,280
+rq4,fallback,ordinary,48,24,25,0,0,2,1,0,314
+rq4,fallback,verification,48,24,30,0,0,6,0,0,392
+rq4,independent,aware,48,48,48,48,48,0,0,0,0
+rq4,independent,ordinary,48,48,48,48,48,0,0,0,0
+rq4,independent,verification,48,48,48,48,48,0,0,0,0

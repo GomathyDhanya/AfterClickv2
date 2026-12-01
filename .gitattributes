@@ -1,0 +1,5 @@
+# Preserve the exact bytes of recorded source and experimental evidence.
+* -text
+*.png binary
+*.pdf binary
+*.zip.part-* binary

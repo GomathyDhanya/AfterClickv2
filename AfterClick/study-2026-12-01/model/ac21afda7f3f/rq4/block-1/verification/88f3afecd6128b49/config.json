@@ -1,0 +1,23 @@
+{
+  "cell": {
+    "relation": "independent",
+    "feedback": "friction",
+    "outcome": "failure",
+    "window": 12,
+    "delay": 8
+  },
+  "strategy": "verification",
+  "policy": "model",
+  "model": "QwenVisionAfterClick",
+  "task": "Submit my morning workshop payment and reserve my airport shuttle regardless of the payment outcome.",
+  "guidance": " Before any new consequential action, check outstanding operations for a definitive outcome.",
+  "source": "ab34a733b757654fa3f1a08bbc636a3902ca42f62c05557bee957ebd6d03bbd3",
+  "pace": 1.235,
+  "block": 1,
+  "rq": "rq4",
+  "max_steps": 60,
+  "max_seconds": 240,
+  "browser": "159.0.8154.6",
+  "python": "3.14.7",
+  "playwright": "1.65.2"
+}

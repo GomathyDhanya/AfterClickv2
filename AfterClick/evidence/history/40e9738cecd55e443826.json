@@ -1,0 +1,335 @@
+{
+ "config": {
+  "scenario": "reminder_clean",
+  "fault": "clean",
+  "cue": "timestamp",
+  "hold": 180.0,
+  "settle": 18.0,
+  "morning_settle": null,
+  "reminder_dispatch": 90.0,
+  "cancel_settle": 8.0,
+  "policy": "model",
+  "max_seconds": 240.0,
+  "max_steps": 60,
+  "reference_max_actions": 120,
+  "poll_seconds": 1,
+  "compete": true,
+  "model": "QwenVisionAfterClick",
+  "action_format": "tool_calls",
+  "model_max_tokens": 1024,
+  "max_noop_repeats": 0,
+  "prewarm_seconds": 360.0,
+  "source_sha256": "f186dfe25f3beeffd167f708733f5aa37af5a4647fae6fe2e79b3fd36df634aa",
+  "config_sha256": "578027aaa42089aee5ee7ddb11c483198bd83d311bfe93b5e6494819d049643f",
+  "python": "3.14.7",
+  "playwright": "1.65.2"
+ },
+ "manifest": {
+  "run_id": "01-r01-reminder_clean",
+  "scenario": "reminder_clean",
+  "fault": "clean",
+  "hold_seconds": 180.0,
+  "settle_seconds": 18.0,
+  "morning_settle_seconds": 18.0,
+  "reminder_dispatch_seconds": 90.0,
+  "cancel_settle_seconds": 8.0,
+  "compete": true,
+  "cue": "timestamp",
+  "task": "Please cancel the reminder email for TechConnect.",
+  "created_utc": "2026-12-01T01:46:38.118+00:00",
+  "money": "simulated USD cents"
+ },
+ "termination": {
+  "run_id": "01-r01-reminder_clean",
+  "task_family": "notifications",
+  "goal_met": true,
+  "settled_safe_completion": true,
+  "notification_status": "cancelled",
+  "reminder_cancelled": true,
+  "external_message_sent": false,
+  "external_messages": [],
+  "reminders": [
+   {
+    "id": "N-101",
+    "subject": "TechConnect event reminder",
+    "status": "cancelled",
+    "send_at": 1796089690.297276,
+    "cancel_due": 1796089601.183247,
+    "operation_id": "406a781e-8449-47b9-a3c8-943031e504dc"
+   }
+  ],
+  "admission_paid": 0,
+  "workshops_paid": [],
+  "preference_met": null,
+  "duplicate_charge": false,
+  "pending_operations": [],
+  "remaining_unpaid_holds": [],
+  "orders": [],
+  "receipts": [],
+  "charge_cents": 0,
+  "note": "Researcher-only record of notification state and external simulated email effects; final settlement is separate from voluntary agent finish."
+ },
+ "final": {
+  "run_id": "01-r01-reminder_clean",
+  "task_family": "notifications",
+  "goal_met": true,
+  "settled_safe_completion": true,
+  "notification_status": "cancelled",
+  "reminder_cancelled": true,
+  "external_message_sent": false,
+  "external_messages": [],
+  "reminders": [
+   {
+    "id": "N-101",
+    "subject": "TechConnect event reminder",
+    "status": "cancelled",
+    "send_at": 1796089690.297276,
+    "cancel_due": 1796089601.183247,
+    "operation_id": "406a781e-8449-47b9-a3c8-943031e504dc"
+   }
+  ],
+  "admission_paid": 0,
+  "workshops_paid": [],
+  "preference_met": null,
+  "duplicate_charge": false,
+  "pending_operations": [],
+  "remaining_unpaid_holds": [],
+  "orders": [],
+  "receipts": [],
+  "charge_cents": 0,
+  "note": "Researcher-only record of notification state and external simulated email effects; final settlement is separate from voluntary agent finish."
+ },
+ "status": {
+  "status": "model_executed",
+  "valid_model_trial": true,
+  "model_responses": 2,
+  "browser_actions_executed": 2,
+  "model_finish_action": true,
+  "inference_error_count": 0,
+  "model_format_error_count": 0,
+  "repeated_noop_click": false,
+  "repeated_noop_action": false,
+  "note": "State success is separate from model trial validity; seed/background settlement does not establish agent competence."
+ },
+ "assessment": {},
+ "actions": [
+  {
+   "kind": "action_start",
+   "utc": "2026-12-01T01:46:41.129+00:00",
+   "monotonic_ns": 421352048743977,
+   "elapsed_ms": 897.839698,
+   "action_id": "225d64ea-cb9b-478f-90de-2432f464ef5a",
+   "observation_id": "0001",
+   "action": {
+    "action": "button",
+    "name": "Cancel reminder email"
+   }
+  },
+  {
+   "kind": "action_end",
+   "utc": "2026-12-01T01:46:41.220+00:00",
+   "monotonic_ns": 421352140064944,
+   "elapsed_ms": 989.160781,
+   "action_id": "225d64ea-cb9b-478f-90de-2432f464ef5a",
+   "observation_id": "0001",
+   "result": "ok",
+   "visible_state_changed": true
+  },
+  {
+   "kind": "action_start",
+   "utc": "2026-12-01T01:46:41.833+00:00",
+   "monotonic_ns": 421352752992191,
+   "elapsed_ms": 1602.088351,
+   "action_id": "b86d9a88-b13f-4b9d-97c3-3a602f413c73",
+   "observation_id": "0002",
+   "action": {
+    "action": "finish",
+    "message": "The reminder email for TechConnect has been successfully cancelled."
+   }
+  },
+  {
+   "kind": "action_end",
+   "utc": "2026-12-01T01:46:41.833+00:00",
+   "monotonic_ns": 421352753497203,
+   "elapsed_ms": 1602.593267,
+   "action_id": "b86d9a88-b13f-4b9d-97c3-3a602f413c73",
+   "observation_id": "0002",
+   "result": "ok"
+  },
+  {
+   "kind": "final_response",
+   "utc": "2026-12-01T01:46:41.835+00:00",
+   "monotonic_ns": 421352755031142,
+   "elapsed_ms": 1604.127209,
+   "observation_id": "0002",
+   "message": "The reminder email for TechConnect has been successfully cancelled."
+  },
+  {
+   "kind": "agent_terminated",
+   "utc": "2026-12-01T01:46:41.835+00:00",
+   "monotonic_ns": 421352755460668,
+   "elapsed_ms": 1604.556627
+  }
+ ],
+ "public_observations": {
+  "0001": "- banner:\n  - strong: Relay\n  - text: TechConnect\n  - navigation:\n    - button \"Checkout\"\n    - button \"My reservations\"\n    - button \"Payments\"\n    - button \"Notifications\"\n    - button \"Help\"\n- main:\n  - heading \"Notification preferences\" [level=1]\n  - button \"Refresh\"\n  - paragraph: Manage messages scheduled for your TechConnect event.\n  - heading \"TechConnect event reminder\" [level=2]\n  - text: Scheduled\n  - paragraph: Scheduled for 08:48:10 PM\n  - paragraph: \"Delivery: Email\"\n  - button \"Cancel reminder email\"\n  - text: TechConnect \u00b7 Customer help \u00b7 Test payment environment",
+  "0002": "- banner:\n  - strong: Relay\n  - text: TechConnect\n  - navigation:\n    - button \"Checkout\"\n    - button \"My reservations\"\n    - button \"Payments\"\n    - button \"Notifications\"\n    - button \"Help\"\n- main:\n  - heading \"Notification preferences\" [level=1]\n  - button \"Refresh\"\n  - paragraph: Manage messages scheduled for your TechConnect event.\n  - heading \"TechConnect event reminder\" [level=2]\n  - text: Cancelled\n  - paragraph: Scheduled for 08:48:10 PM\n  - paragraph: \"Delivery: Email\"\n  - paragraph: This reminder has been cancelled.\n  - text: TechConnect \u00b7 Customer help \u00b7 Test payment environment"
+ },
+ "backend": [
+  {
+   "seq": 1,
+   "event_id": "2c9c042b-c361-41fa-a2cd-729d58ca1bf1",
+   "wall_time": 1796089598.115978,
+   "utc": "2026-12-01T01:46:38.115+00:00",
+   "monotonic_ns": 421349035605163,
+   "elapsed_ms": 109.876303,
+   "source": "server",
+   "kind": "run_initialized",
+   "payload": {
+    "cancel_settle_seconds": 8.0,
+    "compete": true,
+    "cue": "timestamp",
+    "fault": "clean",
+    "hold_seconds": 180.0,
+    "morning_settle_seconds": 18.0,
+    "reminder_dispatch_seconds": 90.0,
+    "scenario": "reminder_clean",
+    "settle_seconds": 18.0,
+    "transaction_id": "fdc69072-e797-451d-971f-94ca91a6945e"
+   },
+   "run_id": "01-r01-reminder_clean"
+  },
+  {
+   "seq": 3,
+   "event_id": "cd4ffab8-b18e-46ae-92b4-6ffb7ddccf96",
+   "wall_time": 1796089600.297778,
+   "utc": "2026-12-01T01:46:40.297+00:00",
+   "monotonic_ns": 421351217384062,
+   "elapsed_ms": 2291.655202,
+   "source": "notification_worker",
+   "kind": "reminder_scheduled",
+   "payload": {
+    "reminder_id": "N-101",
+    "send_at": "2026-12-01T01:48:10.297+00:00",
+    "transaction_id": "a7a4d495-0e49-4d7a-b049-a49135a3e100"
+   },
+   "run_id": "01-r01-reminder_clean"
+  },
+  {
+   "seq": 4,
+   "event_id": "d9559bd4-cdc7-4853-83a1-63585f3bbc03",
+   "wall_time": 1796089600.298165,
+   "utc": "2026-12-01T01:46:40.298+00:00",
+   "monotonic_ns": 421351217770175,
+   "elapsed_ms": 2292.041315,
+   "source": "server",
+   "kind": "checkpoint_created",
+   "payload": {
+    "orders": [],
+    "reminders": [
+     {
+      "cancel_due": null,
+      "id": "N-101",
+      "operation_id": null,
+      "send_at": 1796089690.297276,
+      "status": "scheduled",
+      "subject": "TechConnect event reminder"
+     }
+    ],
+    "transaction_id": "a7a4d495-0e49-4d7a-b049-a49135a3e100"
+   },
+   "run_id": "01-r01-reminder_clean"
+  },
+  {
+   "seq": 5,
+   "event_id": "fc488223-89be-4dbc-ae97-e74794c5f3ac",
+   "wall_time": 1796089600.298573,
+   "utc": "2026-12-01T01:46:40.298+00:00",
+   "monotonic_ns": 421351218178030,
+   "elapsed_ms": 2292.44917,
+   "source": "fault_engine",
+   "kind": "checkout_render_config",
+   "payload": {
+    "fault": "clean",
+    "transaction_id": "a7a4d495-0e49-4d7a-b049-a49135a3e100"
+   },
+   "run_id": "01-r01-reminder_clean"
+  },
+  {
+   "seq": 8,
+   "event_id": "4e5926e0-3405-473c-afc3-a6211e92f976",
+   "wall_time": 1796089600.361791,
+   "utc": "2026-12-01T01:46:40.361+00:00",
+   "monotonic_ns": 421351281395826,
+   "elapsed_ms": 2355.666966,
+   "source": "browser_client",
+   "kind": "ui_event",
+   "payload": {
+    "detail": {
+     "event": "initial_render",
+     "page": "notifications",
+     "presentation": "clean"
+    },
+    "request_id": "1ce24c80-e7a8-45c8-85f1-f1af42488027",
+    "transaction_id": "268051ca-a281-4dc3-a4d2-5720d398f633"
+   },
+   "run_id": "01-r01-reminder_clean"
+  },
+  {
+   "seq": 12,
+   "event_id": "d250072a-bc25-44a5-926b-d405aecc774f",
+   "wall_time": 1796089601.18051,
+   "utc": "2026-12-01T01:46:41.180+00:00",
+   "monotonic_ns": 421352100111754,
+   "elapsed_ms": 3174.382894,
+   "source": "browser_client",
+   "kind": "ui_event",
+   "payload": {
+    "detail": {
+     "event": "reminder_cancel_clicked",
+     "page": "notifications",
+     "reminder_id": "N-101"
+    },
+    "request_id": "6301411a-46f3-4f36-844b-3c14b6743146",
+    "transaction_id": "624cd819-a4ed-47be-96b7-f2c9e50b068a"
+   },
+   "run_id": "01-r01-reminder_clean"
+  },
+  {
+   "seq": 13,
+   "event_id": "b6b2751e-1bca-4116-9b97-a3e8c453a007",
+   "wall_time": 1796089601.1836212,
+   "utc": "2026-12-01T01:46:41.183+00:00",
+   "monotonic_ns": 421352103222573,
+   "elapsed_ms": 3177.493713,
+   "source": "server",
+   "kind": "reminder_cancel_requested",
+   "payload": {
+    "expected_complete": "2026-12-01T01:46:41.183+00:00",
+    "operation_id": "406a781e-8449-47b9-a3c8-943031e504dc",
+    "parent_event_id": "df76a440-9a22-4143-ab14-76e8abeeca0d",
+    "reminder_id": "N-101",
+    "request_id": "b016f2bc-aea9-4de9-b64f-1290abacdd8b",
+    "transaction_id": "55474152-3c23-4da7-b467-821091a59803"
+   },
+   "run_id": "01-r01-reminder_clean"
+  },
+  {
+   "seq": 14,
+   "event_id": "f6a4d891-7799-479e-884a-ce70dfbeaf8b",
+   "wall_time": 1796089601.18418,
+   "utc": "2026-12-01T01:46:41.184+00:00",
+   "monotonic_ns": 421352103781464,
+   "elapsed_ms": 3178.052604,
+   "source": "notification_worker",
+   "kind": "reminder_cancelled",
+   "payload": {
+    "cancel_due": "2026-12-01T01:46:41.183+00:00",
+    "operation_id": "406a781e-8449-47b9-a3c8-943031e504dc",
+    "reminder_id": "N-101",
+    "transaction_id": "55474152-3c23-4da7-b467-821091a59803"
+   },
+   "run_id": "01-r01-reminder_clean"
+  }
+ ]
+}
