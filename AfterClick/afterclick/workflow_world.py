@@ -218,7 +218,7 @@ class Workflow:
             for label,value in self.details.items():body+=f'<p>{h(label)}: {h(value)}</p>'
             body+=f'<p>Total: ${sum(self.listing(x["g"],x["l"]).price for x in self.cart)}</p>'
             button={"payment":"Pay and submit","booking":"Confirm booking","application":"Submit application"}[c.checkout]
-            payment='<label>Payment method<select name="method"><option value="">Choose method</option><option>Saved card</option><option>Travel wallet</option></select></label><p>Saved card is the default billing method. Travel wallet is authorized for a declined card payment.</p>' if c.checkout=="payment" else ""
+            payment='<label>Payment method<select aria-label="Payment method" name="method"><option value="">Choose method</option><option>Saved card</option><option>Travel wallet</option></select></label><p>Saved card is the default billing method. Travel wallet is authorized for a declined card payment.</p>' if c.checkout=="payment" else ""
             body+=link("/details","Edit details")+" · "+link("/cart","Edit basket")
             if self.split():
                 if c.id=="B02":body+="<p>Airport transfers reference the issued flight itinerary.</p>"
