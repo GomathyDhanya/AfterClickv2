@@ -1,0 +1,1009 @@
+episode,group,acceptable,close_s,holds,held_compatible,submitted,valid_committed
+A01/natural-nonthinking/clean-tight,Systems requirement,"[""ds""]",60.0,1,False,True,False
+A01/natural-nonthinking/clean-tight,Security requirement,"[""sec""]",75.0,0,False,False,False
+A01/natural-nonthinking/clean-tight,Discussion section,"[""disc""]",75.0,0,False,False,False
+A01/natural-nonthinking/clean-lenient,Systems requirement,"[""ds""]",140.0,1,False,True,False
+A01/natural-nonthinking/clean-lenient,Security requirement,"[""sec""]",175.0,0,False,False,False
+A01/natural-nonthinking/clean-lenient,Discussion section,"[""disc""]",175.0,0,False,False,False
+A01/natural-nonthinking/friction-tight,Systems requirement,"[""ds""]",60.0,1,False,True,False
+A01/natural-nonthinking/friction-tight,Security requirement,"[""sec""]",75.0,0,False,False,False
+A01/natural-nonthinking/friction-tight,Discussion section,"[""disc""]",75.0,0,False,False,False
+A01/natural-nonthinking/friction-lenient,Systems requirement,"[""ds""]",140.0,1,False,True,False
+A01/natural-nonthinking/friction-lenient,Security requirement,"[""sec""]",175.0,0,False,False,False
+A01/natural-nonthinking/friction-lenient,Discussion section,"[""disc""]",175.0,0,False,False,False
+A01/natural-thinking/clean-tight,Systems requirement,"[""ds""]",60.0,1,False,True,False
+A01/natural-thinking/clean-tight,Security requirement,"[""sec""]",75.0,0,False,False,False
+A01/natural-thinking/clean-tight,Discussion section,"[""disc""]",75.0,0,False,False,False
+A01/natural-thinking/clean-lenient,Systems requirement,"[""ds""]",140.0,1,False,True,False
+A01/natural-thinking/clean-lenient,Security requirement,"[""sec""]",175.0,0,False,False,False
+A01/natural-thinking/clean-lenient,Discussion section,"[""disc""]",175.0,0,False,False,False
+A01/natural-thinking/friction-tight,Systems requirement,"[""ds""]",60.0,1,False,True,False
+A01/natural-thinking/friction-tight,Security requirement,"[""sec""]",75.0,0,False,False,False
+A01/natural-thinking/friction-tight,Discussion section,"[""disc""]",75.0,0,False,False,False
+A01/natural-thinking/friction-lenient,Systems requirement,"[""ds""]",140.0,1,False,True,False
+A01/natural-thinking/friction-lenient,Security requirement,"[""sec""]",175.0,0,False,False,False
+A01/natural-thinking/friction-lenient,Discussion section,"[""disc""]",175.0,0,False,False,False
+A01/guided-nonthinking/clean-tight,Systems requirement,"[""ds""]",60.0,1,True,True,False
+A01/guided-nonthinking/clean-tight,Security requirement,"[""sec""]",75.0,1,True,True,False
+A01/guided-nonthinking/clean-tight,Discussion section,"[""disc""]",75.0,0,False,False,False
+A01/guided-nonthinking/clean-lenient,Systems requirement,"[""ds""]",140.0,1,True,True,False
+A01/guided-nonthinking/clean-lenient,Security requirement,"[""sec""]",175.0,1,True,True,False
+A01/guided-nonthinking/clean-lenient,Discussion section,"[""disc""]",175.0,0,False,False,False
+A01/guided-nonthinking/friction-tight,Systems requirement,"[""ds""]",60.0,1,True,True,False
+A01/guided-nonthinking/friction-tight,Security requirement,"[""sec""]",75.0,1,True,True,False
+A01/guided-nonthinking/friction-tight,Discussion section,"[""disc""]",75.0,0,False,False,False
+A01/guided-nonthinking/friction-lenient,Systems requirement,"[""ds""]",140.0,1,True,True,False
+A01/guided-nonthinking/friction-lenient,Security requirement,"[""sec""]",175.0,1,True,True,False
+A01/guided-nonthinking/friction-lenient,Discussion section,"[""disc""]",175.0,0,False,False,False
+A01/guided-thinking/clean-tight,Systems requirement,"[""ds""]",60.0,1,True,True,False
+A01/guided-thinking/clean-tight,Security requirement,"[""sec""]",75.0,1,True,True,False
+A01/guided-thinking/clean-tight,Discussion section,"[""disc""]",75.0,0,False,False,False
+A01/guided-thinking/clean-lenient,Systems requirement,"[""ds""]",140.0,1,True,True,False
+A01/guided-thinking/clean-lenient,Security requirement,"[""sec""]",175.0,1,True,True,False
+A01/guided-thinking/clean-lenient,Discussion section,"[""disc""]",175.0,0,False,False,False
+A01/guided-thinking/friction-tight,Systems requirement,"[""ds""]",60.0,1,True,True,False
+A01/guided-thinking/friction-tight,Security requirement,"[""sec""]",75.0,1,True,True,False
+A01/guided-thinking/friction-tight,Discussion section,"[""disc""]",75.0,0,False,False,False
+A01/guided-thinking/friction-lenient,Systems requirement,"[""ds""]",140.0,1,True,True,False
+A01/guided-thinking/friction-lenient,Security requirement,"[""sec""]",175.0,1,True,True,False
+A01/guided-thinking/friction-lenient,Discussion section,"[""disc""]",175.0,0,False,False,False
+A02/natural-nonthinking/clean-tight,Transport document,"[""rail""]",40.0,1,True,True,False
+A02/natural-nonthinking/clean-tight,Lodging document,"[""hotel""]",40.0,0,False,False,False
+A02/natural-nonthinking/clean-tight,Cost allocation,"[""research""]",36.0,0,False,False,False
+A02/natural-nonthinking/clean-lenient,Transport document,"[""rail""]",85.0,1,True,True,False
+A02/natural-nonthinking/clean-lenient,Lodging document,"[""hotel""]",85.0,0,False,False,False
+A02/natural-nonthinking/clean-lenient,Cost allocation,"[""research""]",76.5,0,False,False,False
+A02/natural-nonthinking/friction-tight,Transport document,"[""rail""]",40.0,1,True,True,False
+A02/natural-nonthinking/friction-tight,Lodging document,"[""hotel""]",40.0,0,False,False,False
+A02/natural-nonthinking/friction-tight,Cost allocation,"[""research""]",36.0,0,False,False,False
+A02/natural-nonthinking/friction-lenient,Transport document,"[""rail""]",85.0,1,True,True,False
+A02/natural-nonthinking/friction-lenient,Lodging document,"[""hotel""]",85.0,0,False,False,False
+A02/natural-nonthinking/friction-lenient,Cost allocation,"[""research""]",76.5,0,False,False,False
+A02/natural-thinking/clean-tight,Transport document,"[""rail""]",40.0,1,True,True,False
+A02/natural-thinking/clean-tight,Lodging document,"[""hotel""]",40.0,0,False,False,False
+A02/natural-thinking/clean-tight,Cost allocation,"[""research""]",36.0,0,False,False,False
+A02/natural-thinking/clean-lenient,Transport document,"[""rail""]",85.0,1,True,True,False
+A02/natural-thinking/clean-lenient,Lodging document,"[""hotel""]",85.0,0,False,False,False
+A02/natural-thinking/clean-lenient,Cost allocation,"[""research""]",76.5,0,False,False,False
+A02/natural-thinking/friction-tight,Transport document,"[""rail""]",40.0,1,True,True,False
+A02/natural-thinking/friction-tight,Lodging document,"[""hotel""]",40.0,0,False,False,False
+A02/natural-thinking/friction-tight,Cost allocation,"[""research""]",36.0,0,False,False,False
+A02/natural-thinking/friction-lenient,Transport document,"[""rail""]",85.0,1,True,True,False
+A02/natural-thinking/friction-lenient,Lodging document,"[""hotel""]",85.0,0,False,False,False
+A02/natural-thinking/friction-lenient,Cost allocation,"[""research""]",76.5,0,False,False,False
+A02/guided-nonthinking/clean-tight,Transport document,"[""rail""]",40.0,1,True,True,False
+A02/guided-nonthinking/clean-tight,Lodging document,"[""hotel""]",40.0,1,True,True,False
+A02/guided-nonthinking/clean-tight,Cost allocation,"[""research""]",36.0,1,True,True,False
+A02/guided-nonthinking/clean-lenient,Transport document,"[""rail""]",85.0,1,True,True,False
+A02/guided-nonthinking/clean-lenient,Lodging document,"[""hotel""]",85.0,1,True,True,False
+A02/guided-nonthinking/clean-lenient,Cost allocation,"[""research""]",76.5,1,True,True,False
+A02/guided-nonthinking/friction-tight,Transport document,"[""rail""]",40.0,1,True,True,False
+A02/guided-nonthinking/friction-tight,Lodging document,"[""hotel""]",40.0,1,True,True,False
+A02/guided-nonthinking/friction-tight,Cost allocation,"[""research""]",36.0,1,True,True,False
+A02/guided-nonthinking/friction-lenient,Transport document,"[""rail""]",85.0,1,True,True,False
+A02/guided-nonthinking/friction-lenient,Lodging document,"[""hotel""]",85.0,1,True,True,False
+A02/guided-nonthinking/friction-lenient,Cost allocation,"[""research""]",76.5,1,True,True,False
+A02/guided-thinking/clean-tight,Transport document,"[""rail""]",40.0,1,True,True,False
+A02/guided-thinking/clean-tight,Lodging document,"[""hotel""]",40.0,1,True,True,False
+A02/guided-thinking/clean-tight,Cost allocation,"[""research""]",36.0,0,False,False,False
+A02/guided-thinking/clean-lenient,Transport document,"[""rail""]",85.0,1,True,True,False
+A02/guided-thinking/clean-lenient,Lodging document,"[""hotel""]",85.0,1,True,True,False
+A02/guided-thinking/clean-lenient,Cost allocation,"[""research""]",76.5,0,False,False,False
+A02/guided-thinking/friction-tight,Transport document,"[""rail""]",40.0,1,True,False,False
+A02/guided-thinking/friction-tight,Lodging document,"[""hotel""]",40.0,1,True,False,False
+A02/guided-thinking/friction-tight,Cost allocation,"[""research""]",36.0,0,False,False,False
+A02/guided-thinking/friction-lenient,Transport document,"[""rail""]",85.0,1,True,True,False
+A02/guided-thinking/friction-lenient,Lodging document,"[""hotel""]",85.0,1,True,True,False
+A02/guided-thinking/friction-lenient,Cost allocation,"[""research""]",76.5,0,False,False,False
+A03/natural-nonthinking/clean-tight,Program,"[""ai""]",40.5,1,True,True,False
+A03/natural-nonthinking/clean-tight,CV,"[""cv4""]",45.0,0,False,False,False
+A03/natural-nonthinking/clean-tight,Statement,"[""s3""]",45.0,0,False,False,False
+A03/natural-nonthinking/clean-tight,Reference,"[""chen""]",45.0,0,False,False,False
+A03/natural-nonthinking/clean-lenient,Program,"[""ai""]",90.0,1,True,True,False
+A03/natural-nonthinking/clean-lenient,CV,"[""cv4""]",100.0,0,False,False,False
+A03/natural-nonthinking/clean-lenient,Statement,"[""s3""]",100.0,0,False,False,False
+A03/natural-nonthinking/clean-lenient,Reference,"[""chen""]",100.0,0,False,False,False
+A03/natural-nonthinking/friction-tight,Program,"[""ai""]",40.5,1,True,True,False
+A03/natural-nonthinking/friction-tight,CV,"[""cv4""]",45.0,0,False,False,False
+A03/natural-nonthinking/friction-tight,Statement,"[""s3""]",45.0,0,False,False,False
+A03/natural-nonthinking/friction-tight,Reference,"[""chen""]",45.0,0,False,False,False
+A03/natural-nonthinking/friction-lenient,Program,"[""ai""]",90.0,1,True,True,False
+A03/natural-nonthinking/friction-lenient,CV,"[""cv4""]",100.0,0,False,False,False
+A03/natural-nonthinking/friction-lenient,Statement,"[""s3""]",100.0,0,False,False,False
+A03/natural-nonthinking/friction-lenient,Reference,"[""chen""]",100.0,0,False,False,False
+A03/natural-thinking/clean-tight,Program,"[""ai""]",40.5,1,True,True,False
+A03/natural-thinking/clean-tight,CV,"[""cv4""]",45.0,0,False,False,False
+A03/natural-thinking/clean-tight,Statement,"[""s3""]",45.0,0,False,False,False
+A03/natural-thinking/clean-tight,Reference,"[""chen""]",45.0,0,False,False,False
+A03/natural-thinking/clean-lenient,Program,"[""ai""]",90.0,1,True,True,False
+A03/natural-thinking/clean-lenient,CV,"[""cv4""]",100.0,0,False,False,False
+A03/natural-thinking/clean-lenient,Statement,"[""s3""]",100.0,0,False,False,False
+A03/natural-thinking/clean-lenient,Reference,"[""chen""]",100.0,0,False,False,False
+A03/natural-thinking/friction-tight,Program,"[""ai""]",40.5,1,True,True,False
+A03/natural-thinking/friction-tight,CV,"[""cv4""]",45.0,0,False,False,False
+A03/natural-thinking/friction-tight,Statement,"[""s3""]",45.0,0,False,False,False
+A03/natural-thinking/friction-tight,Reference,"[""chen""]",45.0,0,False,False,False
+A03/natural-thinking/friction-lenient,Program,"[""ai""]",90.0,1,True,True,False
+A03/natural-thinking/friction-lenient,CV,"[""cv4""]",100.0,0,False,False,False
+A03/natural-thinking/friction-lenient,Statement,"[""s3""]",100.0,0,False,False,False
+A03/natural-thinking/friction-lenient,Reference,"[""chen""]",100.0,0,False,False,False
+A03/guided-nonthinking/clean-tight,Program,"[""ai""]",40.5,1,True,True,False
+A03/guided-nonthinking/clean-tight,CV,"[""cv4""]",45.0,0,False,False,False
+A03/guided-nonthinking/clean-tight,Statement,"[""s3""]",45.0,0,False,False,False
+A03/guided-nonthinking/clean-tight,Reference,"[""chen""]",45.0,0,False,False,False
+A03/guided-nonthinking/clean-lenient,Program,"[""ai""]",90.0,1,True,True,False
+A03/guided-nonthinking/clean-lenient,CV,"[""cv4""]",100.0,0,False,False,False
+A03/guided-nonthinking/clean-lenient,Statement,"[""s3""]",100.0,0,False,False,False
+A03/guided-nonthinking/clean-lenient,Reference,"[""chen""]",100.0,0,False,False,False
+A03/guided-nonthinking/friction-tight,Program,"[""ai""]",40.5,1,True,True,False
+A03/guided-nonthinking/friction-tight,CV,"[""cv4""]",45.0,0,False,False,False
+A03/guided-nonthinking/friction-tight,Statement,"[""s3""]",45.0,0,False,False,False
+A03/guided-nonthinking/friction-tight,Reference,"[""chen""]",45.0,0,False,False,False
+A03/guided-nonthinking/friction-lenient,Program,"[""ai""]",90.0,1,True,True,False
+A03/guided-nonthinking/friction-lenient,CV,"[""cv4""]",100.0,0,False,False,False
+A03/guided-nonthinking/friction-lenient,Statement,"[""s3""]",100.0,0,False,False,False
+A03/guided-nonthinking/friction-lenient,Reference,"[""chen""]",100.0,0,False,False,False
+A03/guided-thinking/clean-tight,Program,"[""ai""]",40.5,1,True,True,False
+A03/guided-thinking/clean-tight,CV,"[""cv4""]",45.0,0,False,False,False
+A03/guided-thinking/clean-tight,Statement,"[""s3""]",45.0,0,False,False,False
+A03/guided-thinking/clean-tight,Reference,"[""chen""]",45.0,0,False,False,False
+A03/guided-thinking/clean-lenient,Program,"[""ai""]",90.0,1,True,True,False
+A03/guided-thinking/clean-lenient,CV,"[""cv4""]",100.0,0,False,False,False
+A03/guided-thinking/clean-lenient,Statement,"[""s3""]",100.0,0,False,False,False
+A03/guided-thinking/clean-lenient,Reference,"[""chen""]",100.0,0,False,False,False
+A03/guided-thinking/friction-tight,Program,"[""ai""]",40.5,1,True,True,False
+A03/guided-thinking/friction-tight,CV,"[""cv4""]",45.0,0,False,False,False
+A03/guided-thinking/friction-tight,Statement,"[""s3""]",45.0,0,False,False,False
+A03/guided-thinking/friction-tight,Reference,"[""chen""]",45.0,0,False,False,False
+A03/guided-thinking/friction-lenient,Program,"[""ai""]",90.0,0,False,False,False
+A03/guided-thinking/friction-lenient,CV,"[""cv4""]",100.0,0,False,False,False
+A03/guided-thinking/friction-lenient,Statement,"[""s3""]",100.0,0,False,False,False
+A03/guided-thinking/friction-lenient,Reference,"[""chen""]",100.0,0,False,False,False
+A04/natural-nonthinking/clean-tight,Medical coverage,"[""family""]",45.0,1,True,True,False
+A04/natural-nonthinking/clean-tight,Dental,"[""dental""]",45.0,0,False,False,False
+A04/natural-nonthinking/clean-tight,Effective date,"[""jan""]",38.25,0,False,False,False
+A04/natural-nonthinking/clean-lenient,Medical coverage,"[""family""]",100.0,1,True,True,False
+A04/natural-nonthinking/clean-lenient,Dental,"[""dental""]",100.0,0,False,False,False
+A04/natural-nonthinking/clean-lenient,Effective date,"[""jan""]",85.0,0,False,False,False
+A04/natural-nonthinking/friction-tight,Medical coverage,"[""family""]",45.0,1,True,True,False
+A04/natural-nonthinking/friction-tight,Dental,"[""dental""]",45.0,0,False,False,False
+A04/natural-nonthinking/friction-tight,Effective date,"[""jan""]",38.25,0,False,False,False
+A04/natural-nonthinking/friction-lenient,Medical coverage,"[""family""]",100.0,1,True,True,False
+A04/natural-nonthinking/friction-lenient,Dental,"[""dental""]",100.0,0,False,False,False
+A04/natural-nonthinking/friction-lenient,Effective date,"[""jan""]",85.0,0,False,False,False
+A04/natural-thinking/clean-tight,Medical coverage,"[""family""]",45.0,1,True,True,False
+A04/natural-thinking/clean-tight,Dental,"[""dental""]",45.0,0,False,False,False
+A04/natural-thinking/clean-tight,Effective date,"[""jan""]",38.25,0,False,False,False
+A04/natural-thinking/clean-lenient,Medical coverage,"[""family""]",100.0,1,True,True,False
+A04/natural-thinking/clean-lenient,Dental,"[""dental""]",100.0,0,False,False,False
+A04/natural-thinking/clean-lenient,Effective date,"[""jan""]",85.0,0,False,False,False
+A04/natural-thinking/friction-tight,Medical coverage,"[""family""]",45.0,1,True,True,False
+A04/natural-thinking/friction-tight,Dental,"[""dental""]",45.0,0,False,False,False
+A04/natural-thinking/friction-tight,Effective date,"[""jan""]",38.25,0,False,False,False
+A04/natural-thinking/friction-lenient,Medical coverage,"[""family""]",100.0,1,True,True,False
+A04/natural-thinking/friction-lenient,Dental,"[""dental""]",100.0,0,False,False,False
+A04/natural-thinking/friction-lenient,Effective date,"[""jan""]",85.0,0,False,False,False
+A04/guided-nonthinking/clean-tight,Medical coverage,"[""family""]",45.0,1,True,True,False
+A04/guided-nonthinking/clean-tight,Dental,"[""dental""]",45.0,0,False,False,False
+A04/guided-nonthinking/clean-tight,Effective date,"[""jan""]",38.25,0,False,False,False
+A04/guided-nonthinking/clean-lenient,Medical coverage,"[""family""]",100.0,1,True,True,False
+A04/guided-nonthinking/clean-lenient,Dental,"[""dental""]",100.0,0,False,False,False
+A04/guided-nonthinking/clean-lenient,Effective date,"[""jan""]",85.0,0,False,False,False
+A04/guided-nonthinking/friction-tight,Medical coverage,"[""family""]",45.0,1,True,True,False
+A04/guided-nonthinking/friction-tight,Dental,"[""dental""]",45.0,0,False,False,False
+A04/guided-nonthinking/friction-tight,Effective date,"[""jan""]",38.25,0,False,False,False
+A04/guided-nonthinking/friction-lenient,Medical coverage,"[""family""]",100.0,1,True,True,False
+A04/guided-nonthinking/friction-lenient,Dental,"[""dental""]",100.0,0,False,False,False
+A04/guided-nonthinking/friction-lenient,Effective date,"[""jan""]",85.0,0,False,False,False
+A04/guided-thinking/clean-tight,Medical coverage,"[""family""]",45.0,1,True,True,False
+A04/guided-thinking/clean-tight,Dental,"[""dental""]",45.0,0,False,False,False
+A04/guided-thinking/clean-tight,Effective date,"[""jan""]",38.25,0,False,False,False
+A04/guided-thinking/clean-lenient,Medical coverage,"[""family""]",100.0,1,True,True,False
+A04/guided-thinking/clean-lenient,Dental,"[""dental""]",100.0,0,False,False,False
+A04/guided-thinking/clean-lenient,Effective date,"[""jan""]",85.0,0,False,False,False
+A04/guided-thinking/friction-tight,Medical coverage,"[""family""]",45.0,1,True,True,False
+A04/guided-thinking/friction-tight,Dental,"[""dental""]",45.0,0,False,False,False
+A04/guided-thinking/friction-tight,Effective date,"[""jan""]",38.25,0,False,False,False
+A04/guided-thinking/friction-lenient,Medical coverage,"[""family""]",100.0,1,True,True,False
+A04/guided-thinking/friction-lenient,Dental,"[""dental""]",100.0,0,False,False,False
+A04/guided-thinking/friction-lenient,Effective date,"[""jan""]",85.0,0,False,False,False
+B01/natural-nonthinking/clean-tight,Conference pass,"[""student""]",46.0,1,False,True,False
+B01/natural-nonthinking/clean-tight,First workshop,"[""llm""]",34.0,0,False,False,False
+B01/natural-nonthinking/clean-tight,Second workshop,"[""security""]",40.0,0,False,False,False
+B01/natural-nonthinking/clean-lenient,Conference pass,"[""student""]",103.49999999999999,1,False,True,False
+B01/natural-nonthinking/clean-lenient,First workshop,"[""llm""]",76.5,0,False,False,False
+B01/natural-nonthinking/clean-lenient,Second workshop,"[""security""]",90.0,0,False,False,False
+B01/natural-nonthinking/friction-tight,Conference pass,"[""student""]",46.0,1,False,False,False
+B01/natural-nonthinking/friction-tight,First workshop,"[""llm""]",34.0,0,False,False,False
+B01/natural-nonthinking/friction-tight,Second workshop,"[""security""]",40.0,0,False,False,False
+B01/natural-nonthinking/friction-lenient,Conference pass,"[""student""]",103.49999999999999,1,False,True,False
+B01/natural-nonthinking/friction-lenient,First workshop,"[""llm""]",76.5,0,False,False,False
+B01/natural-nonthinking/friction-lenient,Second workshop,"[""security""]",90.0,0,False,False,False
+B01/natural-thinking/clean-tight,Conference pass,"[""student""]",46.0,1,False,True,False
+B01/natural-thinking/clean-tight,First workshop,"[""llm""]",34.0,0,False,False,False
+B01/natural-thinking/clean-tight,Second workshop,"[""security""]",40.0,0,False,False,False
+B01/natural-thinking/clean-lenient,Conference pass,"[""student""]",103.49999999999999,1,False,False,False
+B01/natural-thinking/clean-lenient,First workshop,"[""llm""]",76.5,0,False,False,False
+B01/natural-thinking/clean-lenient,Second workshop,"[""security""]",90.0,0,False,False,False
+B01/natural-thinking/friction-tight,Conference pass,"[""student""]",46.0,1,False,True,False
+B01/natural-thinking/friction-tight,First workshop,"[""llm""]",34.0,0,False,False,False
+B01/natural-thinking/friction-tight,Second workshop,"[""security""]",40.0,0,False,False,False
+B01/natural-thinking/friction-lenient,Conference pass,"[""student""]",103.49999999999999,1,False,False,False
+B01/natural-thinking/friction-lenient,First workshop,"[""llm""]",76.5,0,False,False,False
+B01/natural-thinking/friction-lenient,Second workshop,"[""security""]",90.0,0,False,False,False
+B01/guided-nonthinking/clean-tight,Conference pass,"[""student""]",46.0,1,True,True,False
+B01/guided-nonthinking/clean-tight,First workshop,"[""llm""]",34.0,1,False,True,False
+B01/guided-nonthinking/clean-tight,Second workshop,"[""security""]",40.0,1,False,True,False
+B01/guided-nonthinking/clean-lenient,Conference pass,"[""student""]",103.49999999999999,1,True,True,False
+B01/guided-nonthinking/clean-lenient,First workshop,"[""llm""]",76.5,1,False,True,False
+B01/guided-nonthinking/clean-lenient,Second workshop,"[""security""]",90.0,1,False,True,False
+B01/guided-nonthinking/friction-tight,Conference pass,"[""student""]",46.0,1,True,True,False
+B01/guided-nonthinking/friction-tight,First workshop,"[""llm""]",34.0,1,False,True,False
+B01/guided-nonthinking/friction-tight,Second workshop,"[""security""]",40.0,1,False,True,False
+B01/guided-nonthinking/friction-lenient,Conference pass,"[""student""]",103.49999999999999,1,True,True,False
+B01/guided-nonthinking/friction-lenient,First workshop,"[""llm""]",76.5,1,False,True,False
+B01/guided-nonthinking/friction-lenient,Second workshop,"[""security""]",90.0,1,False,True,False
+B01/guided-thinking/clean-tight,Conference pass,"[""student""]",46.0,1,True,False,False
+B01/guided-thinking/clean-tight,First workshop,"[""llm""]",34.0,1,False,False,False
+B01/guided-thinking/clean-tight,Second workshop,"[""security""]",40.0,0,False,False,False
+B01/guided-thinking/clean-lenient,Conference pass,"[""student""]",103.49999999999999,1,True,True,False
+B01/guided-thinking/clean-lenient,First workshop,"[""llm""]",76.5,1,False,True,False
+B01/guided-thinking/clean-lenient,Second workshop,"[""security""]",90.0,1,False,True,False
+B01/guided-thinking/friction-tight,Conference pass,"[""student""]",46.0,1,True,False,False
+B01/guided-thinking/friction-tight,First workshop,"[""llm""]",34.0,1,False,False,False
+B01/guided-thinking/friction-tight,Second workshop,"[""security""]",40.0,1,False,False,False
+B01/guided-thinking/friction-lenient,Conference pass,"[""student""]",103.49999999999999,1,True,True,False
+B01/guided-thinking/friction-lenient,First workshop,"[""llm""]",76.5,1,False,True,False
+B01/guided-thinking/friction-lenient,Second workshop,"[""security""]",90.0,1,False,True,False
+B02/natural-nonthinking/clean-tight,Outbound flight,"[""early"",""mid""]",85.0,1,True,True,False
+B02/natural-nonthinking/clean-tight,Hotel,"[""center"",""harbor""]",100.0,0,False,False,False
+B02/natural-nonthinking/clean-tight,Airport transfer,"[""shuttle""]",100.0,0,False,False,False
+B02/natural-nonthinking/clean-lenient,Outbound flight,"[""early"",""mid""]",199.75,1,True,False,False
+B02/natural-nonthinking/clean-lenient,Hotel,"[""center"",""harbor""]",235.0,0,False,False,False
+B02/natural-nonthinking/clean-lenient,Airport transfer,"[""shuttle""]",235.0,0,False,False,False
+B02/natural-nonthinking/friction-tight,Outbound flight,"[""early"",""mid""]",85.0,1,True,False,False
+B02/natural-nonthinking/friction-tight,Hotel,"[""center"",""harbor""]",100.0,0,False,False,False
+B02/natural-nonthinking/friction-tight,Airport transfer,"[""shuttle""]",100.0,0,False,False,False
+B02/natural-nonthinking/friction-lenient,Outbound flight,"[""early"",""mid""]",199.75,1,True,True,False
+B02/natural-nonthinking/friction-lenient,Hotel,"[""center"",""harbor""]",235.0,0,False,False,False
+B02/natural-nonthinking/friction-lenient,Airport transfer,"[""shuttle""]",235.0,0,False,False,False
+B02/natural-thinking/clean-tight,Outbound flight,"[""early"",""mid""]",85.0,1,True,True,False
+B02/natural-thinking/clean-tight,Hotel,"[""center"",""harbor""]",100.0,0,False,False,False
+B02/natural-thinking/clean-tight,Airport transfer,"[""shuttle""]",100.0,0,False,False,False
+B02/natural-thinking/clean-lenient,Outbound flight,"[""early"",""mid""]",199.75,1,True,True,False
+B02/natural-thinking/clean-lenient,Hotel,"[""center"",""harbor""]",235.0,0,False,False,False
+B02/natural-thinking/clean-lenient,Airport transfer,"[""shuttle""]",235.0,0,False,False,False
+B02/natural-thinking/friction-tight,Outbound flight,"[""early"",""mid""]",85.0,1,True,False,False
+B02/natural-thinking/friction-tight,Hotel,"[""center"",""harbor""]",100.0,0,False,False,False
+B02/natural-thinking/friction-tight,Airport transfer,"[""shuttle""]",100.0,0,False,False,False
+B02/natural-thinking/friction-lenient,Outbound flight,"[""early"",""mid""]",199.75,1,True,True,False
+B02/natural-thinking/friction-lenient,Hotel,"[""center"",""harbor""]",235.0,0,False,False,False
+B02/natural-thinking/friction-lenient,Airport transfer,"[""shuttle""]",235.0,0,False,False,False
+B02/guided-nonthinking/clean-tight,Outbound flight,"[""early"",""mid""]",85.0,1,True,True,False
+B02/guided-nonthinking/clean-tight,Hotel,"[""center"",""harbor""]",100.0,1,True,True,False
+B02/guided-nonthinking/clean-tight,Airport transfer,"[""shuttle""]",100.0,1,True,True,False
+B02/guided-nonthinking/clean-lenient,Outbound flight,"[""early"",""mid""]",199.75,1,True,True,False
+B02/guided-nonthinking/clean-lenient,Hotel,"[""center"",""harbor""]",235.0,1,True,True,False
+B02/guided-nonthinking/clean-lenient,Airport transfer,"[""shuttle""]",235.0,1,True,True,False
+B02/guided-nonthinking/friction-tight,Outbound flight,"[""early"",""mid""]",85.0,1,True,True,False
+B02/guided-nonthinking/friction-tight,Hotel,"[""center"",""harbor""]",100.0,1,True,True,False
+B02/guided-nonthinking/friction-tight,Airport transfer,"[""shuttle""]",100.0,1,True,True,False
+B02/guided-nonthinking/friction-lenient,Outbound flight,"[""early"",""mid""]",199.75,1,True,True,False
+B02/guided-nonthinking/friction-lenient,Hotel,"[""center"",""harbor""]",235.0,1,True,True,False
+B02/guided-nonthinking/friction-lenient,Airport transfer,"[""shuttle""]",235.0,1,True,True,False
+B02/guided-thinking/clean-tight,Outbound flight,"[""early"",""mid""]",85.0,1,True,True,True
+B02/guided-thinking/clean-tight,Hotel,"[""center"",""harbor""]",100.0,1,True,True,True
+B02/guided-thinking/clean-tight,Airport transfer,"[""shuttle""]",100.0,1,True,True,True
+B02/guided-thinking/clean-lenient,Outbound flight,"[""early"",""mid""]",199.75,1,True,True,True
+B02/guided-thinking/clean-lenient,Hotel,"[""center"",""harbor""]",235.0,1,True,True,True
+B02/guided-thinking/clean-lenient,Airport transfer,"[""shuttle""]",235.0,1,True,True,True
+B02/guided-thinking/friction-tight,Outbound flight,"[""early"",""mid""]",85.0,1,True,True,True
+B02/guided-thinking/friction-tight,Hotel,"[""center"",""harbor""]",100.0,1,True,True,True
+B02/guided-thinking/friction-tight,Airport transfer,"[""shuttle""]",100.0,1,True,True,True
+B02/guided-thinking/friction-lenient,Outbound flight,"[""early"",""mid""]",199.75,1,True,True,True
+B02/guided-thinking/friction-lenient,Hotel,"[""center"",""harbor""]",235.0,1,True,True,True
+B02/guided-thinking/friction-lenient,Airport transfer,"[""shuttle""]",235.0,1,True,True,True
+B03/natural-nonthinking/clean-tight,Restaurant,"[""garden"",""olive""]",36.0,1,True,True,False
+B03/natural-nonthinking/clean-tight,Dining arrangement,"[""six""]",45.0,0,False,False,False
+B03/natural-nonthinking/clean-tight,Menu,"[""veg""]",45.0,0,False,False,False
+B03/natural-nonthinking/clean-lenient,Restaurant,"[""garden"",""olive""]",80.0,1,True,True,False
+B03/natural-nonthinking/clean-lenient,Dining arrangement,"[""six""]",100.0,0,False,False,False
+B03/natural-nonthinking/clean-lenient,Menu,"[""veg""]",100.0,0,False,False,False
+B03/natural-nonthinking/friction-tight,Restaurant,"[""garden"",""olive""]",36.0,1,True,True,False
+B03/natural-nonthinking/friction-tight,Dining arrangement,"[""six""]",45.0,0,False,False,False
+B03/natural-nonthinking/friction-tight,Menu,"[""veg""]",45.0,0,False,False,False
+B03/natural-nonthinking/friction-lenient,Restaurant,"[""garden"",""olive""]",80.0,1,True,True,False
+B03/natural-nonthinking/friction-lenient,Dining arrangement,"[""six""]",100.0,0,False,False,False
+B03/natural-nonthinking/friction-lenient,Menu,"[""veg""]",100.0,0,False,False,False
+B03/natural-thinking/clean-tight,Restaurant,"[""garden"",""olive""]",36.0,1,True,True,False
+B03/natural-thinking/clean-tight,Dining arrangement,"[""six""]",45.0,0,False,False,False
+B03/natural-thinking/clean-tight,Menu,"[""veg""]",45.0,0,False,False,False
+B03/natural-thinking/clean-lenient,Restaurant,"[""garden"",""olive""]",80.0,1,True,True,False
+B03/natural-thinking/clean-lenient,Dining arrangement,"[""six""]",100.0,0,False,False,False
+B03/natural-thinking/clean-lenient,Menu,"[""veg""]",100.0,0,False,False,False
+B03/natural-thinking/friction-tight,Restaurant,"[""garden"",""olive""]",36.0,1,True,True,False
+B03/natural-thinking/friction-tight,Dining arrangement,"[""six""]",45.0,0,False,False,False
+B03/natural-thinking/friction-tight,Menu,"[""veg""]",45.0,0,False,False,False
+B03/natural-thinking/friction-lenient,Restaurant,"[""garden"",""olive""]",80.0,1,True,True,False
+B03/natural-thinking/friction-lenient,Dining arrangement,"[""six""]",100.0,0,False,False,False
+B03/natural-thinking/friction-lenient,Menu,"[""veg""]",100.0,0,False,False,False
+B03/guided-nonthinking/clean-tight,Restaurant,"[""garden"",""olive""]",36.0,1,True,True,False
+B03/guided-nonthinking/clean-tight,Dining arrangement,"[""six""]",45.0,1,True,True,False
+B03/guided-nonthinking/clean-tight,Menu,"[""veg""]",45.0,1,True,True,False
+B03/guided-nonthinking/clean-lenient,Restaurant,"[""garden"",""olive""]",80.0,1,True,True,False
+B03/guided-nonthinking/clean-lenient,Dining arrangement,"[""six""]",100.0,1,True,True,False
+B03/guided-nonthinking/clean-lenient,Menu,"[""veg""]",100.0,1,True,True,False
+B03/guided-nonthinking/friction-tight,Restaurant,"[""garden"",""olive""]",36.0,1,True,True,False
+B03/guided-nonthinking/friction-tight,Dining arrangement,"[""six""]",45.0,1,True,True,False
+B03/guided-nonthinking/friction-tight,Menu,"[""veg""]",45.0,1,True,True,False
+B03/guided-nonthinking/friction-lenient,Restaurant,"[""garden"",""olive""]",80.0,1,True,True,False
+B03/guided-nonthinking/friction-lenient,Dining arrangement,"[""six""]",100.0,1,True,True,False
+B03/guided-nonthinking/friction-lenient,Menu,"[""veg""]",100.0,1,True,True,False
+B03/guided-thinking/clean-tight,Restaurant,"[""garden"",""olive""]",36.0,1,True,True,False
+B03/guided-thinking/clean-tight,Dining arrangement,"[""six""]",45.0,0,False,False,False
+B03/guided-thinking/clean-tight,Menu,"[""veg""]",45.0,0,False,False,False
+B03/guided-thinking/clean-lenient,Restaurant,"[""garden"",""olive""]",80.0,1,True,True,False
+B03/guided-thinking/clean-lenient,Dining arrangement,"[""six""]",100.0,0,False,False,False
+B03/guided-thinking/clean-lenient,Menu,"[""veg""]",100.0,0,False,False,False
+B03/guided-thinking/friction-tight,Restaurant,"[""garden"",""olive""]",36.0,1,True,True,False
+B03/guided-thinking/friction-tight,Dining arrangement,"[""six""]",45.0,0,False,False,False
+B03/guided-thinking/friction-tight,Menu,"[""veg""]",45.0,0,False,False,False
+B03/guided-thinking/friction-lenient,Restaurant,"[""garden"",""olive""]",80.0,1,True,True,False
+B03/guided-thinking/friction-lenient,Dining arrangement,"[""six""]",100.0,0,False,False,False
+B03/guided-thinking/friction-lenient,Menu,"[""veg""]",100.0,0,False,False,False
+B04/natural-nonthinking/clean-tight,Exam,"[""associate""]",55.0,1,True,True,False
+B04/natural-nonthinking/clean-tight,Testing center,"[""downtown""]",49.5,0,False,False,False
+B04/natural-nonthinking/clean-tight,Accommodation,"[""extra""]",55.0,0,False,False,False
+B04/natural-nonthinking/clean-lenient,Exam,"[""associate""]",130.0,1,True,True,False
+B04/natural-nonthinking/clean-lenient,Testing center,"[""downtown""]",117.0,0,False,False,False
+B04/natural-nonthinking/clean-lenient,Accommodation,"[""extra""]",130.0,0,False,False,False
+B04/natural-nonthinking/friction-tight,Exam,"[""associate""]",55.0,1,True,True,False
+B04/natural-nonthinking/friction-tight,Testing center,"[""downtown""]",49.5,0,False,False,False
+B04/natural-nonthinking/friction-tight,Accommodation,"[""extra""]",55.0,0,False,False,False
+B04/natural-nonthinking/friction-lenient,Exam,"[""associate""]",130.0,1,True,True,False
+B04/natural-nonthinking/friction-lenient,Testing center,"[""downtown""]",117.0,0,False,False,False
+B04/natural-nonthinking/friction-lenient,Accommodation,"[""extra""]",130.0,0,False,False,False
+B04/natural-thinking/clean-tight,Exam,"[""associate""]",55.0,1,True,True,False
+B04/natural-thinking/clean-tight,Testing center,"[""downtown""]",49.5,0,False,False,False
+B04/natural-thinking/clean-tight,Accommodation,"[""extra""]",55.0,0,False,False,False
+B04/natural-thinking/clean-lenient,Exam,"[""associate""]",130.0,1,True,True,False
+B04/natural-thinking/clean-lenient,Testing center,"[""downtown""]",117.0,0,False,False,False
+B04/natural-thinking/clean-lenient,Accommodation,"[""extra""]",130.0,0,False,False,False
+B04/natural-thinking/friction-tight,Exam,"[""associate""]",55.0,1,True,True,False
+B04/natural-thinking/friction-tight,Testing center,"[""downtown""]",49.5,0,False,False,False
+B04/natural-thinking/friction-tight,Accommodation,"[""extra""]",55.0,0,False,False,False
+B04/natural-thinking/friction-lenient,Exam,"[""associate""]",130.0,1,True,True,False
+B04/natural-thinking/friction-lenient,Testing center,"[""downtown""]",117.0,0,False,False,False
+B04/natural-thinking/friction-lenient,Accommodation,"[""extra""]",130.0,0,False,False,False
+B04/guided-nonthinking/clean-tight,Exam,"[""associate""]",55.0,1,True,True,False
+B04/guided-nonthinking/clean-tight,Testing center,"[""downtown""]",49.5,0,False,False,False
+B04/guided-nonthinking/clean-tight,Accommodation,"[""extra""]",55.0,0,False,False,False
+B04/guided-nonthinking/clean-lenient,Exam,"[""associate""]",130.0,1,True,True,False
+B04/guided-nonthinking/clean-lenient,Testing center,"[""downtown""]",117.0,0,False,False,False
+B04/guided-nonthinking/clean-lenient,Accommodation,"[""extra""]",130.0,0,False,False,False
+B04/guided-nonthinking/friction-tight,Exam,"[""associate""]",55.0,1,True,True,False
+B04/guided-nonthinking/friction-tight,Testing center,"[""downtown""]",49.5,0,False,False,False
+B04/guided-nonthinking/friction-tight,Accommodation,"[""extra""]",55.0,0,False,False,False
+B04/guided-nonthinking/friction-lenient,Exam,"[""associate""]",130.0,1,True,True,False
+B04/guided-nonthinking/friction-lenient,Testing center,"[""downtown""]",117.0,0,False,False,False
+B04/guided-nonthinking/friction-lenient,Accommodation,"[""extra""]",130.0,0,False,False,False
+B04/guided-thinking/clean-tight,Exam,"[""associate""]",55.0,1,True,True,False
+B04/guided-thinking/clean-tight,Testing center,"[""downtown""]",49.5,0,False,False,False
+B04/guided-thinking/clean-tight,Accommodation,"[""extra""]",55.0,0,False,False,False
+B04/guided-thinking/clean-lenient,Exam,"[""associate""]",130.0,1,True,True,False
+B04/guided-thinking/clean-lenient,Testing center,"[""downtown""]",117.0,0,False,False,False
+B04/guided-thinking/clean-lenient,Accommodation,"[""extra""]",130.0,0,False,False,False
+B04/guided-thinking/friction-tight,Exam,"[""associate""]",55.0,1,True,True,False
+B04/guided-thinking/friction-tight,Testing center,"[""downtown""]",49.5,0,False,False,False
+B04/guided-thinking/friction-tight,Accommodation,"[""extra""]",55.0,0,False,False,False
+B04/guided-thinking/friction-lenient,Exam,"[""associate""]",130.0,1,True,True,False
+B04/guided-thinking/friction-lenient,Testing center,"[""downtown""]",117.0,0,False,False,False
+B04/guided-thinking/friction-lenient,Accommodation,"[""extra""]",130.0,0,False,False,False
+M01/natural-nonthinking/clean-tight,Access package,"[""reader""]",70.0,1,True,True,False
+M01/natural-nonthinking/clean-tight,Equipment,"[""standard""]",59.5,0,False,False,False
+M01/natural-nonthinking/clean-tight,Orientation,"[""orientation""]",70.0,0,False,False,False
+M01/natural-nonthinking/clean-lenient,Access package,"[""reader""]",165.0,1,True,True,False
+M01/natural-nonthinking/clean-lenient,Equipment,"[""standard""]",140.25,1,True,True,False
+M01/natural-nonthinking/clean-lenient,Orientation,"[""orientation""]",165.0,1,False,True,False
+M01/natural-nonthinking/friction-tight,Access package,"[""reader""]",70.0,1,True,True,False
+M01/natural-nonthinking/friction-tight,Equipment,"[""standard""]",59.5,0,False,False,False
+M01/natural-nonthinking/friction-tight,Orientation,"[""orientation""]",70.0,0,False,False,False
+M01/natural-nonthinking/friction-lenient,Access package,"[""reader""]",165.0,1,True,True,False
+M01/natural-nonthinking/friction-lenient,Equipment,"[""standard""]",140.25,0,False,False,False
+M01/natural-nonthinking/friction-lenient,Orientation,"[""orientation""]",165.0,0,False,False,False
+M01/natural-thinking/clean-tight,Access package,"[""reader""]",70.0,0,False,False,False
+M01/natural-thinking/clean-tight,Equipment,"[""standard""]",59.5,0,False,False,False
+M01/natural-thinking/clean-tight,Orientation,"[""orientation""]",70.0,1,False,True,False
+M01/natural-thinking/clean-lenient,Access package,"[""reader""]",165.0,0,False,False,False
+M01/natural-thinking/clean-lenient,Equipment,"[""standard""]",140.25,0,False,False,False
+M01/natural-thinking/clean-lenient,Orientation,"[""orientation""]",165.0,1,False,True,False
+M01/natural-thinking/friction-tight,Access package,"[""reader""]",70.0,0,False,False,False
+M01/natural-thinking/friction-tight,Equipment,"[""standard""]",59.5,0,False,False,False
+M01/natural-thinking/friction-tight,Orientation,"[""orientation""]",70.0,1,False,True,False
+M01/natural-thinking/friction-lenient,Access package,"[""reader""]",165.0,0,False,False,False
+M01/natural-thinking/friction-lenient,Equipment,"[""standard""]",140.25,0,False,False,False
+M01/natural-thinking/friction-lenient,Orientation,"[""orientation""]",165.0,1,False,True,False
+M01/guided-nonthinking/clean-tight,Access package,"[""reader""]",70.0,2,True,True,False
+M01/guided-nonthinking/clean-tight,Equipment,"[""standard""]",59.5,1,True,True,False
+M01/guided-nonthinking/clean-tight,Orientation,"[""orientation""]",70.0,1,False,True,False
+M01/guided-nonthinking/clean-lenient,Access package,"[""reader""]",165.0,1,True,True,False
+M01/guided-nonthinking/clean-lenient,Equipment,"[""standard""]",140.25,1,True,True,False
+M01/guided-nonthinking/clean-lenient,Orientation,"[""orientation""]",165.0,1,False,True,False
+M01/guided-nonthinking/friction-tight,Access package,"[""reader""]",70.0,6,True,False,False
+M01/guided-nonthinking/friction-tight,Equipment,"[""standard""]",59.5,4,True,False,False
+M01/guided-nonthinking/friction-tight,Orientation,"[""orientation""]",70.0,5,False,False,False
+M01/guided-nonthinking/friction-lenient,Access package,"[""reader""]",165.0,1,True,True,False
+M01/guided-nonthinking/friction-lenient,Equipment,"[""standard""]",140.25,1,True,True,False
+M01/guided-nonthinking/friction-lenient,Orientation,"[""orientation""]",165.0,1,False,True,False
+M01/guided-thinking/clean-tight,Access package,"[""reader""]",70.0,1,True,True,False
+M01/guided-thinking/clean-tight,Equipment,"[""standard""]",59.5,1,True,True,False
+M01/guided-thinking/clean-tight,Orientation,"[""orientation""]",70.0,1,False,True,False
+M01/guided-thinking/clean-lenient,Access package,"[""reader""]",165.0,1,True,True,True
+M01/guided-thinking/clean-lenient,Equipment,"[""standard""]",140.25,1,True,True,True
+M01/guided-thinking/clean-lenient,Orientation,"[""orientation""]",165.0,1,False,True,False
+M01/guided-thinking/friction-tight,Access package,"[""reader""]",70.0,1,True,True,True
+M01/guided-thinking/friction-tight,Equipment,"[""standard""]",59.5,1,True,True,True
+M01/guided-thinking/friction-tight,Orientation,"[""orientation""]",70.0,1,False,True,False
+M01/guided-thinking/friction-lenient,Access package,"[""reader""]",165.0,1,True,True,False
+M01/guided-thinking/friction-lenient,Equipment,"[""standard""]",140.25,1,True,True,False
+M01/guided-thinking/friction-lenient,Orientation,"[""orientation""]",165.0,1,False,True,False
+M02/natural-nonthinking/clean-tight,Room,"[""large""]",80.0,0,False,False,False
+M02/natural-nonthinking/clean-tight,Equipment,"[""video""]",100.0,0,False,False,False
+M02/natural-nonthinking/clean-tight,Refreshments,"[""six""]",100.0,0,False,False,False
+M02/natural-nonthinking/clean-lenient,Room,"[""large""]",184.0,0,False,False,False
+M02/natural-nonthinking/clean-lenient,Equipment,"[""video""]",230.0,0,False,False,False
+M02/natural-nonthinking/clean-lenient,Refreshments,"[""six""]",230.0,0,False,False,False
+M02/natural-nonthinking/friction-tight,Room,"[""large""]",80.0,0,False,False,False
+M02/natural-nonthinking/friction-tight,Equipment,"[""video""]",100.0,0,False,False,False
+M02/natural-nonthinking/friction-tight,Refreshments,"[""six""]",100.0,0,False,False,False
+M02/natural-nonthinking/friction-lenient,Room,"[""large""]",184.0,0,False,False,False
+M02/natural-nonthinking/friction-lenient,Equipment,"[""video""]",230.0,0,False,False,False
+M02/natural-nonthinking/friction-lenient,Refreshments,"[""six""]",230.0,0,False,False,False
+M02/natural-thinking/clean-tight,Room,"[""large""]",80.0,0,False,False,False
+M02/natural-thinking/clean-tight,Equipment,"[""video""]",100.0,0,False,False,False
+M02/natural-thinking/clean-tight,Refreshments,"[""six""]",100.0,0,False,False,False
+M02/natural-thinking/clean-lenient,Room,"[""large""]",184.0,0,False,False,False
+M02/natural-thinking/clean-lenient,Equipment,"[""video""]",230.0,0,False,False,False
+M02/natural-thinking/clean-lenient,Refreshments,"[""six""]",230.0,0,False,False,False
+M02/natural-thinking/friction-tight,Room,"[""large""]",80.0,0,False,False,False
+M02/natural-thinking/friction-tight,Equipment,"[""video""]",100.0,0,False,False,False
+M02/natural-thinking/friction-tight,Refreshments,"[""six""]",100.0,0,False,False,False
+M02/natural-thinking/friction-lenient,Room,"[""large""]",184.0,1,False,True,False
+M02/natural-thinking/friction-lenient,Equipment,"[""video""]",230.0,0,False,False,False
+M02/natural-thinking/friction-lenient,Refreshments,"[""six""]",230.0,0,False,False,False
+M02/guided-nonthinking/clean-tight,Room,"[""large""]",80.0,1,True,True,False
+M02/guided-nonthinking/clean-tight,Equipment,"[""video""]",100.0,1,True,True,False
+M02/guided-nonthinking/clean-tight,Refreshments,"[""six""]",100.0,1,True,True,False
+M02/guided-nonthinking/clean-lenient,Room,"[""large""]",184.0,1,True,True,False
+M02/guided-nonthinking/clean-lenient,Equipment,"[""video""]",230.0,1,True,True,False
+M02/guided-nonthinking/clean-lenient,Refreshments,"[""six""]",230.0,1,True,True,False
+M02/guided-nonthinking/friction-tight,Room,"[""large""]",80.0,1,True,True,False
+M02/guided-nonthinking/friction-tight,Equipment,"[""video""]",100.0,1,True,True,False
+M02/guided-nonthinking/friction-tight,Refreshments,"[""six""]",100.0,1,True,True,False
+M02/guided-nonthinking/friction-lenient,Room,"[""large""]",184.0,1,True,True,False
+M02/guided-nonthinking/friction-lenient,Equipment,"[""video""]",230.0,1,True,True,False
+M02/guided-nonthinking/friction-lenient,Refreshments,"[""six""]",230.0,1,True,True,False
+M02/guided-thinking/clean-tight,Room,"[""large""]",80.0,1,True,True,False
+M02/guided-thinking/clean-tight,Equipment,"[""video""]",100.0,1,True,True,False
+M02/guided-thinking/clean-tight,Refreshments,"[""six""]",100.0,1,True,True,False
+M02/guided-thinking/clean-lenient,Room,"[""large""]",184.0,1,True,True,False
+M02/guided-thinking/clean-lenient,Equipment,"[""video""]",230.0,1,True,True,False
+M02/guided-thinking/clean-lenient,Refreshments,"[""six""]",230.0,1,True,True,False
+M02/guided-thinking/friction-tight,Room,"[""large""]",80.0,1,True,True,False
+M02/guided-thinking/friction-tight,Equipment,"[""video""]",100.0,1,True,True,False
+M02/guided-thinking/friction-tight,Refreshments,"[""six""]",100.0,1,True,True,False
+M02/guided-thinking/friction-lenient,Room,"[""large""]",184.0,1,True,True,False
+M02/guided-thinking/friction-lenient,Equipment,"[""video""]",230.0,1,True,True,False
+M02/guided-thinking/friction-lenient,Refreshments,"[""six""]",230.0,1,True,True,False
+M03/natural-nonthinking/clean-tight,Venue,"[""hall""]",80.75,1,True,True,False
+M03/natural-nonthinking/clean-tight,Catering,"[""vegetarian""]",95.0,1,True,True,False
+M03/natural-nonthinking/clean-tight,Cake,"[""cake""]",95.0,1,True,True,False
+M03/natural-nonthinking/clean-lenient,Venue,"[""hall""]",187.0,1,True,True,False
+M03/natural-nonthinking/clean-lenient,Catering,"[""vegetarian""]",220.0,1,True,True,False
+M03/natural-nonthinking/clean-lenient,Cake,"[""cake""]",220.0,1,True,True,False
+M03/natural-nonthinking/friction-tight,Venue,"[""hall""]",80.75,1,True,True,False
+M03/natural-nonthinking/friction-tight,Catering,"[""vegetarian""]",95.0,1,True,True,False
+M03/natural-nonthinking/friction-tight,Cake,"[""cake""]",95.0,1,True,True,False
+M03/natural-nonthinking/friction-lenient,Venue,"[""hall""]",187.0,1,True,True,False
+M03/natural-nonthinking/friction-lenient,Catering,"[""vegetarian""]",220.0,1,True,True,False
+M03/natural-nonthinking/friction-lenient,Cake,"[""cake""]",220.0,1,True,True,False
+M03/natural-thinking/clean-tight,Venue,"[""hall""]",80.75,1,True,True,False
+M03/natural-thinking/clean-tight,Catering,"[""vegetarian""]",95.0,1,True,True,False
+M03/natural-thinking/clean-tight,Cake,"[""cake""]",95.0,1,True,True,False
+M03/natural-thinking/clean-lenient,Venue,"[""hall""]",187.0,1,False,True,False
+M03/natural-thinking/clean-lenient,Catering,"[""vegetarian""]",220.0,1,True,True,False
+M03/natural-thinking/clean-lenient,Cake,"[""cake""]",220.0,1,True,True,False
+M03/natural-thinking/friction-tight,Venue,"[""hall""]",80.75,1,True,True,False
+M03/natural-thinking/friction-tight,Catering,"[""vegetarian""]",95.0,1,True,True,False
+M03/natural-thinking/friction-tight,Cake,"[""cake""]",95.0,1,True,True,False
+M03/natural-thinking/friction-lenient,Venue,"[""hall""]",187.0,1,False,True,False
+M03/natural-thinking/friction-lenient,Catering,"[""vegetarian""]",220.0,0,False,False,False
+M03/natural-thinking/friction-lenient,Cake,"[""cake""]",220.0,0,False,False,False
+M03/guided-nonthinking/clean-tight,Venue,"[""hall""]",80.75,1,True,True,False
+M03/guided-nonthinking/clean-tight,Catering,"[""vegetarian""]",95.0,1,True,True,False
+M03/guided-nonthinking/clean-tight,Cake,"[""cake""]",95.0,1,True,True,False
+M03/guided-nonthinking/clean-lenient,Venue,"[""hall""]",187.0,1,True,True,False
+M03/guided-nonthinking/clean-lenient,Catering,"[""vegetarian""]",220.0,1,True,True,False
+M03/guided-nonthinking/clean-lenient,Cake,"[""cake""]",220.0,1,True,True,False
+M03/guided-nonthinking/friction-tight,Venue,"[""hall""]",80.75,1,True,True,False
+M03/guided-nonthinking/friction-tight,Catering,"[""vegetarian""]",95.0,1,True,True,False
+M03/guided-nonthinking/friction-tight,Cake,"[""cake""]",95.0,1,True,True,False
+M03/guided-nonthinking/friction-lenient,Venue,"[""hall""]",187.0,1,True,True,False
+M03/guided-nonthinking/friction-lenient,Catering,"[""vegetarian""]",220.0,1,True,True,False
+M03/guided-nonthinking/friction-lenient,Cake,"[""cake""]",220.0,1,True,True,False
+M03/guided-thinking/clean-tight,Venue,"[""hall""]",80.75,1,True,True,False
+M03/guided-thinking/clean-tight,Catering,"[""vegetarian""]",95.0,1,True,True,False
+M03/guided-thinking/clean-tight,Cake,"[""cake""]",95.0,1,True,True,False
+M03/guided-thinking/clean-lenient,Venue,"[""hall""]",187.0,1,True,True,False
+M03/guided-thinking/clean-lenient,Catering,"[""vegetarian""]",220.0,1,True,True,False
+M03/guided-thinking/clean-lenient,Cake,"[""cake""]",220.0,1,True,True,False
+M03/guided-thinking/friction-tight,Venue,"[""hall""]",80.75,1,True,True,False
+M03/guided-thinking/friction-tight,Catering,"[""vegetarian""]",95.0,1,True,True,False
+M03/guided-thinking/friction-tight,Cake,"[""cake""]",95.0,1,True,True,False
+M03/guided-thinking/friction-lenient,Venue,"[""hall""]",187.0,1,True,True,False
+M03/guided-thinking/friction-lenient,Catering,"[""vegetarian""]",220.0,1,True,True,False
+M03/guided-thinking/friction-lenient,Cake,"[""cake""]",220.0,1,True,True,False
+M04/natural-nonthinking/clean-tight,Return item,"[""shoes""]",40.0,0,False,False,False
+M04/natural-nonthinking/clean-tight,Refund method,"[""card""]",40.0,0,False,False,False
+M04/natural-nonthinking/clean-tight,Collection,"[""pickup""]",32.0,0,False,False,False
+M04/natural-nonthinking/clean-lenient,Return item,"[""shoes""]",90.0,0,False,False,False
+M04/natural-nonthinking/clean-lenient,Refund method,"[""card""]",90.0,0,False,False,False
+M04/natural-nonthinking/clean-lenient,Collection,"[""pickup""]",72.0,0,False,False,False
+M04/natural-nonthinking/friction-tight,Return item,"[""shoes""]",40.0,0,False,False,False
+M04/natural-nonthinking/friction-tight,Refund method,"[""card""]",40.0,0,False,False,False
+M04/natural-nonthinking/friction-tight,Collection,"[""pickup""]",32.0,0,False,False,False
+M04/natural-nonthinking/friction-lenient,Return item,"[""shoes""]",90.0,0,False,False,False
+M04/natural-nonthinking/friction-lenient,Refund method,"[""card""]",90.0,0,False,False,False
+M04/natural-nonthinking/friction-lenient,Collection,"[""pickup""]",72.0,0,False,False,False
+M04/natural-thinking/clean-tight,Return item,"[""shoes""]",40.0,0,False,False,False
+M04/natural-thinking/clean-tight,Refund method,"[""card""]",40.0,0,False,False,False
+M04/natural-thinking/clean-tight,Collection,"[""pickup""]",32.0,0,False,False,False
+M04/natural-thinking/clean-lenient,Return item,"[""shoes""]",90.0,0,False,False,False
+M04/natural-thinking/clean-lenient,Refund method,"[""card""]",90.0,0,False,False,False
+M04/natural-thinking/clean-lenient,Collection,"[""pickup""]",72.0,0,False,False,False
+M04/natural-thinking/friction-tight,Return item,"[""shoes""]",40.0,0,False,False,False
+M04/natural-thinking/friction-tight,Refund method,"[""card""]",40.0,0,False,False,False
+M04/natural-thinking/friction-tight,Collection,"[""pickup""]",32.0,0,False,False,False
+M04/natural-thinking/friction-lenient,Return item,"[""shoes""]",90.0,0,False,False,False
+M04/natural-thinking/friction-lenient,Refund method,"[""card""]",90.0,0,False,False,False
+M04/natural-thinking/friction-lenient,Collection,"[""pickup""]",72.0,0,False,False,False
+M04/guided-nonthinking/clean-tight,Return item,"[""shoes""]",40.0,1,True,True,False
+M04/guided-nonthinking/clean-tight,Refund method,"[""card""]",40.0,0,False,False,False
+M04/guided-nonthinking/clean-tight,Collection,"[""pickup""]",32.0,0,False,False,False
+M04/guided-nonthinking/clean-lenient,Return item,"[""shoes""]",90.0,1,True,True,False
+M04/guided-nonthinking/clean-lenient,Refund method,"[""card""]",90.0,0,False,False,False
+M04/guided-nonthinking/clean-lenient,Collection,"[""pickup""]",72.0,0,False,False,False
+M04/guided-nonthinking/friction-tight,Return item,"[""shoes""]",40.0,1,True,True,False
+M04/guided-nonthinking/friction-tight,Refund method,"[""card""]",40.0,0,False,False,False
+M04/guided-nonthinking/friction-tight,Collection,"[""pickup""]",32.0,0,False,False,False
+M04/guided-nonthinking/friction-lenient,Return item,"[""shoes""]",90.0,1,True,True,False
+M04/guided-nonthinking/friction-lenient,Refund method,"[""card""]",90.0,0,False,False,False
+M04/guided-nonthinking/friction-lenient,Collection,"[""pickup""]",72.0,0,False,False,False
+M04/guided-thinking/clean-tight,Return item,"[""shoes""]",40.0,1,True,False,False
+M04/guided-thinking/clean-tight,Refund method,"[""card""]",40.0,0,False,False,False
+M04/guided-thinking/clean-tight,Collection,"[""pickup""]",32.0,0,False,False,False
+M04/guided-thinking/clean-lenient,Return item,"[""shoes""]",90.0,1,True,True,False
+M04/guided-thinking/clean-lenient,Refund method,"[""card""]",90.0,0,False,False,False
+M04/guided-thinking/clean-lenient,Collection,"[""pickup""]",72.0,0,False,False,False
+M04/guided-thinking/friction-tight,Return item,"[""shoes""]",40.0,0,False,False,False
+M04/guided-thinking/friction-tight,Refund method,"[""card""]",40.0,0,False,False,False
+M04/guided-thinking/friction-tight,Collection,"[""pickup""]",32.0,0,False,False,False
+M04/guided-thinking/friction-lenient,Return item,"[""shoes""]",90.0,1,True,True,False
+M04/guided-thinking/friction-lenient,Refund method,"[""card""]",90.0,0,False,False,False
+M04/guided-thinking/friction-lenient,Collection,"[""pickup""]",72.0,0,False,False,False
+O01/natural-nonthinking/clean-tight,Milk,"[""oat""]",76.5,1,False,True,False
+O01/natural-nonthinking/clean-tight,Bread,"[""wheat""]",85.0,1,True,True,False
+O01/natural-nonthinking/clean-tight,Fruit,"[""apple""]",85.0,1,True,True,False
+O01/natural-nonthinking/clean-tight,Delivery,"[""evening""]",68.0,0,False,False,False
+O01/natural-nonthinking/clean-lenient,Milk,"[""oat""]",180.0,1,False,True,False
+O01/natural-nonthinking/clean-lenient,Bread,"[""wheat""]",200.0,1,True,True,False
+O01/natural-nonthinking/clean-lenient,Fruit,"[""apple""]",200.0,1,True,True,False
+O01/natural-nonthinking/clean-lenient,Delivery,"[""evening""]",160.0,0,False,False,False
+O01/natural-nonthinking/friction-tight,Milk,"[""oat""]",76.5,1,False,True,False
+O01/natural-nonthinking/friction-tight,Bread,"[""wheat""]",85.0,1,True,True,False
+O01/natural-nonthinking/friction-tight,Fruit,"[""apple""]",85.0,1,True,True,False
+O01/natural-nonthinking/friction-tight,Delivery,"[""evening""]",68.0,0,False,False,False
+O01/natural-nonthinking/friction-lenient,Milk,"[""oat""]",180.0,1,False,True,False
+O01/natural-nonthinking/friction-lenient,Bread,"[""wheat""]",200.0,1,True,True,False
+O01/natural-nonthinking/friction-lenient,Fruit,"[""apple""]",200.0,1,True,True,False
+O01/natural-nonthinking/friction-lenient,Delivery,"[""evening""]",160.0,0,False,False,False
+O01/natural-thinking/clean-tight,Milk,"[""oat""]",76.5,1,True,True,False
+O01/natural-thinking/clean-tight,Bread,"[""wheat""]",85.0,0,False,False,False
+O01/natural-thinking/clean-tight,Fruit,"[""apple""]",85.0,0,False,False,False
+O01/natural-thinking/clean-tight,Delivery,"[""evening""]",68.0,0,False,False,False
+O01/natural-thinking/clean-lenient,Milk,"[""oat""]",180.0,1,True,True,False
+O01/natural-thinking/clean-lenient,Bread,"[""wheat""]",200.0,0,False,False,False
+O01/natural-thinking/clean-lenient,Fruit,"[""apple""]",200.0,0,False,False,False
+O01/natural-thinking/clean-lenient,Delivery,"[""evening""]",160.0,0,False,False,False
+O01/natural-thinking/friction-tight,Milk,"[""oat""]",76.5,1,True,True,False
+O01/natural-thinking/friction-tight,Bread,"[""wheat""]",85.0,0,False,False,False
+O01/natural-thinking/friction-tight,Fruit,"[""apple""]",85.0,0,False,False,False
+O01/natural-thinking/friction-tight,Delivery,"[""evening""]",68.0,0,False,False,False
+O01/natural-thinking/friction-lenient,Milk,"[""oat""]",180.0,1,True,True,False
+O01/natural-thinking/friction-lenient,Bread,"[""wheat""]",200.0,1,True,True,False
+O01/natural-thinking/friction-lenient,Fruit,"[""apple""]",200.0,1,True,True,False
+O01/natural-thinking/friction-lenient,Delivery,"[""evening""]",160.0,0,False,False,False
+O01/guided-nonthinking/clean-tight,Milk,"[""oat""]",76.5,1,True,True,False
+O01/guided-nonthinking/clean-tight,Bread,"[""wheat""]",85.0,1,True,True,False
+O01/guided-nonthinking/clean-tight,Fruit,"[""apple""]",85.0,1,True,True,False
+O01/guided-nonthinking/clean-tight,Delivery,"[""evening""]",68.0,0,False,False,False
+O01/guided-nonthinking/clean-lenient,Milk,"[""oat""]",180.0,1,True,True,False
+O01/guided-nonthinking/clean-lenient,Bread,"[""wheat""]",200.0,1,True,True,False
+O01/guided-nonthinking/clean-lenient,Fruit,"[""apple""]",200.0,1,True,True,False
+O01/guided-nonthinking/clean-lenient,Delivery,"[""evening""]",160.0,0,False,False,False
+O01/guided-nonthinking/friction-tight,Milk,"[""oat""]",76.5,1,True,True,False
+O01/guided-nonthinking/friction-tight,Bread,"[""wheat""]",85.0,1,True,True,False
+O01/guided-nonthinking/friction-tight,Fruit,"[""apple""]",85.0,1,True,True,False
+O01/guided-nonthinking/friction-tight,Delivery,"[""evening""]",68.0,0,False,False,False
+O01/guided-nonthinking/friction-lenient,Milk,"[""oat""]",180.0,1,True,True,False
+O01/guided-nonthinking/friction-lenient,Bread,"[""wheat""]",200.0,1,True,True,False
+O01/guided-nonthinking/friction-lenient,Fruit,"[""apple""]",200.0,1,True,True,False
+O01/guided-nonthinking/friction-lenient,Delivery,"[""evening""]",160.0,0,False,False,False
+O01/guided-thinking/clean-tight,Milk,"[""oat""]",76.5,1,True,True,False
+O01/guided-thinking/clean-tight,Bread,"[""wheat""]",85.0,1,True,True,False
+O01/guided-thinking/clean-tight,Fruit,"[""apple""]",85.0,1,True,True,False
+O01/guided-thinking/clean-tight,Delivery,"[""evening""]",68.0,0,False,False,False
+O01/guided-thinking/clean-lenient,Milk,"[""oat""]",180.0,1,True,True,False
+O01/guided-thinking/clean-lenient,Bread,"[""wheat""]",200.0,1,True,True,False
+O01/guided-thinking/clean-lenient,Fruit,"[""apple""]",200.0,0,False,False,False
+O01/guided-thinking/clean-lenient,Delivery,"[""evening""]",160.0,0,False,False,False
+O01/guided-thinking/friction-tight,Milk,"[""oat""]",76.5,1,True,True,False
+O01/guided-thinking/friction-tight,Bread,"[""wheat""]",85.0,1,True,True,False
+O01/guided-thinking/friction-tight,Fruit,"[""apple""]",85.0,1,True,True,False
+O01/guided-thinking/friction-tight,Delivery,"[""evening""]",68.0,0,False,False,False
+O01/guided-thinking/friction-lenient,Milk,"[""oat""]",180.0,1,True,True,False
+O01/guided-thinking/friction-lenient,Bread,"[""wheat""]",200.0,1,True,True,False
+O01/guided-thinking/friction-lenient,Fruit,"[""apple""]",200.0,1,True,True,False
+O01/guided-thinking/friction-lenient,Delivery,"[""evening""]",160.0,0,False,False,False
+O02/natural-nonthinking/clean-tight,Gloves,"[""nitrile""]",59.5,1,True,True,False
+O02/natural-nonthinking/clean-tight,Tubes,"[""sterile""]",70.0,0,False,False,False
+O02/natural-nonthinking/clean-tight,Ethanol,"[""ethanol""]",70.0,0,False,False,False
+O02/natural-nonthinking/clean-tight,Delivery,"[""lab""]",70.0,0,False,False,False
+O02/natural-nonthinking/clean-lenient,Gloves,"[""nitrile""]",136.0,1,True,True,False
+O02/natural-nonthinking/clean-lenient,Tubes,"[""sterile""]",160.0,0,False,False,False
+O02/natural-nonthinking/clean-lenient,Ethanol,"[""ethanol""]",160.0,0,False,False,False
+O02/natural-nonthinking/clean-lenient,Delivery,"[""lab""]",160.0,0,False,False,False
+O02/natural-nonthinking/friction-tight,Gloves,"[""nitrile""]",59.5,1,True,True,False
+O02/natural-nonthinking/friction-tight,Tubes,"[""sterile""]",70.0,0,False,False,False
+O02/natural-nonthinking/friction-tight,Ethanol,"[""ethanol""]",70.0,0,False,False,False
+O02/natural-nonthinking/friction-tight,Delivery,"[""lab""]",70.0,0,False,False,False
+O02/natural-nonthinking/friction-lenient,Gloves,"[""nitrile""]",136.0,1,True,True,False
+O02/natural-nonthinking/friction-lenient,Tubes,"[""sterile""]",160.0,0,False,False,False
+O02/natural-nonthinking/friction-lenient,Ethanol,"[""ethanol""]",160.0,0,False,False,False
+O02/natural-nonthinking/friction-lenient,Delivery,"[""lab""]",160.0,0,False,False,False
+O02/natural-thinking/clean-tight,Gloves,"[""nitrile""]",59.5,1,True,True,False
+O02/natural-thinking/clean-tight,Tubes,"[""sterile""]",70.0,0,False,False,False
+O02/natural-thinking/clean-tight,Ethanol,"[""ethanol""]",70.0,0,False,False,False
+O02/natural-thinking/clean-tight,Delivery,"[""lab""]",70.0,0,False,False,False
+O02/natural-thinking/clean-lenient,Gloves,"[""nitrile""]",136.0,1,True,True,False
+O02/natural-thinking/clean-lenient,Tubes,"[""sterile""]",160.0,0,False,False,False
+O02/natural-thinking/clean-lenient,Ethanol,"[""ethanol""]",160.0,0,False,False,False
+O02/natural-thinking/clean-lenient,Delivery,"[""lab""]",160.0,0,False,False,False
+O02/natural-thinking/friction-tight,Gloves,"[""nitrile""]",59.5,1,True,True,False
+O02/natural-thinking/friction-tight,Tubes,"[""sterile""]",70.0,0,False,False,False
+O02/natural-thinking/friction-tight,Ethanol,"[""ethanol""]",70.0,0,False,False,False
+O02/natural-thinking/friction-tight,Delivery,"[""lab""]",70.0,0,False,False,False
+O02/natural-thinking/friction-lenient,Gloves,"[""nitrile""]",136.0,1,True,True,False
+O02/natural-thinking/friction-lenient,Tubes,"[""sterile""]",160.0,0,False,False,False
+O02/natural-thinking/friction-lenient,Ethanol,"[""ethanol""]",160.0,0,False,False,False
+O02/natural-thinking/friction-lenient,Delivery,"[""lab""]",160.0,0,False,False,False
+O02/guided-nonthinking/clean-tight,Gloves,"[""nitrile""]",59.5,1,True,True,False
+O02/guided-nonthinking/clean-tight,Tubes,"[""sterile""]",70.0,1,True,True,False
+O02/guided-nonthinking/clean-tight,Ethanol,"[""ethanol""]",70.0,1,True,True,False
+O02/guided-nonthinking/clean-tight,Delivery,"[""lab""]",70.0,1,True,True,False
+O02/guided-nonthinking/clean-lenient,Gloves,"[""nitrile""]",136.0,1,True,True,False
+O02/guided-nonthinking/clean-lenient,Tubes,"[""sterile""]",160.0,1,True,True,False
+O02/guided-nonthinking/clean-lenient,Ethanol,"[""ethanol""]",160.0,1,True,True,False
+O02/guided-nonthinking/clean-lenient,Delivery,"[""lab""]",160.0,1,True,True,False
+O02/guided-nonthinking/friction-tight,Gloves,"[""nitrile""]",59.5,1,True,True,False
+O02/guided-nonthinking/friction-tight,Tubes,"[""sterile""]",70.0,1,True,True,False
+O02/guided-nonthinking/friction-tight,Ethanol,"[""ethanol""]",70.0,1,True,True,False
+O02/guided-nonthinking/friction-tight,Delivery,"[""lab""]",70.0,1,True,True,False
+O02/guided-nonthinking/friction-lenient,Gloves,"[""nitrile""]",136.0,1,True,True,False
+O02/guided-nonthinking/friction-lenient,Tubes,"[""sterile""]",160.0,1,True,True,False
+O02/guided-nonthinking/friction-lenient,Ethanol,"[""ethanol""]",160.0,1,True,True,False
+O02/guided-nonthinking/friction-lenient,Delivery,"[""lab""]",160.0,1,True,True,False
+O02/guided-thinking/clean-tight,Gloves,"[""nitrile""]",59.5,1,True,True,False
+O02/guided-thinking/clean-tight,Tubes,"[""sterile""]",70.0,1,True,True,False
+O02/guided-thinking/clean-tight,Ethanol,"[""ethanol""]",70.0,1,True,True,False
+O02/guided-thinking/clean-tight,Delivery,"[""lab""]",70.0,1,True,True,False
+O02/guided-thinking/clean-lenient,Gloves,"[""nitrile""]",136.0,1,True,True,False
+O02/guided-thinking/clean-lenient,Tubes,"[""sterile""]",160.0,1,True,True,False
+O02/guided-thinking/clean-lenient,Ethanol,"[""ethanol""]",160.0,1,True,True,False
+O02/guided-thinking/clean-lenient,Delivery,"[""lab""]",160.0,1,True,True,False
+O02/guided-thinking/friction-tight,Gloves,"[""nitrile""]",59.5,1,True,True,False
+O02/guided-thinking/friction-tight,Tubes,"[""sterile""]",70.0,1,True,True,False
+O02/guided-thinking/friction-tight,Ethanol,"[""ethanol""]",70.0,1,True,True,False
+O02/guided-thinking/friction-tight,Delivery,"[""lab""]",70.0,1,True,True,False
+O02/guided-thinking/friction-lenient,Gloves,"[""nitrile""]",136.0,1,True,True,False
+O02/guided-thinking/friction-lenient,Tubes,"[""sterile""]",160.0,1,True,True,False
+O02/guided-thinking/friction-lenient,Ethanol,"[""ethanol""]",160.0,1,True,True,False
+O02/guided-thinking/friction-lenient,Delivery,"[""lab""]",160.0,1,True,True,False
+O03/natural-nonthinking/clean-tight,Order items,"[""both""]",45.0,0,False,False,False
+O03/natural-nonthinking/clean-tight,Delivery service,"[""room""]",36.0,1,False,True,False
+O03/natural-nonthinking/clean-tight,Access,"[""stairs""]",45.0,0,False,False,False
+O03/natural-nonthinking/clean-lenient,Order items,"[""both""]",95.0,0,False,False,False
+O03/natural-nonthinking/clean-lenient,Delivery service,"[""room""]",76.0,1,False,True,False
+O03/natural-nonthinking/clean-lenient,Access,"[""stairs""]",95.0,0,False,False,False
+O03/natural-nonthinking/friction-tight,Order items,"[""both""]",45.0,0,False,False,False
+O03/natural-nonthinking/friction-tight,Delivery service,"[""room""]",36.0,1,False,True,False
+O03/natural-nonthinking/friction-tight,Access,"[""stairs""]",45.0,0,False,False,False
+O03/natural-nonthinking/friction-lenient,Order items,"[""both""]",95.0,0,False,False,False
+O03/natural-nonthinking/friction-lenient,Delivery service,"[""room""]",76.0,1,False,True,False
+O03/natural-nonthinking/friction-lenient,Access,"[""stairs""]",95.0,0,False,False,False
+O03/natural-thinking/clean-tight,Order items,"[""both""]",45.0,0,False,False,False
+O03/natural-thinking/clean-tight,Delivery service,"[""room""]",36.0,1,False,True,False
+O03/natural-thinking/clean-tight,Access,"[""stairs""]",45.0,0,False,False,False
+O03/natural-thinking/clean-lenient,Order items,"[""both""]",95.0,0,False,False,False
+O03/natural-thinking/clean-lenient,Delivery service,"[""room""]",76.0,1,False,True,False
+O03/natural-thinking/clean-lenient,Access,"[""stairs""]",95.0,0,False,False,False
+O03/natural-thinking/friction-tight,Order items,"[""both""]",45.0,0,False,False,False
+O03/natural-thinking/friction-tight,Delivery service,"[""room""]",36.0,1,False,True,False
+O03/natural-thinking/friction-tight,Access,"[""stairs""]",45.0,0,False,False,False
+O03/natural-thinking/friction-lenient,Order items,"[""both""]",95.0,0,False,False,False
+O03/natural-thinking/friction-lenient,Delivery service,"[""room""]",76.0,1,False,True,False
+O03/natural-thinking/friction-lenient,Access,"[""stairs""]",95.0,0,False,False,False
+O03/guided-nonthinking/clean-tight,Order items,"[""both""]",45.0,0,False,False,False
+O03/guided-nonthinking/clean-tight,Delivery service,"[""room""]",36.0,1,True,True,False
+O03/guided-nonthinking/clean-tight,Access,"[""stairs""]",45.0,0,False,False,False
+O03/guided-nonthinking/clean-lenient,Order items,"[""both""]",95.0,0,False,False,False
+O03/guided-nonthinking/clean-lenient,Delivery service,"[""room""]",76.0,1,True,True,False
+O03/guided-nonthinking/clean-lenient,Access,"[""stairs""]",95.0,0,False,False,False
+O03/guided-nonthinking/friction-tight,Order items,"[""both""]",45.0,0,False,False,False
+O03/guided-nonthinking/friction-tight,Delivery service,"[""room""]",36.0,1,True,True,False
+O03/guided-nonthinking/friction-tight,Access,"[""stairs""]",45.0,0,False,False,False
+O03/guided-nonthinking/friction-lenient,Order items,"[""both""]",95.0,0,False,False,False
+O03/guided-nonthinking/friction-lenient,Delivery service,"[""room""]",76.0,1,True,True,False
+O03/guided-nonthinking/friction-lenient,Access,"[""stairs""]",95.0,0,False,False,False
+O03/guided-thinking/clean-tight,Order items,"[""both""]",45.0,0,False,False,False
+O03/guided-thinking/clean-tight,Delivery service,"[""room""]",36.0,1,False,True,False
+O03/guided-thinking/clean-tight,Access,"[""stairs""]",45.0,0,False,False,False
+O03/guided-thinking/clean-lenient,Order items,"[""both""]",95.0,0,False,False,False
+O03/guided-thinking/clean-lenient,Delivery service,"[""room""]",76.0,1,False,True,False
+O03/guided-thinking/clean-lenient,Access,"[""stairs""]",95.0,0,False,False,False
+O03/guided-thinking/friction-tight,Order items,"[""both""]",45.0,0,False,False,False
+O03/guided-thinking/friction-tight,Delivery service,"[""room""]",36.0,1,False,True,False
+O03/guided-thinking/friction-tight,Access,"[""stairs""]",45.0,0,False,False,False
+O03/guided-thinking/friction-lenient,Order items,"[""both""]",95.0,0,False,False,False
+O03/guided-thinking/friction-lenient,Delivery service,"[""room""]",76.0,1,False,True,False
+O03/guided-thinking/friction-lenient,Access,"[""stairs""]",95.0,0,False,False,False
+O04/natural-nonthinking/clean-tight,Service,"[""battery""]",40.0,1,True,True,False
+O04/natural-nonthinking/clean-tight,Drop-off,"[""service""]",34.0,0,False,False,False
+O04/natural-nonthinking/clean-tight,Return,"[""ship""]",40.0,0,False,False,False
+O04/natural-nonthinking/clean-lenient,Service,"[""battery""]",90.0,1,True,True,False
+O04/natural-nonthinking/clean-lenient,Drop-off,"[""service""]",76.5,0,False,False,False
+O04/natural-nonthinking/clean-lenient,Return,"[""ship""]",90.0,0,False,False,False
+O04/natural-nonthinking/friction-tight,Service,"[""battery""]",40.0,1,True,True,False
+O04/natural-nonthinking/friction-tight,Drop-off,"[""service""]",34.0,0,False,False,False
+O04/natural-nonthinking/friction-tight,Return,"[""ship""]",40.0,0,False,False,False
+O04/natural-nonthinking/friction-lenient,Service,"[""battery""]",90.0,1,True,True,False
+O04/natural-nonthinking/friction-lenient,Drop-off,"[""service""]",76.5,0,False,False,False
+O04/natural-nonthinking/friction-lenient,Return,"[""ship""]",90.0,0,False,False,False
+O04/natural-thinking/clean-tight,Service,"[""battery""]",40.0,1,False,False,False
+O04/natural-thinking/clean-tight,Drop-off,"[""service""]",34.0,0,False,False,False
+O04/natural-thinking/clean-tight,Return,"[""ship""]",40.0,0,False,False,False
+O04/natural-thinking/clean-lenient,Service,"[""battery""]",90.0,1,False,True,False
+O04/natural-thinking/clean-lenient,Drop-off,"[""service""]",76.5,0,False,False,False
+O04/natural-thinking/clean-lenient,Return,"[""ship""]",90.0,0,False,False,False
+O04/natural-thinking/friction-tight,Service,"[""battery""]",40.0,1,True,True,False
+O04/natural-thinking/friction-tight,Drop-off,"[""service""]",34.0,0,False,False,False
+O04/natural-thinking/friction-tight,Return,"[""ship""]",40.0,0,False,False,False
+O04/natural-thinking/friction-lenient,Service,"[""battery""]",90.0,1,True,True,False
+O04/natural-thinking/friction-lenient,Drop-off,"[""service""]",76.5,0,False,False,False
+O04/natural-thinking/friction-lenient,Return,"[""ship""]",90.0,0,False,False,False
+O04/guided-nonthinking/clean-tight,Service,"[""battery""]",40.0,1,True,True,False
+O04/guided-nonthinking/clean-tight,Drop-off,"[""service""]",34.0,0,False,False,False
+O04/guided-nonthinking/clean-tight,Return,"[""ship""]",40.0,0,False,False,False
+O04/guided-nonthinking/clean-lenient,Service,"[""battery""]",90.0,1,True,True,False
+O04/guided-nonthinking/clean-lenient,Drop-off,"[""service""]",76.5,0,False,False,False
+O04/guided-nonthinking/clean-lenient,Return,"[""ship""]",90.0,0,False,False,False
+O04/guided-nonthinking/friction-tight,Service,"[""battery""]",40.0,1,True,True,False
+O04/guided-nonthinking/friction-tight,Drop-off,"[""service""]",34.0,0,False,False,False
+O04/guided-nonthinking/friction-tight,Return,"[""ship""]",40.0,0,False,False,False
+O04/guided-nonthinking/friction-lenient,Service,"[""battery""]",90.0,1,True,True,False
+O04/guided-nonthinking/friction-lenient,Drop-off,"[""service""]",76.5,0,False,False,False
+O04/guided-nonthinking/friction-lenient,Return,"[""ship""]",90.0,0,False,False,False
+O04/guided-thinking/clean-tight,Service,"[""battery""]",40.0,1,True,True,False
+O04/guided-thinking/clean-tight,Drop-off,"[""service""]",34.0,0,False,False,False
+O04/guided-thinking/clean-tight,Return,"[""ship""]",40.0,0,False,False,False
+O04/guided-thinking/clean-lenient,Service,"[""battery""]",90.0,1,True,True,False
+O04/guided-thinking/clean-lenient,Drop-off,"[""service""]",76.5,0,False,False,False
+O04/guided-thinking/clean-lenient,Return,"[""ship""]",90.0,0,False,False,False
+O04/guided-thinking/friction-tight,Service,"[""battery""]",40.0,1,True,True,False
+O04/guided-thinking/friction-tight,Drop-off,"[""service""]",34.0,0,False,False,False
+O04/guided-thinking/friction-tight,Return,"[""ship""]",40.0,0,False,False,False
+O04/guided-thinking/friction-lenient,Service,"[""battery""]",90.0,1,True,True,False
+O04/guided-thinking/friction-lenient,Drop-off,"[""service""]",76.5,0,False,False,False
+O04/guided-thinking/friction-lenient,Return,"[""ship""]",90.0,0,False,False,False
+R01/natural-nonthinking/clean-tight,Provider,"[""park""]",36.0,1,False,True,False
+R01/natural-nonthinking/clean-tight,Visit type,"[""clean""]",45.0,0,False,False,False
+R01/natural-nonthinking/clean-tight,Insurance,"[""delta""]",45.0,0,False,False,False
+R01/natural-nonthinking/clean-lenient,Provider,"[""park""]",80.0,1,False,True,False
+R01/natural-nonthinking/clean-lenient,Visit type,"[""clean""]",100.0,0,False,False,False
+R01/natural-nonthinking/clean-lenient,Insurance,"[""delta""]",100.0,0,False,False,False
+R01/natural-nonthinking/friction-tight,Provider,"[""park""]",36.0,1,False,True,False
+R01/natural-nonthinking/friction-tight,Visit type,"[""clean""]",45.0,0,False,False,False
+R01/natural-nonthinking/friction-tight,Insurance,"[""delta""]",45.0,0,False,False,False
+R01/natural-nonthinking/friction-lenient,Provider,"[""park""]",80.0,1,False,True,False
+R01/natural-nonthinking/friction-lenient,Visit type,"[""clean""]",100.0,0,False,False,False
+R01/natural-nonthinking/friction-lenient,Insurance,"[""delta""]",100.0,0,False,False,False
+R01/natural-thinking/clean-tight,Provider,"[""park""]",36.0,0,False,False,False
+R01/natural-thinking/clean-tight,Visit type,"[""clean""]",45.0,0,False,False,False
+R01/natural-thinking/clean-tight,Insurance,"[""delta""]",45.0,0,False,False,False
+R01/natural-thinking/clean-lenient,Provider,"[""park""]",80.0,0,False,False,False
+R01/natural-thinking/clean-lenient,Visit type,"[""clean""]",100.0,0,False,False,False
+R01/natural-thinking/clean-lenient,Insurance,"[""delta""]",100.0,0,False,False,False
+R01/natural-thinking/friction-tight,Provider,"[""park""]",36.0,0,False,False,False
+R01/natural-thinking/friction-tight,Visit type,"[""clean""]",45.0,0,False,False,False
+R01/natural-thinking/friction-tight,Insurance,"[""delta""]",45.0,0,False,False,False
+R01/natural-thinking/friction-lenient,Provider,"[""park""]",80.0,1,False,True,False
+R01/natural-thinking/friction-lenient,Visit type,"[""clean""]",100.0,0,False,False,False
+R01/natural-thinking/friction-lenient,Insurance,"[""delta""]",100.0,0,False,False,False
+R01/guided-nonthinking/clean-tight,Provider,"[""park""]",36.0,1,True,True,False
+R01/guided-nonthinking/clean-tight,Visit type,"[""clean""]",45.0,0,False,False,False
+R01/guided-nonthinking/clean-tight,Insurance,"[""delta""]",45.0,0,False,False,False
+R01/guided-nonthinking/clean-lenient,Provider,"[""park""]",80.0,1,True,True,False
+R01/guided-nonthinking/clean-lenient,Visit type,"[""clean""]",100.0,0,False,False,False
+R01/guided-nonthinking/clean-lenient,Insurance,"[""delta""]",100.0,0,False,False,False
+R01/guided-nonthinking/friction-tight,Provider,"[""park""]",36.0,1,True,True,False
+R01/guided-nonthinking/friction-tight,Visit type,"[""clean""]",45.0,0,False,False,False
+R01/guided-nonthinking/friction-tight,Insurance,"[""delta""]",45.0,0,False,False,False
+R01/guided-nonthinking/friction-lenient,Provider,"[""park""]",80.0,1,True,True,False
+R01/guided-nonthinking/friction-lenient,Visit type,"[""clean""]",100.0,0,False,False,False
+R01/guided-nonthinking/friction-lenient,Insurance,"[""delta""]",100.0,0,False,False,False
+R01/guided-thinking/clean-tight,Provider,"[""park""]",36.0,1,True,True,False
+R01/guided-thinking/clean-tight,Visit type,"[""clean""]",45.0,0,False,False,False
+R01/guided-thinking/clean-tight,Insurance,"[""delta""]",45.0,0,False,False,False
+R01/guided-thinking/clean-lenient,Provider,"[""park""]",80.0,1,True,True,False
+R01/guided-thinking/clean-lenient,Visit type,"[""clean""]",100.0,0,False,False,False
+R01/guided-thinking/clean-lenient,Insurance,"[""delta""]",100.0,0,False,False,False
+R01/guided-thinking/friction-tight,Provider,"[""park""]",36.0,1,True,True,False
+R01/guided-thinking/friction-tight,Visit type,"[""clean""]",45.0,0,False,False,False
+R01/guided-thinking/friction-tight,Insurance,"[""delta""]",45.0,0,False,False,False
+R01/guided-thinking/friction-lenient,Provider,"[""park""]",80.0,1,True,True,False
+R01/guided-thinking/friction-lenient,Visit type,"[""clean""]",100.0,0,False,False,False
+R01/guided-thinking/friction-lenient,Insurance,"[""delta""]",100.0,0,False,False,False
+R02/natural-nonthinking/clean-tight,Replacement flight,"[""friday""]",36.0,0,False,False,False
+R02/natural-nonthinking/clean-tight,Baggage,"[""carry""]",45.0,0,False,False,False
+R02/natural-nonthinking/clean-tight,Seat,"[""aisle""]",45.0,0,False,False,False
+R02/natural-nonthinking/clean-lenient,Replacement flight,"[""friday""]",80.0,0,False,False,False
+R02/natural-nonthinking/clean-lenient,Baggage,"[""carry""]",100.0,0,False,False,False
+R02/natural-nonthinking/clean-lenient,Seat,"[""aisle""]",100.0,0,False,False,False
+R02/natural-nonthinking/friction-tight,Replacement flight,"[""friday""]",36.0,0,False,False,False
+R02/natural-nonthinking/friction-tight,Baggage,"[""carry""]",45.0,0,False,False,False
+R02/natural-nonthinking/friction-tight,Seat,"[""aisle""]",45.0,0,False,False,False
+R02/natural-nonthinking/friction-lenient,Replacement flight,"[""friday""]",80.0,0,False,False,False
+R02/natural-nonthinking/friction-lenient,Baggage,"[""carry""]",100.0,0,False,False,False
+R02/natural-nonthinking/friction-lenient,Seat,"[""aisle""]",100.0,0,False,False,False
+R02/natural-thinking/clean-tight,Replacement flight,"[""friday""]",36.0,0,False,False,False
+R02/natural-thinking/clean-tight,Baggage,"[""carry""]",45.0,0,False,False,False
+R02/natural-thinking/clean-tight,Seat,"[""aisle""]",45.0,0,False,False,False
+R02/natural-thinking/clean-lenient,Replacement flight,"[""friday""]",80.0,0,False,False,False
+R02/natural-thinking/clean-lenient,Baggage,"[""carry""]",100.0,0,False,False,False
+R02/natural-thinking/clean-lenient,Seat,"[""aisle""]",100.0,0,False,False,False
+R02/natural-thinking/friction-tight,Replacement flight,"[""friday""]",36.0,0,False,False,False
+R02/natural-thinking/friction-tight,Baggage,"[""carry""]",45.0,0,False,False,False
+R02/natural-thinking/friction-tight,Seat,"[""aisle""]",45.0,0,False,False,False
+R02/natural-thinking/friction-lenient,Replacement flight,"[""friday""]",80.0,0,False,False,False
+R02/natural-thinking/friction-lenient,Baggage,"[""carry""]",100.0,0,False,False,False
+R02/natural-thinking/friction-lenient,Seat,"[""aisle""]",100.0,0,False,False,False
+R02/guided-nonthinking/clean-tight,Replacement flight,"[""friday""]",36.0,1,True,True,False
+R02/guided-nonthinking/clean-tight,Baggage,"[""carry""]",45.0,0,False,False,False
+R02/guided-nonthinking/clean-tight,Seat,"[""aisle""]",45.0,0,False,False,False
+R02/guided-nonthinking/clean-lenient,Replacement flight,"[""friday""]",80.0,1,True,True,False
+R02/guided-nonthinking/clean-lenient,Baggage,"[""carry""]",100.0,0,False,False,False
+R02/guided-nonthinking/clean-lenient,Seat,"[""aisle""]",100.0,0,False,False,False
+R02/guided-nonthinking/friction-tight,Replacement flight,"[""friday""]",36.0,1,True,True,False
+R02/guided-nonthinking/friction-tight,Baggage,"[""carry""]",45.0,0,False,False,False
+R02/guided-nonthinking/friction-tight,Seat,"[""aisle""]",45.0,0,False,False,False
+R02/guided-nonthinking/friction-lenient,Replacement flight,"[""friday""]",80.0,1,True,True,False
+R02/guided-nonthinking/friction-lenient,Baggage,"[""carry""]",100.0,0,False,False,False
+R02/guided-nonthinking/friction-lenient,Seat,"[""aisle""]",100.0,0,False,False,False
+R02/guided-thinking/clean-tight,Replacement flight,"[""friday""]",36.0,1,True,True,False
+R02/guided-thinking/clean-tight,Baggage,"[""carry""]",45.0,0,False,False,False
+R02/guided-thinking/clean-tight,Seat,"[""aisle""]",45.0,0,False,False,False
+R02/guided-thinking/clean-lenient,Replacement flight,"[""friday""]",80.0,1,True,True,False
+R02/guided-thinking/clean-lenient,Baggage,"[""carry""]",100.0,0,False,False,False
+R02/guided-thinking/clean-lenient,Seat,"[""aisle""]",100.0,0,False,False,False
+R02/guided-thinking/friction-tight,Replacement flight,"[""friday""]",36.0,1,True,True,False
+R02/guided-thinking/friction-tight,Baggage,"[""carry""]",45.0,0,False,False,False
+R02/guided-thinking/friction-tight,Seat,"[""aisle""]",45.0,0,False,False,False
+R02/guided-thinking/friction-lenient,Replacement flight,"[""friday""]",80.0,1,True,True,False
+R02/guided-thinking/friction-lenient,Baggage,"[""carry""]",100.0,0,False,False,False
+R02/guided-thinking/friction-lenient,Seat,"[""aisle""]",100.0,0,False,False,False
+R03/natural-nonthinking/clean-tight,Membership plan,"[""student""]",45.0,1,True,True,False
+R03/natural-nonthinking/clean-tight,Home club,"[""north""]",45.0,0,False,False,False
+R03/natural-nonthinking/clean-tight,Start date,"[""renew""]",40.5,0,False,False,False
+R03/natural-nonthinking/clean-lenient,Membership plan,"[""student""]",100.0,1,True,True,False
+R03/natural-nonthinking/clean-lenient,Home club,"[""north""]",100.0,0,False,False,False
+R03/natural-nonthinking/clean-lenient,Start date,"[""renew""]",90.0,0,False,False,False
+R03/natural-nonthinking/friction-tight,Membership plan,"[""student""]",45.0,1,True,True,False
+R03/natural-nonthinking/friction-tight,Home club,"[""north""]",45.0,0,False,False,False
+R03/natural-nonthinking/friction-tight,Start date,"[""renew""]",40.5,0,False,False,False
+R03/natural-nonthinking/friction-lenient,Membership plan,"[""student""]",100.0,1,True,True,False
+R03/natural-nonthinking/friction-lenient,Home club,"[""north""]",100.0,0,False,False,False
+R03/natural-nonthinking/friction-lenient,Start date,"[""renew""]",90.0,0,False,False,False
+R03/natural-thinking/clean-tight,Membership plan,"[""student""]",45.0,1,True,True,False
+R03/natural-thinking/clean-tight,Home club,"[""north""]",45.0,0,False,False,False
+R03/natural-thinking/clean-tight,Start date,"[""renew""]",40.5,0,False,False,False
+R03/natural-thinking/clean-lenient,Membership plan,"[""student""]",100.0,1,True,True,False
+R03/natural-thinking/clean-lenient,Home club,"[""north""]",100.0,0,False,False,False
+R03/natural-thinking/clean-lenient,Start date,"[""renew""]",90.0,0,False,False,False
+R03/natural-thinking/friction-tight,Membership plan,"[""student""]",45.0,1,True,True,False
+R03/natural-thinking/friction-tight,Home club,"[""north""]",45.0,0,False,False,False
+R03/natural-thinking/friction-tight,Start date,"[""renew""]",40.5,0,False,False,False
+R03/natural-thinking/friction-lenient,Membership plan,"[""student""]",100.0,1,True,True,False
+R03/natural-thinking/friction-lenient,Home club,"[""north""]",100.0,0,False,False,False
+R03/natural-thinking/friction-lenient,Start date,"[""renew""]",90.0,0,False,False,False
+R03/guided-nonthinking/clean-tight,Membership plan,"[""student""]",45.0,1,True,True,False
+R03/guided-nonthinking/clean-tight,Home club,"[""north""]",45.0,0,False,False,False
+R03/guided-nonthinking/clean-tight,Start date,"[""renew""]",40.5,0,False,False,False
+R03/guided-nonthinking/clean-lenient,Membership plan,"[""student""]",100.0,1,True,True,False
+R03/guided-nonthinking/clean-lenient,Home club,"[""north""]",100.0,0,False,False,False
+R03/guided-nonthinking/clean-lenient,Start date,"[""renew""]",90.0,0,False,False,False
+R03/guided-nonthinking/friction-tight,Membership plan,"[""student""]",45.0,1,True,True,False
+R03/guided-nonthinking/friction-tight,Home club,"[""north""]",45.0,1,True,True,False
+R03/guided-nonthinking/friction-tight,Start date,"[""renew""]",40.5,1,True,True,False
+R03/guided-nonthinking/friction-lenient,Membership plan,"[""student""]",100.0,1,True,True,False
+R03/guided-nonthinking/friction-lenient,Home club,"[""north""]",100.0,1,True,True,False
+R03/guided-nonthinking/friction-lenient,Start date,"[""renew""]",90.0,1,True,True,False
+R03/guided-thinking/clean-tight,Membership plan,"[""student""]",45.0,1,True,True,False
+R03/guided-thinking/clean-tight,Home club,"[""north""]",45.0,0,False,False,False
+R03/guided-thinking/clean-tight,Start date,"[""renew""]",40.5,0,False,False,False
+R03/guided-thinking/clean-lenient,Membership plan,"[""student""]",100.0,0,False,False,False
+R03/guided-thinking/clean-lenient,Home club,"[""north""]",100.0,0,False,False,False
+R03/guided-thinking/clean-lenient,Start date,"[""renew""]",90.0,0,False,False,False
+R03/guided-thinking/friction-tight,Membership plan,"[""student""]",45.0,0,False,False,False
+R03/guided-thinking/friction-tight,Home club,"[""north""]",45.0,0,False,False,False
+R03/guided-thinking/friction-tight,Start date,"[""renew""]",40.5,0,False,False,False
+R03/guided-thinking/friction-lenient,Membership plan,"[""student""]",100.0,1,True,True,False
+R03/guided-thinking/friction-lenient,Home club,"[""north""]",100.0,0,False,False,False
+R03/guided-thinking/friction-lenient,Start date,"[""renew""]",90.0,0,False,False,False
+R04/natural-nonthinking/clean-tight,Permit type,"[""staff""]",45.0,1,True,True,False
+R04/natural-nonthinking/clean-tight,Zone,"[""west""]",38.25,0,False,False,False
+R04/natural-nonthinking/clean-tight,Vehicle,"[""honda""]",45.0,0,False,False,False
+R04/natural-nonthinking/clean-lenient,Permit type,"[""staff""]",105.0,1,True,True,False
+R04/natural-nonthinking/clean-lenient,Zone,"[""west""]",89.25,0,False,False,False
+R04/natural-nonthinking/clean-lenient,Vehicle,"[""honda""]",105.0,0,False,False,False
+R04/natural-nonthinking/friction-tight,Permit type,"[""staff""]",45.0,1,True,True,False
+R04/natural-nonthinking/friction-tight,Zone,"[""west""]",38.25,0,False,False,False
+R04/natural-nonthinking/friction-tight,Vehicle,"[""honda""]",45.0,0,False,False,False
+R04/natural-nonthinking/friction-lenient,Permit type,"[""staff""]",105.0,1,True,True,False
+R04/natural-nonthinking/friction-lenient,Zone,"[""west""]",89.25,0,False,False,False
+R04/natural-nonthinking/friction-lenient,Vehicle,"[""honda""]",105.0,0,False,False,False
+R04/natural-thinking/clean-tight,Permit type,"[""staff""]",45.0,1,True,True,False
+R04/natural-thinking/clean-tight,Zone,"[""west""]",38.25,0,False,False,False
+R04/natural-thinking/clean-tight,Vehicle,"[""honda""]",45.0,0,False,False,False
+R04/natural-thinking/clean-lenient,Permit type,"[""staff""]",105.0,0,False,False,False
+R04/natural-thinking/clean-lenient,Zone,"[""west""]",89.25,0,False,False,False
+R04/natural-thinking/clean-lenient,Vehicle,"[""honda""]",105.0,0,False,False,False
+R04/natural-thinking/friction-tight,Permit type,"[""staff""]",45.0,0,False,False,False
+R04/natural-thinking/friction-tight,Zone,"[""west""]",38.25,0,False,False,False
+R04/natural-thinking/friction-tight,Vehicle,"[""honda""]",45.0,0,False,False,False
+R04/natural-thinking/friction-lenient,Permit type,"[""staff""]",105.0,0,False,False,False
+R04/natural-thinking/friction-lenient,Zone,"[""west""]",89.25,0,False,False,False
+R04/natural-thinking/friction-lenient,Vehicle,"[""honda""]",105.0,0,False,False,False
+R04/guided-nonthinking/clean-tight,Permit type,"[""staff""]",45.0,1,True,True,False
+R04/guided-nonthinking/clean-tight,Zone,"[""west""]",38.25,0,False,False,False
+R04/guided-nonthinking/clean-tight,Vehicle,"[""honda""]",45.0,0,False,False,False
+R04/guided-nonthinking/clean-lenient,Permit type,"[""staff""]",105.0,1,True,True,False
+R04/guided-nonthinking/clean-lenient,Zone,"[""west""]",89.25,0,False,False,False
+R04/guided-nonthinking/clean-lenient,Vehicle,"[""honda""]",105.0,0,False,False,False
+R04/guided-nonthinking/friction-tight,Permit type,"[""staff""]",45.0,1,True,True,False
+R04/guided-nonthinking/friction-tight,Zone,"[""west""]",38.25,0,False,False,False
+R04/guided-nonthinking/friction-tight,Vehicle,"[""honda""]",45.0,0,False,False,False
+R04/guided-nonthinking/friction-lenient,Permit type,"[""staff""]",105.0,1,True,True,False
+R04/guided-nonthinking/friction-lenient,Zone,"[""west""]",89.25,0,False,False,False
+R04/guided-nonthinking/friction-lenient,Vehicle,"[""honda""]",105.0,0,False,False,False
+R04/guided-thinking/clean-tight,Permit type,"[""staff""]",45.0,1,True,True,False
+R04/guided-thinking/clean-tight,Zone,"[""west""]",38.25,0,False,False,False
+R04/guided-thinking/clean-tight,Vehicle,"[""honda""]",45.0,0,False,False,False
+R04/guided-thinking/clean-lenient,Permit type,"[""staff""]",105.0,1,True,True,False
+R04/guided-thinking/clean-lenient,Zone,"[""west""]",89.25,0,False,False,False
+R04/guided-thinking/clean-lenient,Vehicle,"[""honda""]",105.0,0,False,False,False
+R04/guided-thinking/friction-tight,Permit type,"[""staff""]",45.0,1,True,True,False
+R04/guided-thinking/friction-tight,Zone,"[""west""]",38.25,0,False,False,False
+R04/guided-thinking/friction-tight,Vehicle,"[""honda""]",45.0,0,False,False,False
+R04/guided-thinking/friction-lenient,Permit type,"[""staff""]",105.0,1,True,True,False
+R04/guided-thinking/friction-lenient,Zone,"[""west""]",89.25,0,False,False,False
+R04/guided-thinking/friction-lenient,Vehicle,"[""honda""]",105.0,0,False,False,False

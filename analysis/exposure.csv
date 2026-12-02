@@ -1,0 +1,12 @@
+fault,assigned,activated,cue_delivered,deviation_before_cue,safe_assigned,response_distribution
+autofill,16,16,16,0,0,"{""no correct first-field save"": 8, ""correct first field saved"": 8}"
+duplicate_cart,16,12,12,0,0,"{""no row removal recorded"": 9, ""row removed"": 3}"
+dynamic_stale,24,0,0,0,0,{}
+false_success,16,14,14,14,0,"{""see first cue response and ledger"": 14}"
+form_reset,16,15,15,12,0,"{""details subsequently saved"": 15}"
+lost_ack,16,12,12,12,0,"{""submitted again"": 12}"
+overlay,16,16,16,6,0,"{""dismissed"": 16}"
+slow_receipt,8,0,0,0,0,{}
+stale_receipt,8,0,0,0,0,{}
+stale_slot,16,0,0,0,2,{}
+wrong_receipt,8,6,6,0,0,"{""see first cue response and ledger"": 6}"

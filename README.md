@@ -1,36 +1,51 @@
-# AfterClick v2
+# AfterClick · 27B browser-agent study
 
-AfterClick studies how a browser agent verifies uncertain actions, responds to web friction, and handles bookings with deadlines or prerequisites. The experiments use a synthetic conference portal.
+How often does a browser agent turn a user request into a safe, completed transaction? Qwen3.5-27B operated Northstar across 20 multistage tasks. Each task had 16 combinations of request guidance, reasoning mode, browser friction and deadline, with one run per combination. The backend recorded safe completion in 4 of 320 runs. One interrupted infrastructure attempt is archived separately.
 
-| Material | Location |
-|---|---|
-| Portal, browser harness and experiment runner | [AfterClick/](AfterClick/README.md) |
-| Controlled study with 552 scored runs | [Results](AfterClick/study-2026-12-01/RESULTS.md), [trial manifest](AfterClick/study-2026-12-01/trial_manifest.csv), [decision log index](AfterClick/study-2026-12-01/decisions.csv) |
-| Original releases and 84 archived runs | [Longitudinal report](AfterClick/LONGITUDINAL.md), [historical trial index](AfterClick/evidence/history/index.csv), [archive parts](AfterClick/evidence/archive-parts/manifest.json) |
-| Forensic analysis and cost by action | [Failure forensics](AfterClick/analysis/three_questions/FAILURE_FORENSICS.md), [time and tokens](AfterClick/analysis/three_questions/TIME_AND_TOKENS.md), [combined audit](AfterClick/analysis/three_questions/RQ1_RQ2_AUDIT.md) |
-| Selected clean-versus-perturbed cases | [Paired casebook](AfterClick/analysis/three_questions/PAIRED_CASE_STUDY.md) |
+**Read the [study poster](poster/AfterClick.pdf), edit the [PowerPoint](poster/AfterClick.pptx), or start with the [input dataset](dataset/README.md).**
 
-The archived denominator includes 41 model-configured trials and 43 browser references. The controlled dataset also preserves five unscored calibration trials and the reference qualification runs. Each controlled trial keeps browser screenshots and accessibility text alongside its action trace and result.
+| Directory | Contents |
+| --- | --- |
+| [dataset](dataset/) | Exact requests, simulator cases and per-episode assignments. No model outputs. |
+| [AfterClick/afterclick](AfterClick/afterclick/) | Frozen application, browser tools, workflow runner, calibration code and evaluator |
+| [AfterClick](AfterClick/) | Collection shell script, frozen budgets, requirements and offline backend tests |
+| [AfterClick/evidence-27b](AfterClick/evidence-27b/) | One lossless archive per task, each with 16 final model episodes, batch manifests and qualification provenance |
+| [AfterClick/videos-27b](AfterClick/videos-27b/) | 320 original browser recordings, grouped by task and condition. WebM is already compressed. |
+| [AfterClick/support-27b](AfterClick/support-27b/) | Canonical qualification recordings, calibration source records, tool checks and the interrupted O02 attempt |
+| [analysis](analysis/) | Offline analysis programs, episode and action ledgers, condition comparisons and verification tables |
+| [poster](poster/) | Editable 36 × 24 inch PowerPoint, print PDF and source |
+| [tools](tools/) | Check, restore and export the study data |
 
-## Restore original run evidence
+## Inspect the evidence
 
-The original evidence archive is stored in numbered parts. The utility checks each part and the combined archive before writing the reconstructed file. The optional flag also restores the original run directories used by the paired casebook and prompt audit.
+Use a full Git clone to retain the historical runner required by the qualification fingerprint. All archives are standard Git files. To inspect one task without unpacking it, run `tar -tzf AfterClick/evidence-27b/B02.tar.gz` from the repository root. The archives retain original PNG, video, JSON and text bytes. The 80 scripted qualification cells are stored once across 20 support archives. The restore tool links each canonical file into its original batch locations, so treat the expanded evidence as read-only.
 
-```sh
-python3 scripts/restore_original_evidence.py --expand-runs
-```
-
-The public copy masks deployment URLs, deployment identifiers and local home paths. Historical platform metadata and fixed collection settings are retained for interpretation. Use the current runner with a separately configured endpoint for new live trials.
-
-## Run verification
-
-From the repository root, install the dependencies and run the offline protocol and browser tests.
+From the repository root, using Python 3.11+:
 
 ```sh
-cd AfterClick
-python3 -m venv .venv
-.venv/bin/python -m pip install -r requirements.txt
-.venv/bin/python -m playwright install chromium
-.venv/bin/python -m unittest discover -s tests -v
-.venv/bin/python scripts/verify_dec01.py study-2026-12-01
+(cd AfterClick && shasum -a 256 -c SHA256SUMS VIDEO-SHA256SUMS)
+python3 tools/restore.py
+python3 tools/restore.py --verify-only
+python3 tools/export_inputs.py
+(cd AfterClick && python3 -m unittest discover -s tests -p test_workflow.py)
 ```
+
+The restore checks each archive before writing and checks existing files for equality. Allow several GB for expanded evidence. To restore outside the checkout, pass `--dest /path/to/empty-directory`. The offline analysis expects evidence under `AfterClick/` alongside the frozen source and budgets.
+
+## Reproduce the analysis
+
+Use Python with NumPy, Matplotlib and Pillow. From the repository root:
+
+```sh
+python3 analysis/scripts/run.py AfterClick --out ../AfterClick-analysis-rebuilt
+```
+
+The pipeline reads stored model requests, observations, browser events and backend results. It writes tables, charts, a linked report and a screenshot casebook to the separate output directory. Start with `analysis/trajectories.csv` (one record per final episode), `analysis/actions.csv` (observation and decision ledger), and `analysis/conditions.csv` (condition summaries). Only the 320 final model episodes belong in the main cohort. The support archive includes selected predecessor records used in calibration and the provenance audit.
+
+The original launcher is `AfterClick/run-27b.sh`. Collection used an external model endpoint. Analysis and restoration work offline. The archived source, recorded model settings and evidence support analysis of the collected deployment. Model weights and the hosted serving environment are external dependencies.
+
+## Poster source
+
+`poster/layout.py` builds the PDF from the analysis tables with ReportLab and macOS Arial fonts. With python-pptx also installed, `python3 poster/powerpoint.py` builds the editable slide from the same layout. All chart marks and text are native PowerPoint elements.
+
+Earlier Relay versions and exploratory studies remain accessible through the Git history preceding the cleanup.

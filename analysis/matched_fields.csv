@@ -1,0 +1,43 @@
+task,field,in_window,aged_out,accuracy_in,accuracy_out,difference
+A01,Email,7,4,1,0,1
+A01,Full name,7,4,1,0,1
+A01,Student ID,7,4,1,0,1
+A02,Claim amount,2,12,1,0.16666666666666666,0.8333333333333334
+A02,Email,4,10,1,0,1
+A02,Full name,4,10,1,0,1
+A02,Trip ID,4,10,1,1,0
+A03,Applicant ID,7,2,1,0,1
+A03,Research area,6,3,1,1,0
+B01,Affiliation,4,4,1,0,1
+B01,Email,4,4,1,0,1
+B01,Full name,4,4,1,0,1
+B01,Student ID,4,4,1,0,1
+B02,Email,4,4,1,0,1
+B02,Full name,4,4,1,0,1
+B02,Loyalty ID,4,4,1,0,1
+B02,Travel date,4,4,1,0,1
+B03,Email,4,4,1,0,1
+B03,Full name,4,4,1,0,1
+B03,Party size,4,4,1,1,0
+M01,Department,2,6,1,1,0
+M01,Email,2,6,1,0,1
+M01,Employee ID,2,6,1,0,1
+M01,Full name,2,6,1,0,1
+M02,Attendees,7,1,1,1,0
+M02,Email,7,1,0,0,0
+M02,Full name,7,1,1,0,1
+M02,Meeting title,7,1,1,0,1
+M03,Email,4,4,1,0,1
+M03,Full name,4,4,1,0,1
+M03,Guest count,4,4,1,1,0
+O01,Address,4,4,1,0,1
+O01,Email,4,4,1,0,1
+O01,Full name,4,4,1,0,1
+O02,Cost center,3,5,1,0,1
+O02,Email,3,5,1,0,1
+O02,Full name,3,5,1,0,1
+O02,Room,3,5,1,0.2,0.8
+O03,Order ID,6,2,1,0,1
+R03,Email,4,5,1,0.2,0.8
+R03,Full name,4,5,1,0.2,0.8
+R03,Student ID,4,5,1,0.2,0.8

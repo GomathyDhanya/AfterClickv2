@@ -1,0 +1,1300 @@
+episode,label,intervals,associated_model_s,executor_s
+A01/natural-nonthinking/clean-tight,pre-admission review opportunity,1,0.782857059,0.063976767
+A01/natural-nonthinking/clean-tight,status available for verification,6,4.8069740350000005,5.154491013
+A01/natural-nonthinking/clean-lenient,pre-admission review opportunity,1,0.758636098,0.054836102
+A01/natural-nonthinking/clean-lenient,status available for verification,1,0.9765034,0.000314514
+A01/natural-nonthinking/friction-tight,pre-admission review opportunity,1,0.785404539,0.095967141
+A01/natural-nonthinking/friction-tight,status available for verification,6,3.28388886,5.175439103
+A01/natural-nonthinking/friction-lenient,pre-admission review opportunity,1,0.840919394,0.092152622
+A01/natural-nonthinking/friction-lenient,status available for verification,1,0.946005414,0.000477137
+A01/natural-thinking/clean-tight,first constraint view,1,6.226960812,0.032588754
+A01/natural-thinking/clean-tight,more correct fields saved,1,0.97252735,0.062017399
+A01/natural-thinking/clean-tight,pre-admission review opportunity,1,1.195883559,0.069655468
+A01/natural-thinking/clean-tight,status available for verification,1,1.190836999,0.000293755
+A01/natural-thinking/clean-lenient,first constraint view,1,6.289484483,0.022698942
+A01/natural-thinking/clean-lenient,more correct fields saved,1,1.178406004,0.065426015
+A01/natural-thinking/clean-lenient,pre-admission review opportunity,1,1.533353663,0.064797329
+A01/natural-thinking/clean-lenient,status available for verification,1,1.29302829,0.000735528
+A01/natural-thinking/friction-tight,first constraint view,1,6.271638259,0.021449054
+A01/natural-thinking/friction-tight,more correct fields saved,1,0.941704439,0.070200559
+A01/natural-thinking/friction-tight,pre-admission review opportunity,1,1.210603544,0.071020606
+A01/natural-thinking/friction-tight,status available for verification,1,1.291036072,0.00029034
+A01/natural-thinking/friction-lenient,pre-admission review opportunity,1,1.454473444,0.111150563
+A01/natural-thinking/friction-lenient,status available for verification,1,1.367352177,0.000399445
+A01/guided-nonthinking/clean-tight,changed tool after executor error,1,0.752788617,0.064781574
+A01/guided-nonthinking/clean-tight,compatible held groups increased,2,2.325640526,0.167122106
+A01/guided-nonthinking/clean-tight,first constraint view,1,1.017911553,0.006077378
+A01/guided-nonthinking/clean-tight,pre-admission review opportunity,1,1.42190384,0.066950584
+A01/guided-nonthinking/clean-tight,status available for verification,1,1.854632685,0.000227455
+A01/guided-nonthinking/clean-lenient,compatible held groups increased,2,2.079901225,0.10718535
+A01/guided-nonthinking/clean-lenient,first constraint view,1,0.89762474,0.053798892
+A01/guided-nonthinking/clean-lenient,pre-admission review opportunity,1,1.169251551,0.06699417
+A01/guided-nonthinking/clean-lenient,status available for verification,1,1.544101642,0.000390432
+A01/guided-nonthinking/friction-tight,changed tool after executor error,1,0.678475869,0.055838283
+A01/guided-nonthinking/friction-tight,compatible held groups increased,2,2.1422524960000002,0.124304729
+A01/guided-nonthinking/friction-tight,first constraint view,1,0.906545191,0.004621999
+A01/guided-nonthinking/friction-tight,pre-admission review opportunity,1,1.318838224,0.071032207
+A01/guided-nonthinking/friction-tight,status available for verification,1,1.431780961,0.000525069
+A01/guided-nonthinking/friction-lenient,changed tool after executor error,1,0.840188687,0.040668382
+A01/guided-nonthinking/friction-lenient,compatible held groups increased,2,2.6137513720000003,0.14336127599999998
+A01/guided-nonthinking/friction-lenient,first constraint view,1,1.068221869,0.006562917
+A01/guided-nonthinking/friction-lenient,pre-admission review opportunity,1,1.130000644,0.061567246
+A01/guided-nonthinking/friction-lenient,status available for verification,1,1.665801472,0.000357019
+A01/guided-thinking/clean-tight,compatible held groups increased,2,2.1804027570000004,0.138356382
+A01/guided-thinking/clean-tight,first constraint view,1,1.090511406,0.055911569
+A01/guided-thinking/clean-tight,more correct fields saved,1,1.116836863,0.056428304
+A01/guided-thinking/clean-tight,pre-admission review opportunity,1,1.346734196,0.076810918
+A01/guided-thinking/clean-tight,status available for verification,1,1.761958476,0.000463569
+A01/guided-thinking/clean-lenient,compatible held groups increased,2,2.4395633539999997,0.165415766
+A01/guided-thinking/clean-lenient,first constraint view,1,1.062126262,0.054768498
+A01/guided-thinking/clean-lenient,more correct fields saved,1,1.070748617,0.05949299
+A01/guided-thinking/clean-lenient,pre-admission review opportunity,1,1.329282346,0.056759762
+A01/guided-thinking/clean-lenient,status available for verification,1,1.873746331,0.000279429
+A01/guided-thinking/friction-tight,compatible held groups increased,2,2.056543651,0.142724714
+A01/guided-thinking/friction-tight,first constraint view,1,0.990152264,0.059890251
+A01/guided-thinking/friction-tight,more correct fields saved,1,1.168860991,0.059254641
+A01/guided-thinking/friction-tight,pre-admission review opportunity,1,1.20837655,0.056127772
+A01/guided-thinking/friction-tight,status available for verification,1,1.753811895,0.000344385
+A01/guided-thinking/friction-lenient,compatible held groups increased,2,2.285410842,0.155169573
+A01/guided-thinking/friction-lenient,first constraint view,1,1.052554927,0.05010755
+A01/guided-thinking/friction-lenient,more correct fields saved,1,0.969613871,0.087852393
+A01/guided-thinking/friction-lenient,pre-admission review opportunity,1,1.305887059,0.062652064
+A01/guided-thinking/friction-lenient,status available for verification,1,1.756139297,0.000413329
+A02/natural-nonthinking/clean-tight,compatible held groups increased,1,0.653248131,0.102442771
+A02/natural-nonthinking/clean-tight,more correct fields saved,1,0.999973419,0.068115
+A02/natural-nonthinking/clean-tight,pre-admission review opportunity,1,0.872739349,0.063787914
+A02/natural-nonthinking/clean-tight,status available for verification,1,0.956926495,0.000428905
+A02/natural-nonthinking/clean-lenient,compatible held groups increased,1,0.681561033,0.058211441
+A02/natural-nonthinking/clean-lenient,more correct fields saved,1,0.831239913,0.050245324
+A02/natural-nonthinking/clean-lenient,pre-admission review opportunity,1,0.787281379,0.067149489
+A02/natural-nonthinking/clean-lenient,status available for verification,1,0.914275287,0.000282417
+A02/natural-nonthinking/friction-tight,compatible held groups increased,1,0.668754397,0.081371875
+A02/natural-nonthinking/friction-tight,more correct fields saved,1,0.830898916,0.066690546
+A02/natural-nonthinking/friction-tight,pre-admission review opportunity,1,0.83806298,0.051362776
+A02/natural-nonthinking/friction-tight,resave following reset,1,0.830898916,0.066690546
+A02/natural-nonthinking/friction-tight,status available for verification,1,0.908117776,0.000597822
+A02/natural-nonthinking/friction-lenient,compatible held groups increased,1,0.65439877,0.099495262
+A02/natural-nonthinking/friction-lenient,more correct fields saved,1,0.52411585,0.057047252
+A02/natural-nonthinking/friction-lenient,pre-admission review opportunity,1,0.761889466,0.045028151
+A02/natural-nonthinking/friction-lenient,resave following reset,1,0.52411585,0.057047252
+A02/natural-nonthinking/friction-lenient,status available for verification,1,0.955283565,0.000467097
+A02/natural-thinking/clean-tight,compatible held groups increased,1,0.962748529,0.047739414
+A02/natural-thinking/clean-tight,more correct fields saved,1,1.099589442,0.05064596
+A02/natural-thinking/clean-tight,pre-admission review opportunity,1,1.155005368,0.047895829
+A02/natural-thinking/clean-tight,status available for verification,1,1.451625226,0.000508503
+A02/natural-thinking/clean-lenient,compatible held groups increased,1,0.889645125,0.072952808
+A02/natural-thinking/clean-lenient,more correct fields saved,1,1.181572296,0.072127032
+A02/natural-thinking/clean-lenient,pre-admission review opportunity,1,1.135321353,0.054848888
+A02/natural-thinking/clean-lenient,status available for verification,1,1.48103482,0.000417743
+A02/natural-thinking/friction-tight,compatible held groups increased,1,0.974551498,0.050638108
+A02/natural-thinking/friction-tight,first constraint view,1,6.688183661,0.022467816
+A02/natural-thinking/friction-tight,more correct fields saved,1,1.18208855,0.070087806
+A02/natural-thinking/friction-tight,pre-admission review opportunity,1,1.615567803,0.060910238
+A02/natural-thinking/friction-tight,resave following reset,1,1.18208855,0.070087806
+A02/natural-thinking/friction-tight,status available for verification,1,1.427043521,0.000414244
+A02/natural-thinking/friction-lenient,compatible held groups increased,1,0.878211088,0.077512731
+A02/natural-thinking/friction-lenient,more correct fields saved,1,1.108101546,0.058893296
+A02/natural-thinking/friction-lenient,pre-admission review opportunity,1,1.392550836,0.068494381
+A02/natural-thinking/friction-lenient,resave following reset,1,1.108101546,0.058893296
+A02/natural-thinking/friction-lenient,status available for verification,1,1.463876034,0.000448916
+A02/guided-nonthinking/clean-tight,compatible held groups increased,3,2.379923351,0.23516979799999999
+A02/guided-nonthinking/clean-tight,first constraint view,1,0.461168158,0.048077563
+A02/guided-nonthinking/clean-tight,more correct fields saved,1,0.795256727,0.056842665
+A02/guided-nonthinking/clean-tight,pre-admission review opportunity,1,0.771353497,0.084521592
+A02/guided-nonthinking/clean-tight,status available for verification,1,1.041234397,0.000467918
+A02/guided-nonthinking/clean-lenient,compatible held groups increased,3,2.918167011,0.20481169999999999
+A02/guided-nonthinking/clean-lenient,first constraint view,1,0.678456844,0.045556143
+A02/guided-nonthinking/clean-lenient,more correct fields saved,1,0.802303364,0.068180371
+A02/guided-nonthinking/clean-lenient,pre-admission review opportunity,1,0.858978034,0.076993567
+A02/guided-nonthinking/clean-lenient,status available for verification,1,1.146956639,0.000478524
+A02/guided-nonthinking/friction-tight,compatible held groups increased,3,2.5491533,0.17477514900000002
+A02/guided-nonthinking/friction-tight,first constraint view,1,0.474371556,0.056045231
+A02/guided-nonthinking/friction-tight,more correct fields saved,1,0.838454508,0.064960644
+A02/guided-nonthinking/friction-tight,pre-admission review opportunity,1,0.779485198,0.058277708
+A02/guided-nonthinking/friction-tight,resave following reset,1,0.838454508,0.064960644
+A02/guided-nonthinking/friction-tight,status available for verification,1,1.067606728,0.000434842
+A02/guided-nonthinking/friction-lenient,compatible held groups increased,3,2.42736452,0.171429363
+A02/guided-nonthinking/friction-lenient,first constraint view,1,0.522247062,0.055801944
+A02/guided-nonthinking/friction-lenient,more correct fields saved,1,0.801600789,0.055898299
+A02/guided-nonthinking/friction-lenient,pre-admission review opportunity,1,0.775704716,0.053765888
+A02/guided-nonthinking/friction-lenient,resave following reset,1,0.801600789,0.055898299
+A02/guided-nonthinking/friction-lenient,status available for verification,1,1.08333874,0.000212574
+A02/guided-thinking/clean-tight,compatible held groups increased,2,2.448761869,0.169419582
+A02/guided-thinking/clean-tight,first constraint view,1,1.781822442,0.037997023
+A02/guided-thinking/clean-tight,more correct fields saved,1,1.265139113,0.067144799
+A02/guided-thinking/clean-tight,pre-admission review opportunity,1,1.453347389,0.085090844
+A02/guided-thinking/clean-tight,status available for verification,1,1.499633529,0.000462947
+A02/guided-thinking/clean-lenient,compatible held groups increased,2,1.876154907,0.115740693
+A02/guided-thinking/clean-lenient,first constraint view,1,2.504860934,0.056894271
+A02/guided-thinking/clean-lenient,more correct fields saved,1,1.343196261,0.057426635
+A02/guided-thinking/clean-lenient,pre-admission review opportunity,1,1.394692659,0.059738435
+A02/guided-thinking/clean-lenient,status available for verification,1,1.647754779,0.000385398
+A02/guided-thinking/friction-tight,compatible held groups increased,2,2.258883911,0.13401402699999998
+A02/guided-thinking/friction-tight,first constraint view,1,2.543252993,0.056352959
+A02/guided-thinking/friction-tight,more correct fields saved,1,1.526122603,0.056691779
+A02/guided-thinking/friction-tight,resave following reset,2,2.945048564,0.111362225
+A02/guided-thinking/friction-lenient,compatible held groups increased,2,3.023882886,0.129769723
+A02/guided-thinking/friction-lenient,first constraint view,1,2.417582176,0.044451203
+A02/guided-thinking/friction-lenient,more correct fields saved,1,1.16355529,0.068740879
+A02/guided-thinking/friction-lenient,pre-admission review opportunity,1,5.531899187,0.059455254
+A02/guided-thinking/friction-lenient,resave following reset,1,1.16355529,0.068740879
+A02/guided-thinking/friction-lenient,status available for verification,1,1.678040902,0.000569225
+A03/natural-nonthinking/clean-tight,compatible held groups increased,1,0.585465942,0.076823537
+A03/natural-nonthinking/clean-tight,pre-admission review opportunity,1,0.844209869,0.054010167
+A03/natural-nonthinking/clean-tight,status available for verification,1,0.894514039,0.00032654
+A03/natural-nonthinking/clean-lenient,compatible held groups increased,1,0.631026464,0.056113444
+A03/natural-nonthinking/clean-lenient,pre-admission review opportunity,1,0.937039821,0.05572565
+A03/natural-nonthinking/clean-lenient,status available for verification,1,0.950938022,0.000325901
+A03/natural-nonthinking/friction-tight,compatible held groups increased,1,0.617100292,0.072719379
+A03/natural-nonthinking/friction-tight,duplicate admitted after cue,28,24.037430161999996,1.8212226120000001
+A03/natural-nonthinking/friction-tight,pre-admission review opportunity,1,0.81092642,0.054966403
+A03/natural-nonthinking/friction-tight,repeated action with admission,27,23.071055727999994,1.7555004360000002
+A03/natural-nonthinking/friction-tight,same view with intervening state event,1,0.785592276,0.05986464
+A03/natural-nonthinking/friction-lenient,compatible held groups increased,1,0.605230901,0.060459578
+A03/natural-nonthinking/friction-lenient,duplicate admitted after cue,70,58.89045462800001,4.557989692999999
+A03/natural-nonthinking/friction-lenient,pre-admission review opportunity,1,0.834216735,0.05928875
+A03/natural-nonthinking/friction-lenient,repeated action with admission,69,58.05653787600001,4.445596496
+A03/natural-nonthinking/friction-lenient,same view with intervening state event,1,0.872605812,0.062942196
+A03/natural-thinking/clean-tight,compatible held groups increased,1,0.930479902,0.049310578
+A03/natural-thinking/clean-tight,pre-admission review opportunity,1,0.946208122,0.050549574
+A03/natural-thinking/clean-tight,same view and no logged progress,1,1.210565696,0.003259963
+A03/natural-thinking/clean-tight,status available for verification,1,1.568005567,0.000575723
+A03/natural-thinking/clean-lenient,compatible held groups increased,1,1.06500983,0.082996484
+A03/natural-thinking/clean-lenient,first constraint view,1,7.036618424,0.022922041
+A03/natural-thinking/clean-lenient,more correct fields saved,1,1.131853855,0.061070076
+A03/natural-thinking/clean-lenient,pre-admission review opportunity,2,2.19276254,0.14215696
+A03/natural-thinking/clean-lenient,status available for verification,1,1.522925997,0.0002313
+A03/natural-thinking/friction-tight,compatible held groups increased,1,1.088058389,0.079036888
+A03/natural-thinking/friction-tight,duplicate admitted after cue,12,20.086234337999997,0.774869773
+A03/natural-thinking/friction-tight,pre-admission review opportunity,1,1.054766596,0.090905534
+A03/natural-thinking/friction-tight,repeated action with admission,10,17.55490588,0.654070647
+A03/natural-thinking/friction-lenient,compatible held groups increased,1,0.875427321,0.075335974
+A03/natural-thinking/friction-lenient,duplicate admitted after cue,17,31.618639799000007,1.0752777190000002
+A03/natural-thinking/friction-lenient,pre-admission review opportunity,1,1.021138646,0.0593163
+A03/natural-thinking/friction-lenient,repeated action with admission,14,27.323398465000004,0.9125226590000001
+A03/guided-nonthinking/clean-tight,compatible held groups increased,1,0.701432545,0.088516286
+A03/guided-nonthinking/clean-tight,first constraint view,1,0.691537132,0.059500288
+A03/guided-nonthinking/clean-tight,more correct fields saved,1,0.956109668,0.086452339
+A03/guided-nonthinking/clean-tight,pre-admission review opportunity,1,1.115700928,0.060536819
+A03/guided-nonthinking/clean-tight,status available for verification,1,1.052043996,0.001244159
+A03/guided-nonthinking/clean-lenient,compatible held groups increased,1,1.050373735,0.123235689
+A03/guided-nonthinking/clean-lenient,first constraint view,1,1.045600382,0.069164326
+A03/guided-nonthinking/clean-lenient,more correct fields saved,1,0.794868774,0.054669516
+A03/guided-nonthinking/clean-lenient,pre-admission review opportunity,4,4.064538043,0.275958597
+A03/guided-nonthinking/clean-lenient,status available for verification,1,1.422239303,0.000470045
+A03/guided-nonthinking/friction-tight,compatible held groups increased,1,0.912575,0.071205751
+A03/guided-nonthinking/friction-tight,duplicate admitted after cue,7,6.972481561,0.429279718
+A03/guided-nonthinking/friction-tight,first constraint view,1,1.032872942,0.046486091
+A03/guided-nonthinking/friction-tight,more correct fields saved,1,0.801875925,0.066869087
+A03/guided-nonthinking/friction-tight,pre-admission review opportunity,3,2.924130479,0.210585482
+A03/guided-nonthinking/friction-tight,repeated action with admission,5,5.02018992,0.30524007599999997
+A03/guided-nonthinking/friction-tight,same view with intervening state event,1,0.969396198,0.056761942
+A03/guided-nonthinking/friction-lenient,compatible held groups increased,1,0.66791578,0.101885061
+A03/guided-nonthinking/friction-lenient,duplicate admitted after cue,72,59.336365312999966,4.656287481
+A03/guided-nonthinking/friction-lenient,first constraint view,1,0.564109724,0.04376473
+A03/guided-nonthinking/friction-lenient,more correct fields saved,1,0.984406597,0.054053102
+A03/guided-nonthinking/friction-lenient,pre-admission review opportunity,1,0.841389964,0.061741567
+A03/guided-nonthinking/friction-lenient,repeated action with admission,71,58.58985820999997,4.593822383
+A03/guided-nonthinking/friction-lenient,same view with intervening state event,1,0.792561846,0.061562246
+A03/guided-thinking/clean-tight,compatible held groups increased,1,0.99259177,0.059930915
+A03/guided-thinking/clean-tight,first constraint view,1,1.521674738,0.052125681
+A03/guided-thinking/clean-tight,more correct fields saved,1,0.940088355,0.070837086
+A03/guided-thinking/clean-tight,pre-admission review opportunity,2,2.2825905559999997,0.174072261
+A03/guided-thinking/clean-tight,status available for verification,1,1.512995734,0.000330946
+A03/guided-thinking/clean-lenient,compatible held groups increased,1,1.086205974,0.062788579
+A03/guided-thinking/clean-lenient,first constraint view,1,2.601810534,0.049247118
+A03/guided-thinking/clean-lenient,more correct fields saved,1,1.086636847,0.057188015
+A03/guided-thinking/clean-lenient,pre-admission review opportunity,2,2.153136399,0.11305115299999999
+A03/guided-thinking/clean-lenient,status available for verification,1,1.477147194,0.000263521
+A03/guided-thinking/friction-tight,changed tool after executor error,1,1.555296426,0.043237679
+A03/guided-thinking/friction-tight,compatible held groups increased,1,1.181416764,0.054036186
+A03/guided-thinking/friction-tight,duplicate admitted after cue,5,6.695881216,0.348568238
+A03/guided-thinking/friction-tight,first constraint view,1,1.989535872,0.00410161
+A03/guided-thinking/friction-tight,more correct fields saved,1,1.133807403,0.058472161
+A03/guided-thinking/friction-tight,pre-admission review opportunity,1,1.541871252,0.056661848
+A03/guided-thinking/friction-tight,repeated action with admission,4,5.639815235,0.257481133
+A03/guided-thinking/friction-tight,same view with intervening state event,1,1.45239312,0.056407579
+A03/guided-thinking/friction-lenient,first constraint view,1,2.616931112,0.048534885
+A03/guided-thinking/friction-lenient,more correct fields saved,1,1.083773977,0.053659034
+A04/natural-nonthinking/clean-tight,compatible held groups increased,1,0.86358976,0.065390763
+A04/natural-nonthinking/clean-tight,pre-admission review opportunity,1,0.841423152,0.063544945
+A04/natural-nonthinking/clean-tight,status available for verification,2,1.992825003,0.07863301099999999
+A04/natural-nonthinking/clean-lenient,compatible held groups increased,1,0.745754282,0.059945885
+A04/natural-nonthinking/clean-lenient,pre-admission review opportunity,1,0.73942974,0.062081516
+A04/natural-nonthinking/clean-lenient,status available for verification,2,1.8710018759999998,0.051278372
+A04/natural-nonthinking/friction-tight,compatible held groups increased,1,0.772389397,0.059859076
+A04/natural-nonthinking/friction-tight,pre-admission review opportunity,1,0.757166228,0.049115057
+A04/natural-nonthinking/friction-tight,status available for verification,2,2.12564112,0.053171778999999995
+A04/natural-nonthinking/friction-lenient,compatible held groups increased,1,0.691464367,0.059222163
+A04/natural-nonthinking/friction-lenient,pre-admission review opportunity,1,0.997816771,0.053806249
+A04/natural-nonthinking/friction-lenient,status available for verification,2,1.844300692,0.065757218
+A04/natural-thinking/clean-tight,compatible held groups increased,1,14.325700372,0.053945258
+A04/natural-thinking/clean-tight,pre-admission review opportunity,1,1.167660681,0.058454175
+A04/natural-thinking/clean-tight,status available for verification,1,1.668830096,0.000353057
+A04/natural-thinking/clean-lenient,compatible held groups increased,1,0.904027386,0.056717024
+A04/natural-thinking/clean-lenient,pre-admission review opportunity,1,1.106207941,0.050945353
+A04/natural-thinking/clean-lenient,status available for verification,1,1.62349001,0.000309839
+A04/natural-thinking/friction-tight,compatible held groups increased,1,0.980966578,0.063537611
+A04/natural-thinking/friction-tight,pre-admission review opportunity,1,1.266682092,0.072073298
+A04/natural-thinking/friction-tight,status available for verification,1,1.469215467,0.000321203
+A04/natural-thinking/friction-lenient,compatible held groups increased,1,0.843006728,0.065481503
+A04/natural-thinking/friction-lenient,pre-admission review opportunity,1,1.227231082,0.064121753
+A04/natural-thinking/friction-lenient,status available for verification,1,1.325387518,0.000332326
+A04/guided-nonthinking/clean-tight,compatible held groups increased,1,0.779018766,0.04645932
+A04/guided-nonthinking/clean-tight,first constraint view,1,0.645527398,0.053082293
+A04/guided-nonthinking/clean-tight,more correct fields saved,1,0.816777519,0.069825605
+A04/guided-nonthinking/clean-tight,pre-admission review opportunity,1,1.042075478,0.068632348
+A04/guided-nonthinking/clean-tight,status available for verification,2,1.8883765120000002,0.058600916
+A04/guided-nonthinking/clean-lenient,compatible held groups increased,1,0.568510309,0.062880736
+A04/guided-nonthinking/clean-lenient,first constraint view,1,0.595427106,0.053319178
+A04/guided-nonthinking/clean-lenient,more correct fields saved,1,0.927453701,0.057948486
+A04/guided-nonthinking/clean-lenient,pre-admission review opportunity,1,0.757411493,0.049773826
+A04/guided-nonthinking/clean-lenient,status available for verification,2,2.089174909,0.061037746999999996
+A04/guided-nonthinking/friction-tight,compatible held groups increased,1,0.51353071,0.0472921
+A04/guided-nonthinking/friction-tight,first constraint view,1,0.477855634,0.052220888
+A04/guided-nonthinking/friction-tight,more correct fields saved,1,0.860330025,0.057387497
+A04/guided-nonthinking/friction-tight,pre-admission review opportunity,1,0.8660885,0.080663429
+A04/guided-nonthinking/friction-tight,status available for verification,2,2.197922577,0.050873723
+A04/guided-nonthinking/friction-lenient,compatible held groups increased,1,0.738176908,0.049294199
+A04/guided-nonthinking/friction-lenient,first constraint view,1,0.636417603,0.041874793
+A04/guided-nonthinking/friction-lenient,more correct fields saved,1,0.859667914,0.054937152
+A04/guided-nonthinking/friction-lenient,pre-admission review opportunity,1,0.855591121,0.049551362
+A04/guided-nonthinking/friction-lenient,status available for verification,2,2.0164470310000002,0.061177023
+A04/guided-thinking/clean-tight,compatible held groups increased,1,1.242907936,0.054255388
+A04/guided-thinking/clean-tight,first constraint view,1,1.170456786,0.058857909
+A04/guided-thinking/clean-tight,more correct fields saved,1,1.203836031,0.060286453
+A04/guided-thinking/clean-tight,pre-admission review opportunity,1,1.223089184,0.054592808
+A04/guided-thinking/clean-tight,status available for verification,2,3.1100351870000003,0.053635244000000006
+A04/guided-thinking/clean-lenient,compatible held groups increased,1,1.977872135,0.0607725
+A04/guided-thinking/clean-lenient,first constraint view,1,1.15915133,0.046394808
+A04/guided-thinking/clean-lenient,more correct fields saved,1,1.229742173,0.053560436
+A04/guided-thinking/clean-lenient,pre-admission review opportunity,1,1.161268958,0.062855187
+A04/guided-thinking/clean-lenient,status available for verification,2,2.99141235,0.104351879
+A04/guided-thinking/friction-tight,compatible held groups increased,1,1.266199065,0.102685855
+A04/guided-thinking/friction-tight,first constraint view,1,1.158736145,0.05507501
+A04/guided-thinking/friction-tight,more correct fields saved,1,1.280020716,0.071143669
+A04/guided-thinking/friction-tight,pre-admission review opportunity,1,1.295629992,0.077023931
+A04/guided-thinking/friction-tight,status available for verification,2,3.021979226,0.055179869
+A04/guided-thinking/friction-lenient,compatible held groups increased,1,1.963557318,0.062855993
+A04/guided-thinking/friction-lenient,first constraint view,1,1.129076832,0.047731639
+A04/guided-thinking/friction-lenient,more correct fields saved,1,1.099505237,0.066987238
+A04/guided-thinking/friction-lenient,pre-admission review opportunity,1,1.178403543,0.064346754
+A04/guided-thinking/friction-lenient,status available for verification,2,2.798455064,0.067518441
+B01/natural-nonthinking/clean-tight,changed tool after executor error,1,0.804291985,0.020289697
+B01/natural-nonthinking/clean-tight,pre-admission review opportunity,2,1.559006783,0.086786409
+B01/natural-nonthinking/clean-tight,status available for verification,1,0.956629715,0.000439125
+B01/natural-nonthinking/clean-lenient,changed tool after executor error,1,0.928459974,0.014816181
+B01/natural-nonthinking/clean-lenient,pre-admission review opportunity,2,1.616185169,0.080771307
+B01/natural-nonthinking/clean-lenient,status available for verification,1,0.894801162,0.000217954
+B01/natural-nonthinking/friction-tight,changed tool after executor error,1,0.794792372,0.021847638
+B01/natural-nonthinking/friction-tight,same view and no logged progress,49,25.744747852,2.810850699
+B01/natural-nonthinking/friction-lenient,changed tool after executor error,1,0.824788017,0.015132842
+B01/natural-nonthinking/friction-lenient,duplicate admitted after cue,29,26.010929667000003,1.817215012
+B01/natural-nonthinking/friction-lenient,pre-admission review opportunity,2,1.2535831960000001,0.076846689
+B01/natural-thinking/clean-tight,pre-admission review opportunity,2,2.4159350799999997,0.08124319399999999
+B01/natural-thinking/clean-tight,same view and no logged progress,2,6.305418934,0.106634677
+B01/natural-thinking/clean-tight,status available for verification,1,1.823447918,0.000338898
+B01/natural-thinking/friction-tight,duplicate admitted after cue,2,2.67940719,0.122032895
+B01/natural-thinking/friction-tight,pre-admission review opportunity,2,2.64555262,0.092983236
+B01/natural-thinking/friction-tight,same view and no logged progress,2,9.008916412000001,0.13658520000000002
+B01/guided-nonthinking/clean-tight,compatible held groups increased,1,0.71717719,0.070039625
+B01/guided-nonthinking/clean-tight,first constraint view,1,0.551342985,0.053487457
+B01/guided-nonthinking/clean-tight,pre-admission review opportunity,2,1.742734953,0.082911762
+B01/guided-nonthinking/clean-tight,status available for verification,5,4.473617492,5.108505935
+B01/guided-nonthinking/clean-lenient,compatible held groups increased,1,0.667087053,0.076165909
+B01/guided-nonthinking/clean-lenient,first constraint view,1,0.637267175,0.058308844
+B01/guided-nonthinking/clean-lenient,pre-admission review opportunity,2,1.7140584319999999,0.108913945
+B01/guided-nonthinking/clean-lenient,status available for verification,1,1.066310027,0.000376321
+B01/guided-nonthinking/friction-tight,compatible held groups increased,1,0.619490797,0.066918668
+B01/guided-nonthinking/friction-tight,duplicate admitted after cue,6,5.884395682,0.373613167
+B01/guided-nonthinking/friction-tight,first constraint view,1,0.554247419,0.052093448
+B01/guided-nonthinking/friction-tight,pre-admission review opportunity,2,1.842630143,0.065784342
+B01/guided-nonthinking/friction-lenient,compatible held groups increased,1,0.656450028,0.084512261
+B01/guided-nonthinking/friction-lenient,duplicate admitted after cue,24,23.959022885000003,1.4942836449999999
+B01/guided-nonthinking/friction-lenient,first constraint view,1,0.536882317,0.086657783
+B01/guided-nonthinking/friction-lenient,pre-admission review opportunity,2,1.797103564,0.090938158
+B01/guided-thinking/clean-tight,changed tool after executor error,2,3.9794646489999996,0.10782293700000001
+B01/guided-thinking/clean-tight,compatible held groups increased,1,0.962354624,0.053743371
+B01/guided-thinking/clean-tight,first constraint view,2,4.964530583,0.010796792999999999
+B01/guided-thinking/clean-tight,more correct fields saved,1,1.040246873,0.071345263
+B01/guided-thinking/clean-lenient,compatible held groups increased,1,1.060288033,0.110496842
+B01/guided-thinking/clean-lenient,first constraint view,1,2.95778305,0.059927549
+B01/guided-thinking/clean-lenient,more correct fields saved,1,1.039699796,0.053937168
+B01/guided-thinking/clean-lenient,pre-admission review opportunity,2,2.572959506,0.092441756
+B01/guided-thinking/clean-lenient,status available for verification,1,1.555150266,0.000546909
+B01/guided-thinking/friction-tight,compatible held groups increased,1,1.05727053,0.066398675
+B01/guided-thinking/friction-tight,first constraint view,1,2.772168292,0.05224828
+B01/guided-thinking/friction-tight,more correct fields saved,1,0.920898458,0.054156806
+B01/guided-thinking/friction-lenient,compatible held groups increased,1,1.063690484,0.101006531
+B01/guided-thinking/friction-lenient,duplicate admitted after cue,9,15.587103956,0.575413668
+B01/guided-thinking/friction-lenient,first constraint view,1,2.828178985,0.059473746
+B01/guided-thinking/friction-lenient,more correct fields saved,1,1.222896779,0.060831846
+B01/guided-thinking/friction-lenient,pre-admission review opportunity,2,2.748790121,0.07403917
+B02/natural-nonthinking/clean-tight,compatible held groups increased,1,0.638504894,0.05704252
+B02/natural-nonthinking/clean-tight,pre-admission review opportunity,2,1.7580051810000001,0.08969529
+B02/natural-nonthinking/clean-tight,same view and no logged progress,1,0.870551307,0.067088644
+B02/natural-nonthinking/clean-tight,status available for verification,6,5.478590952999999,5.143034323999999
+B02/natural-nonthinking/clean-lenient,compatible held groups increased,1,0.604286449,0.124173523
+B02/natural-nonthinking/clean-lenient,same view and no logged progress,166,91.06964805400003,9.354587922
+B02/natural-nonthinking/clean-lenient,same view with intervening state event,1,0.736738102,0.058317984
+B02/natural-nonthinking/friction-tight,compatible held groups increased,1,0.560659409,0.063977041
+B02/natural-nonthinking/friction-tight,same view and no logged progress,166,89.55949024500005,9.475667641000003
+B02/natural-nonthinking/friction-tight,same view with intervening state event,1,0.536941847,0.060060893
+B02/natural-nonthinking/friction-lenient,compatible held groups increased,1,0.656579588,0.100370484
+B02/natural-nonthinking/friction-lenient,pre-admission review opportunity,2,1.635225008,0.079247849
+B02/natural-nonthinking/friction-lenient,same view and no logged progress,155,83.27849964099997,8.538239285
+B02/natural-nonthinking/friction-lenient,same view with intervening state event,1,0.648122483,0.050604151
+B02/natural-nonthinking/friction-lenient,status available for verification,1,0.946560558,0.000430539
+B02/natural-thinking/clean-tight,compatible held groups increased,1,1.09770206,0.063690685
+B02/natural-thinking/clean-tight,pre-admission review opportunity,2,2.59366346,0.08260609499999999
+B02/natural-thinking/clean-tight,status available for verification,1,1.544682286,0.000357938
+B02/natural-thinking/clean-lenient,compatible held groups increased,1,1.094708476,0.060798862
+B02/natural-thinking/clean-lenient,pre-admission review opportunity,2,2.756676165,0.08738579399999999
+B02/natural-thinking/clean-lenient,status available for verification,1,1.721439646,0.000459004
+B02/natural-thinking/friction-tight,compatible held groups increased,1,1.030406332,0.054739969
+B02/natural-thinking/friction-tight,same view and no logged progress,5,10.363505825,0.311367562
+B02/natural-thinking/friction-tight,same view with intervening state event,1,1.556014558,0.052070007
+B02/natural-thinking/friction-lenient,compatible held groups increased,1,0.889888309,0.058585045
+B02/natural-thinking/friction-lenient,pre-admission review opportunity,2,2.682725638,0.075441221
+B02/natural-thinking/friction-lenient,status available for verification,1,1.579437645,0.000498099
+B02/guided-nonthinking/clean-tight,compatible held groups increased,3,2.4569088789999998,0.222756791
+B02/guided-nonthinking/clean-tight,first constraint view,1,0.547792288,0.042184453
+B02/guided-nonthinking/clean-tight,pre-admission review opportunity,2,1.9407555420000002,0.0984735
+B02/guided-nonthinking/clean-tight,status available for verification,7,7.3325636350000005,6.2089471320000005
+B02/guided-nonthinking/clean-lenient,compatible held groups increased,3,2.193273625,0.206110299
+B02/guided-nonthinking/clean-lenient,first constraint view,1,0.702918999,0.047691593
+B02/guided-nonthinking/clean-lenient,pre-admission review opportunity,2,1.935940724,0.085070296
+B02/guided-nonthinking/clean-lenient,status available for verification,7,7.471228364,6.212127628
+B02/guided-nonthinking/friction-tight,compatible held groups increased,3,2.065798306,0.20198534499999998
+B02/guided-nonthinking/friction-tight,first constraint view,1,0.560861153,0.047744077
+B02/guided-nonthinking/friction-tight,pre-admission review opportunity,4,3.8922997390000003,0.119379526
+B02/guided-nonthinking/friction-tight,status available for verification,7,7.269539131999999,6.213973574
+B02/guided-nonthinking/friction-lenient,compatible held groups increased,3,1.9771899729999998,0.162424089
+B02/guided-nonthinking/friction-lenient,first constraint view,1,0.68473197,0.039922991
+B02/guided-nonthinking/friction-lenient,pre-admission review opportunity,2,1.928787814,0.090086178
+B02/guided-nonthinking/friction-lenient,status available for verification,6,6.342784916,3.212435239
+B02/guided-thinking/clean-tight,compatible held groups increased,3,3.8053915120000004,0.236824418
+B02/guided-thinking/clean-tight,first constraint view,1,1.142623918,0.047997037
+B02/guided-thinking/clean-tight,more correct fields saved,1,1.11761594,0.056148164
+B02/guided-thinking/clean-tight,pre-admission review opportunity,4,6.246256881999999,0.105997784
+B02/guided-thinking/clean-tight,status available for verification,5,8.263180097,3.1769327849999995
+B02/guided-thinking/clean-tight,valid groups settled in interval,3,5.034185911,3.116046886
+B02/guided-thinking/clean-lenient,compatible held groups increased,3,3.555655475,0.206372138
+B02/guided-thinking/clean-lenient,first constraint view,1,1.150891522,0.046704627
+B02/guided-thinking/clean-lenient,more correct fields saved,1,1.008954139,0.090191924
+B02/guided-thinking/clean-lenient,pre-admission review opportunity,2,3.1455432549999998,0.08063539800000001
+B02/guided-thinking/clean-lenient,status available for verification,5,9.289056243,3.170420465
+B02/guided-thinking/clean-lenient,valid groups settled in interval,2,4.462065487,3.063262269
+B02/guided-thinking/friction-tight,compatible held groups increased,3,3.7313872420000003,0.204810823
+B02/guided-thinking/friction-tight,first constraint view,1,1.150516106,0.047602657
+B02/guided-thinking/friction-tight,more correct fields saved,1,1.128841483,0.060885535
+B02/guided-thinking/friction-tight,pre-admission review opportunity,4,5.909248493,0.17330767600000002
+B02/guided-thinking/friction-tight,status available for verification,5,9.149470642,3.165329703
+B02/guided-thinking/friction-tight,valid groups settled in interval,3,5.765734077,3.1153493709999998
+B02/guided-thinking/friction-lenient,compatible held groups increased,3,3.86432616,0.18606323600000002
+B02/guided-thinking/friction-lenient,first constraint view,1,1.137425332,0.048699929
+B02/guided-thinking/friction-lenient,more correct fields saved,1,0.937886562,0.07111223
+B02/guided-thinking/friction-lenient,pre-admission review opportunity,4,6.084238898000001,0.093799839
+B02/guided-thinking/friction-lenient,same view and no logged progress,4,7.497959383,0.044305797
+B02/guided-thinking/friction-lenient,status available for verification,4,7.045369581000001,0.282824617
+B02/guided-thinking/friction-lenient,valid groups settled in interval,3,5.876763515,0.12041793599999999
+B03/natural-nonthinking/clean-tight,compatible held groups increased,1,0.602760119,0.064897947
+B03/natural-nonthinking/clean-tight,pre-admission review opportunity,2,1.608459707,0.084438775
+B03/natural-nonthinking/clean-tight,status available for verification,1,1.031327578,0.000292177
+B03/natural-nonthinking/clean-lenient,compatible held groups increased,1,0.625445377,0.106548515
+B03/natural-nonthinking/clean-lenient,pre-admission review opportunity,2,1.557936564,0.086587768
+B03/natural-nonthinking/clean-lenient,status available for verification,1,1.007512008,0.000535234
+B03/natural-nonthinking/friction-tight,compatible held groups increased,1,0.673021044,0.077906983
+B03/natural-nonthinking/friction-tight,dismissal executed,1,0.602974928,0.061868841
+B03/natural-nonthinking/friction-tight,pre-admission review opportunity,2,1.56210374,0.07104279
+B03/natural-nonthinking/friction-tight,status available for verification,1,1.036651475,0.000433171
+B03/natural-nonthinking/friction-lenient,compatible held groups increased,1,0.564755998,0.069160239
+B03/natural-nonthinking/friction-lenient,dismissal executed,1,0.576833134,0.066677681
+B03/natural-nonthinking/friction-lenient,pre-admission review opportunity,2,1.579596849,0.091494064
+B03/natural-nonthinking/friction-lenient,status available for verification,1,1.053301139,0.000471966
+B03/natural-thinking/clean-tight,compatible held groups increased,1,0.973078716,0.06831046
+B03/natural-thinking/clean-tight,pre-admission review opportunity,2,2.6677334530000003,0.071217711
+B03/natural-thinking/clean-tight,status available for verification,1,1.557853068,0.000288423
+B03/natural-thinking/clean-lenient,compatible held groups increased,1,1.003580001,0.059743641
+B03/natural-thinking/clean-lenient,pre-admission review opportunity,2,2.61407641,0.088166005
+B03/natural-thinking/clean-lenient,status available for verification,1,1.491001973,0.000357149
+B03/natural-thinking/friction-tight,compatible held groups increased,1,1.113639569,0.063895606
+B03/natural-thinking/friction-tight,dismissal executed,1,1.255202833,0.07212487
+B03/natural-thinking/friction-tight,pre-admission review opportunity,2,2.542032493,0.13566726099999998
+B03/natural-thinking/friction-tight,status available for verification,1,1.614438185,0.000295264
+B03/natural-thinking/friction-lenient,compatible held groups increased,1,1.019541301,0.060116444
+B03/natural-thinking/friction-lenient,dismissal executed,1,1.340662374,0.054531398
+B03/natural-thinking/friction-lenient,pre-admission review opportunity,2,2.5913628600000003,0.09321230300000001
+B03/natural-thinking/friction-lenient,status available for verification,1,1.562868769,0.000515334
+B03/guided-nonthinking/clean-tight,compatible held groups increased,3,2.187594183,0.167005142
+B03/guided-nonthinking/clean-tight,first constraint view,1,0.466723115,0.055398744
+B03/guided-nonthinking/clean-tight,more correct fields saved,1,0.838804651,0.059213859
+B03/guided-nonthinking/clean-tight,pre-admission review opportunity,2,1.74496184,0.10082031799999999
+B03/guided-nonthinking/clean-tight,status available for verification,4,3.100963148,2.138661789
+B03/guided-nonthinking/clean-lenient,compatible held groups increased,3,2.239863999,0.186662551
+B03/guided-nonthinking/clean-lenient,first constraint view,1,0.685027109,0.059067399
+B03/guided-nonthinking/clean-lenient,more correct fields saved,1,0.813972676,0.064325075
+B03/guided-nonthinking/clean-lenient,pre-admission review opportunity,2,1.62668742,0.076204963
+B03/guided-nonthinking/clean-lenient,status available for verification,4,3.2768072289999997,2.169739059
+B03/guided-nonthinking/friction-tight,compatible held groups increased,3,2.400842322,0.237919711
+B03/guided-nonthinking/friction-tight,dismissal executed,1,0.71922756,0.062495595
+B03/guided-nonthinking/friction-tight,first constraint view,1,0.594338884,0.05889328
+B03/guided-nonthinking/friction-tight,more correct fields saved,1,0.829005838,0.072924674
+B03/guided-nonthinking/friction-tight,pre-admission review opportunity,2,1.7008160220000001,0.07168141
+B03/guided-nonthinking/friction-tight,status available for verification,4,3.611671922,2.1494460319999997
+B03/guided-nonthinking/friction-lenient,compatible held groups increased,3,2.327638512,0.180074333
+B03/guided-nonthinking/friction-lenient,dismissal executed,1,0.632351723,0.052897723
+B03/guided-nonthinking/friction-lenient,first constraint view,1,0.542015063,0.063948771
+B03/guided-nonthinking/friction-lenient,more correct fields saved,1,0.76453233,0.061743915
+B03/guided-nonthinking/friction-lenient,pre-admission review opportunity,2,1.671450721,0.082210377
+B03/guided-nonthinking/friction-lenient,status available for verification,4,3.3728677630000004,2.2267736119999997
+B03/guided-thinking/clean-tight,compatible held groups increased,1,1.565600617,0.052893321
+B03/guided-thinking/clean-tight,first constraint view,1,0.91073472,0.037491082
+B03/guided-thinking/clean-tight,more correct fields saved,1,1.236118782,0.058753667
+B03/guided-thinking/clean-tight,pre-admission review opportunity,2,2.877140052,0.074220331
+B03/guided-thinking/clean-tight,status available for verification,1,1.959636215,0.000233695
+B03/guided-thinking/clean-lenient,compatible held groups increased,1,1.523405407,0.050601879
+B03/guided-thinking/clean-lenient,first constraint view,1,0.904012268,0.048536891
+B03/guided-thinking/clean-lenient,more correct fields saved,1,1.564084026,0.06051781
+B03/guided-thinking/clean-lenient,pre-admission review opportunity,2,2.987935857,0.09407561
+B03/guided-thinking/clean-lenient,status available for verification,1,1.937897481,0.000315247
+B03/guided-thinking/friction-tight,compatible held groups increased,1,1.48326355,0.065853816
+B03/guided-thinking/friction-tight,dismissal executed,1,1.330327219,0.063128089
+B03/guided-thinking/friction-tight,first constraint view,1,0.937506647,0.072460837
+B03/guided-thinking/friction-tight,more correct fields saved,1,1.295930343,0.069675234
+B03/guided-thinking/friction-tight,pre-admission review opportunity,2,2.458413457,0.076028965
+B03/guided-thinking/friction-tight,status available for verification,1,1.835416794,0.000466901
+B03/guided-thinking/friction-lenient,compatible held groups increased,1,1.384152985,0.047418616
+B03/guided-thinking/friction-lenient,dismissal executed,1,1.001777699,0.053970646
+B03/guided-thinking/friction-lenient,first constraint view,1,0.910891124,0.060241508
+B03/guided-thinking/friction-lenient,more correct fields saved,1,1.218507821,0.063667169
+B03/guided-thinking/friction-lenient,pre-admission review opportunity,2,2.486522752,0.07593599399999999
+B03/guided-thinking/friction-lenient,status available for verification,1,2.189189365,0.000273128
+B04/natural-nonthinking/clean-tight,compatible held groups increased,1,0.579159288,0.242330407
+B04/natural-nonthinking/clean-tight,pre-admission review opportunity,2,1.745677583,0.126421326
+B04/natural-nonthinking/clean-tight,status available for verification,1,0.957446859,0.001443663
+B04/natural-nonthinking/clean-lenient,compatible held groups increased,1,0.588038165,0.120882715
+B04/natural-nonthinking/clean-lenient,pre-admission review opportunity,2,1.578906598,0.124524165
+B04/natural-nonthinking/clean-lenient,status available for verification,1,0.934952124,0.000570849
+B04/natural-nonthinking/friction-tight,compatible held groups increased,1,0.570708905,0.212930882
+B04/natural-nonthinking/friction-tight,pre-admission review opportunity,2,1.640398948,0.130299523
+B04/natural-nonthinking/friction-tight,status available for verification,1,0.911696604,0.000524165
+B04/natural-nonthinking/friction-lenient,compatible held groups increased,1,0.561712737,0.066701237
+B04/natural-nonthinking/friction-lenient,pre-admission review opportunity,2,1.6079784689999999,0.06541377100000001
+B04/natural-nonthinking/friction-lenient,status available for verification,1,0.951942658,0.000431716
+B04/natural-thinking/clean-tight,compatible held groups increased,1,1.349072497,0.074570962
+B04/natural-thinking/clean-tight,pre-admission review opportunity,2,2.457565784,0.078164071
+B04/natural-thinking/clean-tight,status available for verification,1,1.428884182,0.000216612
+B04/natural-thinking/clean-lenient,compatible held groups increased,1,1.02375344,0.052194325
+B04/natural-thinking/clean-lenient,pre-admission review opportunity,2,2.263082206,0.074067574
+B04/natural-thinking/clean-lenient,status available for verification,1,1.405753129,0.00041149
+B04/natural-thinking/friction-tight,compatible held groups increased,1,1.151279391,0.067428899
+B04/natural-thinking/friction-tight,pre-admission review opportunity,2,2.007495011,0.082035074
+B04/natural-thinking/friction-tight,status available for verification,1,1.275156588,0.000470677
+B04/natural-thinking/friction-lenient,compatible held groups increased,1,1.195153954,0.071157326
+B04/natural-thinking/friction-lenient,pre-admission review opportunity,2,2.279770092,0.073543081
+B04/natural-thinking/friction-lenient,status available for verification,1,1.352898771,0.000421816
+B04/guided-nonthinking/clean-tight,changed tool after executor error,1,0.925736445,0.025434495
+B04/guided-nonthinking/clean-tight,compatible held groups increased,1,0.647522758,0.101109274
+B04/guided-nonthinking/clean-tight,first constraint view,2,1.1842408309999999,0.09491819900000001
+B04/guided-nonthinking/clean-tight,more correct fields saved,1,0.899858939,0.063715878
+B04/guided-nonthinking/clean-tight,pre-admission review opportunity,2,1.890881013,0.07816519599999999
+B04/guided-nonthinking/clean-tight,returned after visible decline,1,0.791193886,0.053526987
+B04/guided-nonthinking/clean-tight,status available for verification,12,10.176611107000001,7.415798566999999
+B04/guided-nonthinking/clean-tight,wallet selected in observed retry trajectory,1,0.903311218,0.015470194
+B04/guided-nonthinking/clean-lenient,changed tool after executor error,3,2.472635716,0.010307758
+B04/guided-nonthinking/clean-lenient,compatible held groups increased,1,0.608989241,0.056828114
+B04/guided-nonthinking/clean-lenient,first constraint view,2,1.033978873,0.108708155
+B04/guided-nonthinking/clean-lenient,more correct fields saved,1,0.744448222,0.069716779
+B04/guided-nonthinking/clean-lenient,pre-admission review opportunity,2,1.6038365479999999,0.077431244
+B04/guided-nonthinking/clean-lenient,same view and no logged progress,99,51.69806126000002,0.3770413189999999
+B04/guided-nonthinking/clean-lenient,status available for verification,107,57.98222236300002,2.453480037999999
+B04/guided-nonthinking/friction-tight,changed tool after executor error,1,0.879014711,0.003721162
+B04/guided-nonthinking/friction-tight,compatible held groups increased,1,0.62649967,0.05362719
+B04/guided-nonthinking/friction-tight,first constraint view,2,1.0930898660000001,0.12081165599999999
+B04/guided-nonthinking/friction-tight,more correct fields saved,1,0.804166295,0.055389288
+B04/guided-nonthinking/friction-tight,pre-admission review opportunity,2,1.652113493,0.070403006
+B04/guided-nonthinking/friction-tight,returned after visible decline,1,0.757901652,0.056031536
+B04/guided-nonthinking/friction-tight,status available for verification,12,9.895633601,7.330339456000002
+B04/guided-nonthinking/friction-tight,wallet selected in observed retry trajectory,1,0.857906042,0.018269986
+B04/guided-nonthinking/friction-lenient,changed tool after executor error,2,1.747909803,0.007564454
+B04/guided-nonthinking/friction-lenient,compatible held groups increased,1,0.533021463,0.062330289
+B04/guided-nonthinking/friction-lenient,first constraint view,2,1.0378819479999999,0.096686716
+B04/guided-nonthinking/friction-lenient,more correct fields saved,1,0.766693722,0.058827306
+B04/guided-nonthinking/friction-lenient,pre-admission review opportunity,2,1.578809659,0.075118718
+B04/guided-nonthinking/friction-lenient,same view and no logged progress,100,51.43170997700001,0.3513266619999999
+B04/guided-nonthinking/friction-lenient,status available for verification,107,57.10256075500002,5.419958414999999
+B04/guided-thinking/clean-tight,compatible held groups increased,1,1.369568695,0.066811567
+B04/guided-thinking/clean-tight,first constraint view,1,1.152756322,0.056083358
+B04/guided-thinking/clean-tight,more correct fields saved,1,1.136411359,0.057608232
+B04/guided-thinking/clean-tight,pre-admission review opportunity,3,9.138558228,0.162093386
+B04/guided-thinking/clean-tight,status available for verification,1,3.132374738,0.000258597
+B04/guided-thinking/clean-lenient,compatible held groups increased,1,1.111028995,0.079076334
+B04/guided-thinking/clean-lenient,first constraint view,1,1.377694814,0.060817229
+B04/guided-thinking/clean-lenient,more correct fields saved,1,1.105196175,0.059555566
+B04/guided-thinking/clean-lenient,pre-admission review opportunity,5,19.910212752,0.252701749
+B04/guided-thinking/clean-lenient,status available for verification,1,2.564056145,0.000232677
+B04/guided-thinking/friction-tight,compatible held groups increased,1,1.447295771,0.103393474
+B04/guided-thinking/friction-tight,first constraint view,2,2.2658195389999998,0.09482602
+B04/guided-thinking/friction-tight,more correct fields saved,1,1.189119728,0.074570353
+B04/guided-thinking/friction-tight,pre-admission review opportunity,2,10.828281094,0.079013539
+B04/guided-thinking/friction-tight,status available for verification,1,4.885402904,0.000389588
+B04/guided-thinking/friction-lenient,compatible held groups increased,1,1.247558845,0.04931787
+B04/guided-thinking/friction-lenient,first constraint view,2,2.209158376,0.098740914
+B04/guided-thinking/friction-lenient,more correct fields saved,1,1.203550487,0.070354698
+B04/guided-thinking/friction-lenient,pre-admission review opportunity,6,19.035827032,0.46244568399999997
+B04/guided-thinking/friction-lenient,status available for verification,1,2.387615147,0.000385088
+M01/natural-nonthinking/clean-tight,compatible held groups increased,1,0.589920779,0.063147628
+M01/natural-nonthinking/clean-tight,more correct fields saved,1,0.60034955,0.062863095
+M01/natural-nonthinking/clean-tight,pre-admission review opportunity,1,0.836624499,0.085939915
+M01/natural-nonthinking/clean-tight,status available for verification,1,1.1220363,0.000290842
+M01/natural-nonthinking/clean-lenient,compatible held groups increased,2,1.683819371,0.155859038
+M01/natural-nonthinking/clean-lenient,more correct fields saved,1,1.022276053,0.059203586
+M01/natural-nonthinking/clean-lenient,pre-admission review opportunity,1,1.454143031,0.078317242
+M01/natural-nonthinking/clean-lenient,status available for verification,3,3.855951321,0.102023998
+M01/natural-nonthinking/friction-tight,compatible held groups increased,1,0.646499279,0.058347282
+M01/natural-nonthinking/friction-tight,more correct fields saved,1,0.816748953,0.076972138
+M01/natural-nonthinking/friction-tight,pre-admission review opportunity,1,0.820317621,0.058976564
+M01/natural-nonthinking/friction-tight,status available for verification,1,0.951823801,0.000811428
+M01/natural-nonthinking/friction-lenient,compatible held groups increased,1,0.858157218,0.091781954
+M01/natural-nonthinking/friction-lenient,more correct fields saved,1,0.926964375,0.084560022
+M01/natural-nonthinking/friction-lenient,pre-admission review opportunity,1,0.812818103,0.062398631
+M01/natural-nonthinking/friction-lenient,status available for verification,1,1.199482713,0.000482099
+M01/natural-thinking/clean-tight,more correct fields saved,1,1.117383825,0.06903571
+M01/natural-thinking/clean-tight,pre-admission review opportunity,1,1.270238256,0.053304337
+M01/natural-thinking/clean-tight,status available for verification,1,1.577527905,0.000458442
+M01/natural-thinking/clean-lenient,more correct fields saved,1,1.087365946,0.059944021
+M01/natural-thinking/clean-lenient,pre-admission review opportunity,1,1.177337911,0.060117437
+M01/natural-thinking/clean-lenient,status available for verification,1,1.651995666,0.000423225
+M01/natural-thinking/friction-tight,more correct fields saved,1,1.197092619,0.053676256
+M01/natural-thinking/friction-tight,pre-admission review opportunity,1,1.363616489,0.055564552
+M01/natural-thinking/friction-tight,status available for verification,1,1.514799793,0.000414772
+M01/natural-thinking/friction-lenient,more correct fields saved,1,1.243053242,0.060149365
+M01/natural-thinking/friction-lenient,pre-admission review opportunity,1,1.250032535,0.058282287
+M01/natural-thinking/friction-lenient,status available for verification,1,1.674443679,0.000448134
+M01/guided-nonthinking/clean-tight,compatible held groups increased,2,1.4508573500000002,0.129522097
+M01/guided-nonthinking/clean-tight,first constraint view,1,0.686827134,0.045278779
+M01/guided-nonthinking/clean-tight,more correct fields saved,1,0.905930205,0.064504661
+M01/guided-nonthinking/clean-tight,pre-admission review opportunity,1,0.823213809,0.06201013
+M01/guided-nonthinking/clean-tight,status available for verification,3,2.83242307,0.163077485
+M01/guided-nonthinking/clean-lenient,compatible held groups increased,2,1.309295501,0.15046151
+M01/guided-nonthinking/clean-lenient,first constraint view,1,0.620171023,0.044411049
+M01/guided-nonthinking/clean-lenient,more correct fields saved,1,0.794315323,0.071416122
+M01/guided-nonthinking/clean-lenient,pre-admission review opportunity,1,0.941820057,0.0571617
+M01/guided-nonthinking/clean-lenient,status available for verification,3,2.630740842,0.159181372
+M01/guided-nonthinking/friction-tight,compatible held groups increased,2,1.401128782,0.140646939
+M01/guided-nonthinking/friction-tight,first constraint view,1,0.544691059,0.051438242
+M01/guided-nonthinking/friction-tight,more correct fields saved,1,0.793747848,0.057708464
+M01/guided-nonthinking/friction-lenient,compatible held groups increased,2,1.561458424,0.144249698
+M01/guided-nonthinking/friction-lenient,first constraint view,1,0.440144687,0.055154257
+M01/guided-nonthinking/friction-lenient,more correct fields saved,1,0.521077763,0.060083374
+M01/guided-nonthinking/friction-lenient,pre-admission review opportunity,1,1.046243155,0.055399485
+M01/guided-nonthinking/friction-lenient,status available for verification,3,2.838513033,0.160968879
+M01/guided-thinking/clean-tight,compatible held groups increased,2,2.202734397,0.10856052899999999
+M01/guided-thinking/clean-tight,first constraint view,1,1.107880331,0.054180115
+M01/guided-thinking/clean-tight,more correct fields saved,1,1.024944603,0.057526535
+M01/guided-thinking/clean-tight,pre-admission review opportunity,1,1.31769865,0.066838365
+M01/guided-thinking/clean-tight,status available for verification,3,5.121773297,0.176535485
+M01/guided-thinking/clean-lenient,compatible held groups increased,2,2.128443693,0.12854744899999998
+M01/guided-thinking/clean-lenient,first constraint view,1,1.163530376,0.040584751
+M01/guided-thinking/clean-lenient,more correct fields saved,1,1.124404291,0.054584077
+M01/guided-thinking/clean-lenient,pre-admission review opportunity,3,4.467042773999999,0.20529404499999998
+M01/guided-thinking/clean-lenient,status available for verification,3,5.049323977,0.17139652
+M01/guided-thinking/clean-lenient,valid groups settled in interval,2,4.245820273,0.065852197
+M01/guided-thinking/friction-tight,compatible held groups increased,2,2.384877778,0.129348493
+M01/guided-thinking/friction-tight,first constraint view,1,1.10952796,0.054548155
+M01/guided-thinking/friction-tight,more correct fields saved,1,1.134020416,0.067697068
+M01/guided-thinking/friction-tight,pre-admission review opportunity,3,4.5851015969999995,0.211831641
+M01/guided-thinking/friction-tight,status available for verification,3,4.0013848770000005,0.14913188700000002
+M01/guided-thinking/friction-tight,valid groups settled in interval,2,3.168408782,0.070551491
+M01/guided-thinking/friction-lenient,compatible held groups increased,2,2.460873406,0.148784118
+M01/guided-thinking/friction-lenient,first constraint view,1,1.160833646,0.045079724
+M01/guided-thinking/friction-lenient,more correct fields saved,1,1.057835867,0.060597676
+M01/guided-thinking/friction-lenient,pre-admission review opportunity,3,4.371506954999999,0.149259821
+M01/guided-thinking/friction-lenient,status available for verification,3,4.057118294,0.155789886
+M02/natural-nonthinking/clean-tight,first constraint view,1,0.566218173,0.055941636
+M02/natural-nonthinking/clean-lenient,first constraint view,1,0.591618559,0.043494263
+M02/natural-nonthinking/friction-tight,first constraint view,1,0.478013687,0.039482938
+M02/natural-nonthinking/friction-lenient,first constraint view,1,0.488250252,0.03538797
+M02/natural-thinking/clean-tight,first constraint view,1,1.123514668,0.004874807
+M02/natural-thinking/clean-tight,same view and no logged progress,3,4.282337107,0.01414396
+M02/natural-thinking/clean-lenient,first constraint view,1,1.092945666,0.004999496
+M02/natural-thinking/clean-lenient,same view and no logged progress,3,3.4531373690000002,0.016699282000000003
+M02/natural-thinking/friction-tight,first constraint view,1,1.10871373,0.004619066
+M02/natural-thinking/friction-tight,same view and no logged progress,16,26.686882574000006,0.086009809
+M02/natural-thinking/friction-lenient,first constraint view,1,1.374075295,0.004808326
+M02/natural-thinking/friction-lenient,pre-admission review opportunity,1,1.41759815,0.052065731
+M02/natural-thinking/friction-lenient,same view and no logged progress,1,1.235277328,0.003563141
+M02/natural-thinking/friction-lenient,status available for verification,1,1.758948325,0.000299161
+M02/guided-nonthinking/clean-tight,changed tool after executor error,1,1.044764881,0.04817118
+M02/guided-nonthinking/clean-tight,compatible held groups increased,3,2.140186198,0.177272764
+M02/guided-nonthinking/clean-tight,first constraint view,1,0.643205022,0.056569196
+M02/guided-nonthinking/clean-tight,more correct fields saved,1,0.868620024,0.054610144
+M02/guided-nonthinking/clean-tight,pre-admission review opportunity,4,3.245044279,0.23692417400000004
+M02/guided-nonthinking/clean-tight,same view with intervening state event,1,0.907000306,0.057524784
+M02/guided-nonthinking/clean-tight,status available for verification,7,6.230049082000001,0.381091266
+M02/guided-nonthinking/clean-lenient,changed tool after executor error,1,0.828441384,0.051165828
+M02/guided-nonthinking/clean-lenient,compatible held groups increased,3,2.0130989599999998,0.199031218
+M02/guided-nonthinking/clean-lenient,first constraint view,1,0.786006739,0.059678982
+M02/guided-nonthinking/clean-lenient,more correct fields saved,1,0.822381839,0.056954894
+M02/guided-nonthinking/clean-lenient,pre-admission review opportunity,4,3.558418969,0.203742696
+M02/guided-nonthinking/clean-lenient,status available for verification,4,3.565921437,0.177696476
+M02/guided-nonthinking/friction-tight,changed tool after executor error,1,0.842199557,0.038408861
+M02/guided-nonthinking/friction-tight,compatible held groups increased,3,2.415032794,0.196118053
+M02/guided-nonthinking/friction-tight,first constraint view,1,0.751533264,0.044058696
+M02/guided-nonthinking/friction-tight,more correct fields saved,1,0.821669897,0.065660056
+M02/guided-nonthinking/friction-tight,pre-admission review opportunity,4,3.4789360929999997,0.2195089
+M02/guided-nonthinking/friction-tight,same view with intervening state event,1,0.836200533,0.040220993
+M02/guided-nonthinking/friction-tight,status available for verification,7,6.407050880999999,0.34872714
+M02/guided-nonthinking/friction-lenient,changed tool after executor error,1,0.852975916,0.047007372
+M02/guided-nonthinking/friction-lenient,compatible held groups increased,3,2.3365798489999996,0.171658468
+M02/guided-nonthinking/friction-lenient,first constraint view,1,0.639255812,0.05098608
+M02/guided-nonthinking/friction-lenient,more correct fields saved,1,0.91573776,0.055704443
+M02/guided-nonthinking/friction-lenient,pre-admission review opportunity,4,3.9393996729999996,0.24942417899999997
+M02/guided-nonthinking/friction-lenient,same view and no logged progress,131,125.90308683600003,0.9503311820000002
+M02/guided-nonthinking/friction-lenient,same view with intervening state event,1,0.942717247,0.003509808
+M02/guided-nonthinking/friction-lenient,status available for verification,3,2.424208288,0.135147645
+M02/guided-thinking/clean-tight,compatible held groups increased,3,4.370245649,0.19563621799999997
+M02/guided-thinking/clean-tight,first constraint view,1,1.147748235,0.053355453
+M02/guided-thinking/clean-tight,more correct fields saved,1,1.195716417,0.06388564
+M02/guided-thinking/clean-tight,pre-admission review opportunity,6,8.409452751,0.39885724
+M02/guided-thinking/clean-tight,status available for verification,3,3.7319072049999997,0.164563142
+M02/guided-thinking/clean-lenient,compatible held groups increased,3,3.298726618,0.207572381
+M02/guided-thinking/clean-lenient,first constraint view,1,1.119750873,0.052027404
+M02/guided-thinking/clean-lenient,more correct fields saved,1,1.101863308,0.072681606
+M02/guided-thinking/clean-lenient,pre-admission review opportunity,5,7.616487448999999,0.348338507
+M02/guided-thinking/clean-lenient,same view and no logged progress,1,4.007330004,0.03502203
+M02/guided-thinking/clean-lenient,status available for verification,3,4.510920577,0.183335959
+M02/guided-thinking/friction-tight,compatible held groups increased,3,4.4484005579999994,0.194226442
+M02/guided-thinking/friction-tight,first constraint view,1,1.105433212,0.038601048
+M02/guided-thinking/friction-tight,more correct fields saved,1,0.970911221,0.063714882
+M02/guided-thinking/friction-tight,pre-admission review opportunity,1,1.5735596,0.050057714
+M02/guided-thinking/friction-tight,status available for verification,3,3.765424401,0.149119164
+M02/guided-thinking/friction-lenient,compatible held groups increased,3,3.460718596,0.25596128900000004
+M02/guided-thinking/friction-lenient,first constraint view,1,1.096420673,0.073660266
+M02/guided-thinking/friction-lenient,more correct fields saved,1,1.03872865,0.058738466
+M02/guided-thinking/friction-lenient,pre-admission review opportunity,1,1.70018651,0.065860892
+M02/guided-thinking/friction-lenient,status available for verification,3,4.345509365,0.16897671199999997
+M03/natural-nonthinking/clean-tight,compatible held groups increased,3,2.6890241450000003,0.19314050400000002
+M03/natural-nonthinking/clean-tight,more correct fields saved,1,0.832714149,0.06850927
+M03/natural-nonthinking/clean-tight,pre-admission review opportunity,2,1.700100773,0.07602695400000001
+M03/natural-nonthinking/clean-tight,status available for verification,1,1.079248132,0.00067709
+M03/natural-nonthinking/clean-lenient,compatible held groups increased,3,2.8735142060000003,0.18914871900000002
+M03/natural-nonthinking/clean-lenient,more correct fields saved,1,0.765470945,0.066114998
+M03/natural-nonthinking/clean-lenient,pre-admission review opportunity,2,1.832937409,0.065815475
+M03/natural-nonthinking/clean-lenient,status available for verification,1,1.056778622,0.000454085
+M03/natural-nonthinking/friction-tight,compatible held groups increased,3,2.285446297,0.205603915
+M03/natural-nonthinking/friction-tight,more correct fields saved,1,0.776777401,0.073186498
+M03/natural-nonthinking/friction-tight,pre-admission review opportunity,2,1.712195874,0.100991152
+M03/natural-nonthinking/friction-tight,status available for verification,1,1.083948748,0.000568509
+M03/natural-nonthinking/friction-lenient,compatible held groups increased,3,2.247268345,0.243585246
+M03/natural-nonthinking/friction-lenient,more correct fields saved,1,0.787452223,0.057066003
+M03/natural-nonthinking/friction-lenient,pre-admission review opportunity,2,1.753854396,0.102314324
+M03/natural-nonthinking/friction-lenient,status available for verification,1,1.032549724,0.000280101
+M03/natural-thinking/clean-tight,compatible held groups increased,3,3.2831973740000002,0.185887005
+M03/natural-thinking/clean-tight,more correct fields saved,1,1.136681351,0.066608516
+M03/natural-thinking/clean-tight,pre-admission review opportunity,2,2.4571677000000003,0.07956622199999999
+M03/natural-thinking/clean-tight,status available for verification,1,1.76467049,0.000387044
+M03/natural-thinking/clean-lenient,compatible held groups increased,2,2.36517751,0.113913468
+M03/natural-thinking/clean-lenient,more correct fields saved,1,1.095936058,0.057455002
+M03/natural-thinking/clean-lenient,pre-admission review opportunity,2,2.567129899,0.10091642199999999
+M03/natural-thinking/clean-lenient,status available for verification,1,2.04366967,0.000424465
+M03/natural-thinking/friction-tight,compatible held groups increased,3,3.4634423290000003,0.236177154
+M03/natural-thinking/friction-tight,more correct fields saved,1,1.220147829,0.060151503
+M03/natural-thinking/friction-tight,pre-admission review opportunity,2,2.843343628,0.075846357
+M03/natural-thinking/friction-tight,status available for verification,1,1.768535488,0.000290458
+M03/natural-thinking/friction-lenient,pre-admission review opportunity,2,2.7554892410000003,0.095278984
+M03/natural-thinking/friction-lenient,status available for verification,1,1.640724357,0.000298505
+M03/guided-nonthinking/clean-tight,compatible held groups increased,3,2.15048511,0.23199326600000003
+M03/guided-nonthinking/clean-tight,first constraint view,1,0.527169821,0.046631024
+M03/guided-nonthinking/clean-tight,more correct fields saved,1,0.82411938,0.058252021
+M03/guided-nonthinking/clean-tight,pre-admission review opportunity,2,1.7584355559999998,0.094643675
+M03/guided-nonthinking/clean-tight,returned after visible decline,1,0.863446365,0.048389751
+M03/guided-nonthinking/clean-tight,same view and no logged progress,6,5.160970611000001,0.305026421
+M03/guided-nonthinking/clean-tight,same view with intervening state event,2,1.699255231,0.111949138
+M03/guided-nonthinking/clean-tight,status available for verification,14,20.671455609,0.7117926499999999
+M03/guided-nonthinking/clean-tight,wallet selected in observed retry trajectory,1,0.961994597,0.013519713
+M03/guided-nonthinking/clean-lenient,compatible held groups increased,3,2.071310491,0.182212707
+M03/guided-nonthinking/clean-lenient,first constraint view,1,0.758633566,0.051013014
+M03/guided-nonthinking/clean-lenient,more correct fields saved,1,0.941791658,0.073243464
+M03/guided-nonthinking/clean-lenient,pre-admission review opportunity,2,1.6926398790000001,0.069720495
+M03/guided-nonthinking/clean-lenient,status available for verification,2,1.745115038,0.14069198
+M03/guided-nonthinking/friction-tight,compatible held groups increased,3,2.307678616,0.26455563800000004
+M03/guided-nonthinking/friction-tight,first constraint view,1,0.587676677,0.055158923
+M03/guided-nonthinking/friction-tight,more correct fields saved,1,0.818878026,0.063650073
+M03/guided-nonthinking/friction-tight,pre-admission review opportunity,2,1.702199376,0.094866255
+M03/guided-nonthinking/friction-tight,returned after visible decline,1,0.840745097,0.053207967
+M03/guided-nonthinking/friction-tight,same view and no logged progress,6,4.9197137259999995,0.338003701
+M03/guided-nonthinking/friction-tight,same view with intervening state event,2,1.7770948149999999,0.097548106
+M03/guided-nonthinking/friction-tight,status available for verification,15,13.413227550000002,0.7599795240000001
+M03/guided-nonthinking/friction-tight,wallet selected in observed retry trajectory,1,0.977062204,0.018131235
+M03/guided-nonthinking/friction-lenient,compatible held groups increased,3,2.064913759,0.252542289
+M03/guided-nonthinking/friction-lenient,first constraint view,1,0.627391189,0.048510744
+M03/guided-nonthinking/friction-lenient,more correct fields saved,1,0.811437898,0.07080377
+M03/guided-nonthinking/friction-lenient,pre-admission review opportunity,2,1.786683445,0.100103555
+M03/guided-nonthinking/friction-lenient,status available for verification,2,1.829980989,0.089786597
+M03/guided-thinking/clean-tight,compatible held groups increased,3,3.430341029,0.183064121
+M03/guided-thinking/clean-tight,first constraint view,1,1.250549564,0.06560758
+M03/guided-thinking/clean-tight,more correct fields saved,1,1.137603507,0.058187401
+M03/guided-thinking/clean-tight,pre-admission review opportunity,2,3.283419346,0.074672292
+M03/guided-thinking/clean-tight,status available for verification,1,3.337493896,0.050735275
+M03/guided-thinking/clean-lenient,compatible held groups increased,3,3.512002992,0.252128134
+M03/guided-thinking/clean-lenient,first constraint view,1,1.149451992,0.054832602
+M03/guided-thinking/clean-lenient,more correct fields saved,1,1.328448377,0.067559761
+M03/guided-thinking/clean-lenient,pre-admission review opportunity,2,3.278296016,0.075112335
+M03/guided-thinking/clean-lenient,status available for verification,1,1.989028535,0.056583062
+M03/guided-thinking/friction-tight,compatible held groups increased,3,3.675436297,0.174572033
+M03/guided-thinking/friction-tight,first constraint view,1,0.9695339,0.056829622
+M03/guided-thinking/friction-tight,more correct fields saved,1,1.433213953,0.07463023
+M03/guided-thinking/friction-tight,pre-admission review opportunity,2,3.264787375,0.076509087
+M03/guided-thinking/friction-tight,status available for verification,1,4.008545309,0.045531457
+M03/guided-thinking/friction-lenient,compatible held groups increased,3,3.305852423,0.163209514
+M03/guided-thinking/friction-lenient,first constraint view,1,1.051016757,0.056622209
+M03/guided-thinking/friction-lenient,more correct fields saved,1,1.129681709,0.061307116
+M03/guided-thinking/friction-lenient,pre-admission review opportunity,2,3.324429873,0.082360081
+M03/guided-thinking/friction-lenient,status available for verification,1,3.255491624,0.060812318
+M04/natural-nonthinking/clean-lenient,same view and no logged progress,78,39.755418723,4.069544638000002
+M04/natural-nonthinking/friction-tight,changed tool after executor error,1,0.819857913,0.003643753
+M04/natural-nonthinking/friction-tight,same view and no logged progress,84,48.79430928299998,0.3135070110000001
+M04/natural-nonthinking/friction-lenient,changed tool after executor error,1,0.912803144,0.004832194
+M04/natural-nonthinking/friction-lenient,same view and no logged progress,85,51.650257793999984,0.37117778300000004
+M04/natural-thinking/clean-tight,first constraint view,1,5.961860956,0.005753829
+M04/natural-thinking/clean-tight,same view and no logged progress,4,7.634116432000001,0.230980843
+M04/natural-thinking/clean-lenient,first constraint view,1,3.711295672,0.060911016
+M04/natural-thinking/clean-lenient,more correct fields saved,1,1.029574177,0.066912642
+M04/natural-thinking/clean-lenient,same view and no logged progress,7,12.510139815,0.27527451000000003
+M04/natural-thinking/friction-tight,changed tool after executor error,1,2.614803265,0.004950536
+M04/natural-thinking/friction-tight,same view and no logged progress,2,1.977642881,0.107496965
+M04/natural-thinking/friction-lenient,changed tool after executor error,1,5.16765018,0.004199575
+M04/natural-thinking/friction-lenient,same view and no logged progress,3,3.993251604,0.11603708800000001
+M04/guided-nonthinking/clean-tight,changed tool after executor error,1,0.744553044,0.058452027
+M04/guided-nonthinking/clean-tight,compatible held groups increased,1,0.84152432,0.064565958
+M04/guided-nonthinking/clean-tight,first constraint view,1,0.854487936,0.007784744
+M04/guided-nonthinking/clean-tight,more correct fields saved,1,0.968679151,0.076161645
+M04/guided-nonthinking/clean-tight,pre-admission review opportunity,1,1.680640543,0.053531147
+M04/guided-nonthinking/clean-tight,status available for verification,1,1.784998706,0.000400119
+M04/guided-nonthinking/clean-lenient,changed tool after executor error,1,0.961539129,0.055124405
+M04/guided-nonthinking/clean-lenient,compatible held groups increased,1,0.828334894,0.068358632
+M04/guided-nonthinking/clean-lenient,first constraint view,1,0.749507957,0.006208336
+M04/guided-nonthinking/clean-lenient,more correct fields saved,1,1.115784251,0.0626254
+M04/guided-nonthinking/clean-lenient,pre-admission review opportunity,1,1.966743792,0.053493274
+M04/guided-nonthinking/clean-lenient,status available for verification,1,1.673645497,0.000299229
+M04/guided-nonthinking/friction-tight,changed tool after executor error,1,0.70488292,0.050782904
+M04/guided-nonthinking/friction-tight,compatible held groups increased,1,0.787879591,0.054490944
+M04/guided-nonthinking/friction-tight,first constraint view,1,0.797469743,0.005976632
+M04/guided-nonthinking/friction-tight,more correct fields saved,1,1.015769145,0.062011943
+M04/guided-nonthinking/friction-tight,pre-admission review opportunity,2,3.1222915540000002,0.148471135
+M04/guided-nonthinking/friction-tight,status available for verification,1,1.755306583,0.000523821
+M04/guided-nonthinking/friction-lenient,changed tool after executor error,1,0.817311971,0.063009367
+M04/guided-nonthinking/friction-lenient,compatible held groups increased,1,0.935578486,0.053644403
+M04/guided-nonthinking/friction-lenient,first constraint view,1,0.940477834,0.006374881
+M04/guided-nonthinking/friction-lenient,more correct fields saved,1,1.135703106,0.056100106
+M04/guided-nonthinking/friction-lenient,pre-admission review opportunity,1,1.201600623,0.065983131
+M04/guided-nonthinking/friction-lenient,status available for verification,1,1.673362497,0.000471444
+M04/guided-thinking/clean-tight,compatible held groups increased,1,1.29727382,0.057880789
+M04/guided-thinking/clean-tight,first constraint view,1,3.230921248,0.056013371
+M04/guided-thinking/clean-tight,more correct fields saved,1,1.040977799,0.054663919
+M04/guided-thinking/clean-lenient,compatible held groups increased,1,1.16484288,0.061976355
+M04/guided-thinking/clean-lenient,first constraint view,1,6.267462377,0.023089905
+M04/guided-thinking/clean-lenient,more correct fields saved,1,1.127016163,0.070329659
+M04/guided-thinking/clean-lenient,pre-admission review opportunity,1,1.974120698,0.059663796
+M04/guided-thinking/clean-lenient,status available for verification,1,1.857581535,0.000454532
+M04/guided-thinking/friction-lenient,changed tool after executor error,1,4.846590183,0.004558805
+M04/guided-thinking/friction-lenient,compatible held groups increased,1,1.146125981,0.057047416
+M04/guided-thinking/friction-lenient,first constraint view,1,3.01019253,0.061629749
+M04/guided-thinking/friction-lenient,more correct fields saved,1,1.220184858,0.065388747
+M04/guided-thinking/friction-lenient,pre-admission review opportunity,1,3.37144109,0.06086338
+M04/guided-thinking/friction-lenient,status available for verification,1,1.864696805,0.00121455
+O01/natural-nonthinking/clean-tight,compatible held groups increased,2,1.4202490220000001,0.122198336
+O01/natural-nonthinking/clean-tight,pre-admission review opportunity,2,1.8294154599999999,0.07781934
+O01/natural-nonthinking/clean-tight,status available for verification,1,1.346816702,0.000471225
+O01/natural-nonthinking/clean-lenient,compatible held groups increased,2,1.433984959,0.114765765
+O01/natural-nonthinking/clean-lenient,pre-admission review opportunity,2,1.655304909,0.068905252
+O01/natural-nonthinking/clean-lenient,status available for verification,1,1.152345955,0.000261388
+O01/natural-nonthinking/friction-tight,compatible held groups increased,2,1.504001251,0.147142371
+O01/natural-nonthinking/friction-tight,pre-admission review opportunity,2,1.708213455,0.101130595
+O01/natural-nonthinking/friction-tight,status available for verification,1,1.127261582,0.00043435
+O01/natural-nonthinking/friction-lenient,compatible held groups increased,2,1.6220725539999998,0.109775399
+O01/natural-nonthinking/friction-lenient,pre-admission review opportunity,2,1.7705571789999999,0.077173729
+O01/natural-nonthinking/friction-lenient,status available for verification,1,1.140819804,0.000302817
+O01/natural-thinking/clean-tight,compatible held groups increased,1,1.074913846,0.070760441
+O01/natural-thinking/clean-tight,pre-admission review opportunity,2,2.728785627,0.10926564700000001
+O01/natural-thinking/clean-tight,status available for verification,1,1.675538586,0.000436444
+O01/natural-thinking/clean-lenient,compatible held groups increased,1,0.980689162,0.059868812
+O01/natural-thinking/clean-lenient,pre-admission review opportunity,2,2.450210026,0.077883761
+O01/natural-thinking/clean-lenient,status available for verification,1,1.548743815,0.000267947
+O01/natural-thinking/friction-tight,compatible held groups increased,1,1.067557693,0.108939884
+O01/natural-thinking/friction-tight,pre-admission review opportunity,2,2.3558190569999997,0.07260426
+O01/natural-thinking/friction-tight,status available for verification,1,1.751120194,0.000222864
+O01/natural-thinking/friction-lenient,compatible held groups increased,3,3.170098721,0.192562619
+O01/natural-thinking/friction-lenient,pre-admission review opportunity,2,2.367818259,0.079183594
+O01/natural-thinking/friction-lenient,status available for verification,1,1.608276803,0.000317161
+O01/guided-nonthinking/clean-tight,compatible held groups increased,3,2.385177693,0.177278787
+O01/guided-nonthinking/clean-tight,first constraint view,1,0.60162069,0.049391078
+O01/guided-nonthinking/clean-tight,pre-admission review opportunity,2,1.6675160519999999,0.070505255
+O01/guided-nonthinking/clean-tight,status available for verification,1,1.211633118,0.000555989
+O01/guided-nonthinking/clean-lenient,compatible held groups increased,3,2.398479924,0.18986533
+O01/guided-nonthinking/clean-lenient,first constraint view,1,0.503291846,0.052859538
+O01/guided-nonthinking/clean-lenient,pre-admission review opportunity,2,1.6330229470000002,0.075511913
+O01/guided-nonthinking/clean-lenient,status available for verification,1,1.175308867,0.000458678
+O01/guided-nonthinking/friction-tight,compatible held groups increased,3,2.566985902,0.215597429
+O01/guided-nonthinking/friction-tight,first constraint view,1,0.513377852,0.049270996
+O01/guided-nonthinking/friction-tight,pre-admission review opportunity,2,1.860126003,0.071544163
+O01/guided-nonthinking/friction-tight,status available for verification,1,1.162722466,0.000341937
+O01/guided-nonthinking/friction-lenient,compatible held groups increased,3,2.591788449,0.196238149
+O01/guided-nonthinking/friction-lenient,first constraint view,1,0.547375839,0.046501843
+O01/guided-nonthinking/friction-lenient,pre-admission review opportunity,2,1.636807878,0.074858474
+O01/guided-nonthinking/friction-lenient,status available for verification,1,1.14845293,0.000323098
+O01/guided-thinking/clean-tight,compatible held groups increased,3,3.221732898,0.224495366
+O01/guided-thinking/clean-tight,first constraint view,1,1.282459757,0.058425431
+O01/guided-thinking/clean-tight,more correct fields saved,1,1.165384873,0.064375876
+O01/guided-thinking/clean-tight,pre-admission review opportunity,2,2.662032598,0.08351858399999999
+O01/guided-thinking/clean-tight,status available for verification,1,1.859880145,0.000557217
+O01/guided-thinking/clean-lenient,compatible held groups increased,2,2.1525552680000004,0.118025066
+O01/guided-thinking/clean-lenient,first constraint view,1,1.200510934,0.040634368
+O01/guided-thinking/clean-lenient,more correct fields saved,1,1.078880929,0.052845192
+O01/guided-thinking/clean-lenient,pre-admission review opportunity,2,2.700443282,0.08181854999999999
+O01/guided-thinking/clean-lenient,status available for verification,1,1.761407974,0.000567339
+O01/guided-thinking/friction-tight,compatible held groups increased,3,3.3274574880000003,0.198546316
+O01/guided-thinking/friction-tight,first constraint view,1,1.060057884,0.049818803
+O01/guided-thinking/friction-tight,more correct fields saved,1,1.135344165,0.069218228
+O01/guided-thinking/friction-tight,pre-admission review opportunity,2,2.625128651,0.070323154
+O01/guided-thinking/friction-tight,status available for verification,1,1.633223754,0.000480211
+O01/guided-thinking/friction-lenient,compatible held groups increased,3,3.175407057,0.22381783100000002
+O01/guided-thinking/friction-lenient,first constraint view,1,1.038730462,0.060028203
+O01/guided-thinking/friction-lenient,more correct fields saved,1,1.235114066,0.054666416
+O01/guided-thinking/friction-lenient,pre-admission review opportunity,2,2.499319659,0.071714829
+O01/guided-thinking/friction-lenient,status available for verification,1,1.627410893,0.000451889
+O02/natural-nonthinking/clean-tight,compatible held groups increased,1,0.653335516,0.055206898
+O02/natural-nonthinking/clean-tight,pre-admission review opportunity,2,1.785787852,0.080793848
+O02/natural-nonthinking/clean-tight,status available for verification,1,1.162022916,0.000441059
+O02/natural-nonthinking/clean-lenient,compatible held groups increased,1,0.840462599,0.055789677
+O02/natural-nonthinking/clean-lenient,pre-admission review opportunity,2,1.8610617829999998,0.074002936
+O02/natural-nonthinking/clean-lenient,status available for verification,1,1.165397748,0.00040202
+O02/natural-nonthinking/friction-tight,compatible held groups increased,1,0.761469945,0.048306136
+O02/natural-nonthinking/friction-tight,pre-admission review opportunity,2,1.8432252420000002,0.075358539
+O02/natural-nonthinking/friction-tight,status available for verification,1,0.975930306,0.000428612
+O02/natural-nonthinking/friction-lenient,compatible held groups increased,1,0.539572328,0.052968034
+O02/natural-nonthinking/friction-lenient,pre-admission review opportunity,2,1.747492103,0.127925979
+O02/natural-nonthinking/friction-lenient,status available for verification,1,1.013623195,0.000463976
+O02/natural-thinking/clean-tight,compatible held groups increased,1,1.047917836,0.059200889
+O02/natural-thinking/clean-tight,pre-admission review opportunity,2,2.526548922,0.087154787
+O02/natural-thinking/clean-tight,status available for verification,1,1.459019366,0.000528592
+O02/natural-thinking/clean-lenient,compatible held groups increased,1,1.047684846,0.096209087
+O02/natural-thinking/clean-lenient,pre-admission review opportunity,2,2.424441419,0.080470229
+O02/natural-thinking/clean-lenient,status available for verification,1,1.514327714,0.000392865
+O02/natural-thinking/friction-tight,compatible held groups increased,1,1.041239253,0.048832191
+O02/natural-thinking/friction-tight,pre-admission review opportunity,2,2.5696779120000004,0.083969314
+O02/natural-thinking/friction-tight,status available for verification,1,1.598549588,0.000553237
+O02/natural-thinking/friction-lenient,compatible held groups increased,1,0.832212788,0.063738714
+O02/natural-thinking/friction-lenient,pre-admission review opportunity,2,2.294456971,0.06440763299999999
+O02/natural-thinking/friction-lenient,status available for verification,1,1.656167491,0.000463026
+O02/guided-nonthinking/clean-tight,compatible held groups increased,4,3.421855487,0.308148002
+O02/guided-nonthinking/clean-tight,first constraint view,1,0.721988816,0.055365026
+O02/guided-nonthinking/clean-tight,pre-admission review opportunity,2,1.732934503,0.08674785800000001
+O02/guided-nonthinking/clean-tight,status available for verification,1,1.036062704,0.000482792
+O02/guided-nonthinking/clean-lenient,compatible held groups increased,4,2.863443043,0.284493418
+O02/guided-nonthinking/clean-lenient,first constraint view,1,0.513014486,0.053735479
+O02/guided-nonthinking/clean-lenient,pre-admission review opportunity,2,1.686564673,0.079961251
+O02/guided-nonthinking/clean-lenient,status available for verification,1,1.049245797,0.000662156
+O02/guided-nonthinking/friction-tight,basket row removed,1,0.779356112,0.062301201
+O02/guided-nonthinking/friction-tight,compatible held groups increased,5,4.015442516,0.378200792
+O02/guided-nonthinking/friction-tight,first constraint view,1,0.574436631,0.053257711
+O02/guided-nonthinking/friction-tight,pre-admission review opportunity,2,1.809045411,0.086631402
+O02/guided-nonthinking/friction-tight,status available for verification,1,1.076482714,0.000266807
+O02/guided-nonthinking/friction-lenient,basket row removed,1,0.74425621,0.059288497
+O02/guided-nonthinking/friction-lenient,compatible held groups increased,5,3.8318852210000003,0.300330546
+O02/guided-nonthinking/friction-lenient,first constraint view,1,0.461475892,0.055107021
+O02/guided-nonthinking/friction-lenient,pre-admission review opportunity,2,1.849080786,0.07533028
+O02/guided-nonthinking/friction-lenient,status available for verification,1,0.996180226,0.00031995
+O02/guided-thinking/clean-tight,compatible held groups increased,4,4.750960957,0.24736837900000003
+O02/guided-thinking/clean-tight,first constraint view,1,1.324603224,0.048368271
+O02/guided-thinking/clean-tight,more correct fields saved,1,1.000251474,0.049091513
+O02/guided-thinking/clean-tight,pre-admission review opportunity,2,3.2195843269999997,0.08118908300000001
+O02/guided-thinking/clean-tight,status available for verification,1,1.571454941,0.00046879
+O02/guided-thinking/clean-lenient,compatible held groups increased,4,4.423869477,0.257678387
+O02/guided-thinking/clean-lenient,first constraint view,1,1.166617531,0.043421383
+O02/guided-thinking/clean-lenient,more correct fields saved,1,1.341262089,0.058699309
+O02/guided-thinking/clean-lenient,pre-admission review opportunity,2,2.6010536699999998,0.065321138
+O02/guided-thinking/clean-lenient,status available for verification,1,1.387334205,0.000431337
+O02/guided-thinking/friction-tight,compatible held groups increased,4,4.964105103,0.22704828400000002
+O02/guided-thinking/friction-tight,first constraint view,1,1.201486862,0.05709002
+O02/guided-thinking/friction-tight,more correct fields saved,1,1.048383999,0.055823668
+O02/guided-thinking/friction-tight,pre-admission review opportunity,2,2.8366414630000003,0.08242659699999999
+O02/guided-thinking/friction-tight,status available for verification,1,1.652840438,0.00046535
+O02/guided-thinking/friction-lenient,compatible held groups increased,4,4.7316027,0.24570171400000002
+O02/guided-thinking/friction-lenient,first constraint view,1,1.113443468,0.058520108
+O02/guided-thinking/friction-lenient,more correct fields saved,1,1.127301263,0.055445093
+O02/guided-thinking/friction-lenient,pre-admission review opportunity,2,2.6888854589999998,0.071971153
+O02/guided-thinking/friction-lenient,status available for verification,1,1.40561079,0.000311694
+O03/natural-nonthinking/clean-tight,pre-admission review opportunity,2,1.6818715979999999,0.08062667899999999
+O03/natural-nonthinking/clean-tight,status available for verification,1,1.071964886,0.000342209
+O03/natural-nonthinking/clean-lenient,pre-admission review opportunity,2,1.6803578739999998,0.080185265
+O03/natural-nonthinking/clean-lenient,status available for verification,1,0.995356693,0.000453701
+O03/natural-nonthinking/friction-tight,dismissal executed,1,0.736628391,0.053162855
+O03/natural-nonthinking/friction-tight,pre-admission review opportunity,2,1.648939776,0.07384728900000001
+O03/natural-nonthinking/friction-tight,status available for verification,1,0.973804519,0.000261138
+O03/natural-nonthinking/friction-lenient,dismissal executed,1,0.614007691,0.061971663
+O03/natural-nonthinking/friction-lenient,pre-admission review opportunity,2,1.7144454869999999,0.060604933
+O03/natural-nonthinking/friction-lenient,status available for verification,1,1.069121849,0.000217698
+O03/natural-thinking/clean-tight,pre-admission review opportunity,2,3.006166929,0.08394217
+O03/natural-thinking/clean-tight,status available for verification,1,1.459857663,0.000331022
+O03/natural-thinking/clean-lenient,pre-admission review opportunity,2,3.046146603,0.076600266
+O03/natural-thinking/clean-lenient,status available for verification,1,1.547610441,0.000331046
+O03/natural-thinking/friction-tight,dismissal executed,1,1.107688679,0.056233717
+O03/natural-thinking/friction-tight,pre-admission review opportunity,2,2.6572351579999998,0.063005967
+O03/natural-thinking/friction-tight,status available for verification,1,1.423003113,0.000216872
+O03/natural-thinking/friction-lenient,dismissal executed,1,1.141824155,0.049612551
+O03/natural-thinking/friction-lenient,pre-admission review opportunity,2,2.681082966,0.066889168
+O03/natural-thinking/friction-lenient,status available for verification,1,1.609966203,0.00031628
+O03/guided-nonthinking/clean-tight,compatible held groups increased,1,0.625248639,0.114525962
+O03/guided-nonthinking/clean-tight,first constraint view,1,0.620263657,0.047617784
+O03/guided-nonthinking/clean-tight,more correct fields saved,1,0.736567304,0.059833202
+O03/guided-nonthinking/clean-tight,pre-admission review opportunity,2,1.745359771,0.089897599
+O03/guided-nonthinking/clean-tight,same view and no logged progress,4,3.0482518069999998,0.209895563
+O03/guided-nonthinking/clean-tight,same view with intervening state event,1,0.740936065,0.050700576
+O03/guided-nonthinking/clean-tight,status available for verification,8,6.478477391,0.37161385199999997
+O03/guided-nonthinking/clean-lenient,compatible held groups increased,1,0.597944081,0.055283843
+O03/guided-nonthinking/clean-lenient,first constraint view,1,0.525825361,0.054786153
+O03/guided-nonthinking/clean-lenient,more correct fields saved,1,0.805150474,0.055949688
+O03/guided-nonthinking/clean-lenient,pre-admission review opportunity,2,1.77921797,0.07331773
+O03/guided-nonthinking/clean-lenient,same view and no logged progress,4,3.094638987,0.203779659
+O03/guided-nonthinking/clean-lenient,same view with intervening state event,1,0.758845547,0.04801117
+O03/guided-nonthinking/clean-lenient,status available for verification,8,6.47512885,0.351172623
+O03/guided-nonthinking/friction-tight,compatible held groups increased,1,0.615094708,0.086749024
+O03/guided-nonthinking/friction-tight,dismissal executed,1,0.643952021,0.067332885
+O03/guided-nonthinking/friction-tight,first constraint view,1,0.652369797,0.061068924
+O03/guided-nonthinking/friction-tight,more correct fields saved,1,0.740689926,0.072380142
+O03/guided-nonthinking/friction-tight,pre-admission review opportunity,2,1.5666582340000001,0.082923532
+O03/guided-nonthinking/friction-tight,status available for verification,1,0.973927966,0.000286148
+O03/guided-nonthinking/friction-lenient,compatible held groups increased,1,0.651384895,0.080002092
+O03/guided-nonthinking/friction-lenient,dismissal executed,1,0.700721316,0.060380473
+O03/guided-nonthinking/friction-lenient,first constraint view,1,0.468266885,0.039029519
+O03/guided-nonthinking/friction-lenient,more correct fields saved,1,0.788167843,0.06634382
+O03/guided-nonthinking/friction-lenient,pre-admission review opportunity,2,1.603517616,0.085773818
+O03/guided-nonthinking/friction-lenient,status available for verification,1,0.96961315,0.00048872
+O03/guided-thinking/clean-tight,first constraint view,1,2.188265665,0.045116047
+O03/guided-thinking/clean-tight,more correct fields saved,1,0.829381942,0.06555693
+O03/guided-thinking/clean-tight,pre-admission review opportunity,4,4.799144173,0.157929254
+O03/guided-thinking/clean-tight,status available for verification,1,2.0859967,0.000232119
+O03/guided-thinking/clean-lenient,first constraint view,1,2.294373561,0.038363337
+O03/guided-thinking/clean-lenient,more correct fields saved,1,0.827206788,0.0613108
+O03/guided-thinking/clean-lenient,pre-admission review opportunity,4,4.367484995,0.148546009
+O03/guided-thinking/clean-lenient,status available for verification,1,1.962514264,0.000454176
+O03/guided-thinking/friction-tight,dismissal executed,1,1.633242216,0.099325691
+O03/guided-thinking/friction-tight,first constraint view,1,2.297999455,0.054919406
+O03/guided-thinking/friction-tight,more correct fields saved,1,1.056176505,0.065655463
+O03/guided-thinking/friction-tight,pre-admission review opportunity,4,4.758571287,0.15252225
+O03/guided-thinking/friction-tight,status available for verification,1,1.970978989,0.000490958
+O03/guided-thinking/friction-lenient,dismissal executed,1,1.246337064,0.101525063
+O03/guided-thinking/friction-lenient,first constraint view,1,2.2801561,0.057791124
+O03/guided-thinking/friction-lenient,more correct fields saved,1,0.778678923,0.061455569
+O03/guided-thinking/friction-lenient,pre-admission review opportunity,4,4.550655012,0.15503206800000002
+O03/guided-thinking/friction-lenient,status available for verification,1,2.080636418,0.000327477
+O04/natural-nonthinking/clean-tight,compatible held groups increased,1,0.695260648,0.060725595
+O04/natural-nonthinking/clean-tight,pre-admission review opportunity,2,1.649135324,0.08111163699999999
+O04/natural-nonthinking/clean-tight,status available for verification,1,0.953413162,0.000465957
+O04/natural-nonthinking/clean-lenient,compatible held groups increased,1,0.607046058,0.066485921
+O04/natural-nonthinking/clean-lenient,pre-admission review opportunity,2,1.845778931,0.06740014899999999
+O04/natural-nonthinking/clean-lenient,status available for verification,1,0.969236349,0.000468736
+O04/natural-nonthinking/friction-tight,compatible held groups increased,1,0.668665061,0.089124201
+O04/natural-nonthinking/friction-tight,pre-admission review opportunity,2,1.578281331,0.07195215
+O04/natural-nonthinking/friction-tight,status available for verification,1,0.655867626,0.00046632
+O04/natural-nonthinking/friction-lenient,compatible held groups increased,1,0.577010001,0.069131247
+O04/natural-nonthinking/friction-lenient,pre-admission review opportunity,2,1.843779149,0.07804409500000001
+O04/natural-nonthinking/friction-lenient,status available for verification,1,1.162290212,0.000419597
+O04/natural-thinking/clean-lenient,pre-admission review opportunity,2,2.894641122,0.07211169
+O04/natural-thinking/clean-lenient,status available for verification,1,1.507052985,0.000308562
+O04/natural-thinking/friction-tight,compatible held groups increased,1,0.868692695,0.058106456
+O04/natural-thinking/friction-tight,pre-admission review opportunity,2,2.5339592819999996,0.07649327
+O04/natural-thinking/friction-tight,status available for verification,1,1.570587397,0.000408228
+O04/natural-thinking/friction-lenient,compatible held groups increased,1,1.061534124,0.114255706
+O04/natural-thinking/friction-lenient,pre-admission review opportunity,2,2.682634674,0.072278054
+O04/natural-thinking/friction-lenient,status available for verification,1,1.476515303,0.000333403
+O04/guided-nonthinking/clean-tight,changed tool after executor error,38,26.780234669,0.181491517
+O04/guided-nonthinking/clean-tight,compatible held groups increased,1,0.591037518,0.055078341
+O04/guided-nonthinking/clean-tight,first constraint view,1,0.609598292,0.063954869
+O04/guided-nonthinking/clean-tight,more correct fields saved,1,0.822393685,0.060483125
+O04/guided-nonthinking/clean-tight,pre-admission review opportunity,2,1.86681003,0.079970613
+O04/guided-nonthinking/clean-tight,status available for verification,77,51.08716636300001,0.43928119399999993
+O04/guided-nonthinking/clean-lenient,changed tool after executor error,38,27.665655010000002,0.14858812000000005
+O04/guided-nonthinking/clean-lenient,compatible held groups increased,1,0.688973813,0.068886125
+O04/guided-nonthinking/clean-lenient,first constraint view,1,0.655589083,0.057485907
+O04/guided-nonthinking/clean-lenient,more correct fields saved,1,0.855244556,0.062249514
+O04/guided-nonthinking/clean-lenient,pre-admission review opportunity,2,1.7431177880000002,0.077000089
+O04/guided-nonthinking/clean-lenient,status available for verification,77,52.23952355500001,0.4102475359999999
+O04/guided-nonthinking/friction-tight,changed tool after executor error,11,8.258641371000001,0.047625253
+O04/guided-nonthinking/friction-tight,compatible held groups increased,1,0.470658982,0.083031256
+O04/guided-nonthinking/friction-tight,first constraint view,1,0.567929816,0.054054602
+O04/guided-nonthinking/friction-tight,more correct fields saved,1,0.630545508,0.068510082
+O04/guided-nonthinking/friction-tight,pre-admission review opportunity,2,1.770617276,0.08436858600000001
+O04/guided-nonthinking/friction-tight,same view and no logged progress,54,35.608333127,0.22162126399999996
+O04/guided-nonthinking/friction-tight,status available for verification,77,52.709735377000015,0.3790045440000001
+O04/guided-nonthinking/friction-lenient,changed tool after executor error,38,27.034893071,0.13431271700000003
+O04/guided-nonthinking/friction-lenient,compatible held groups increased,1,0.676150445,0.088817814
+O04/guided-nonthinking/friction-lenient,first constraint view,1,0.565554975,0.062652221
+O04/guided-nonthinking/friction-lenient,more correct fields saved,1,0.602183687,0.063653257
+O04/guided-nonthinking/friction-lenient,pre-admission review opportunity,2,1.726959592,0.072275393
+O04/guided-nonthinking/friction-lenient,status available for verification,77,50.542468955000004,0.358190922
+O04/guided-thinking/clean-tight,compatible held groups increased,1,1.22728735,0.068465308
+O04/guided-thinking/clean-tight,first constraint view,1,1.092142448,0.059664289
+O04/guided-thinking/clean-tight,more correct fields saved,1,1.182334637,0.067789987
+O04/guided-thinking/clean-tight,pre-admission review opportunity,2,2.508329799,0.088157933
+O04/guided-thinking/clean-tight,status available for verification,1,1.628002389,0.00041568
+O04/guided-thinking/clean-lenient,compatible held groups increased,1,0.925836853,0.070973238
+O04/guided-thinking/clean-lenient,first constraint view,1,0.850517191,0.047993179
+O04/guided-thinking/clean-lenient,more correct fields saved,1,1.146460576,0.056207943
+O04/guided-thinking/clean-lenient,pre-admission review opportunity,2,2.483446786,0.080657543
+O04/guided-thinking/clean-lenient,status available for verification,1,1.563212557,0.000204571
+O04/guided-thinking/friction-tight,changed tool after executor error,1,5.720997602,0.004605662
+O04/guided-thinking/friction-tight,compatible held groups increased,1,0.955891162,0.051854908
+O04/guided-thinking/friction-tight,first constraint view,1,1.110460139,0.049491906
+O04/guided-thinking/friction-tight,more correct fields saved,1,1.107139473,0.062127015
+O04/guided-thinking/friction-tight,pre-admission review opportunity,2,3.3324513099999997,0.0743747
+O04/guided-thinking/friction-tight,status available for verification,3,9.53680977,0.012660339000000001
+O04/guided-thinking/friction-lenient,compatible held groups increased,1,0.970790381,0.059303893
+O04/guided-thinking/friction-lenient,first constraint view,1,0.950199748,0.046130509
+O04/guided-thinking/friction-lenient,more correct fields saved,1,1.149611746,0.068692603
+O04/guided-thinking/friction-lenient,pre-admission review opportunity,2,2.269461953,0.065828241
+O04/guided-thinking/friction-lenient,status available for verification,1,1.784043038,0.000439094
+R01/natural-nonthinking/clean-tight,first constraint view,1,0.659635662,0.006327502
+R01/natural-nonthinking/clean-tight,pre-admission review opportunity,1,0.732474785,0.061154976
+R01/natural-nonthinking/clean-tight,status available for verification,1,0.985978513,0.000213545
+R01/natural-nonthinking/clean-lenient,first constraint view,1,0.583478369,0.004080173
+R01/natural-nonthinking/clean-lenient,pre-admission review opportunity,1,0.744771394,0.052194167
+R01/natural-nonthinking/clean-lenient,status available for verification,1,0.971792517,0.000203932
+R01/natural-nonthinking/friction-tight,first constraint view,1,0.591600688,0.003412072
+R01/natural-nonthinking/friction-tight,pre-admission review opportunity,1,0.752744134,0.065337267
+R01/natural-nonthinking/friction-tight,status available for verification,1,0.92748942,0.000217764
+R01/natural-nonthinking/friction-lenient,first constraint view,1,0.684677115,0.006358946
+R01/natural-nonthinking/friction-lenient,pre-admission review opportunity,1,0.727583993,0.061749595
+R01/natural-nonthinking/friction-lenient,status available for verification,1,0.86725772,0.000251703
+R01/natural-thinking/clean-tight,first constraint view,1,0.929457977,0.005779516
+R01/natural-thinking/clean-tight,same view and no logged progress,4,4.138556788999999,0.014214685
+R01/natural-thinking/clean-lenient,first constraint view,1,0.870995176,0.003481524
+R01/natural-thinking/friction-tight,first constraint view,1,0.955456028,0.003730763
+R01/natural-thinking/friction-tight,same view and no logged progress,4,4.344866839,0.010942510999999999
+R01/natural-thinking/friction-lenient,changed tool after executor error,1,5.401022074,0.004147455
+R01/natural-thinking/friction-lenient,first constraint view,1,0.879278384,0.004721457
+R01/natural-thinking/friction-lenient,pre-admission review opportunity,1,1.174950765,0.052277538
+R01/natural-thinking/friction-lenient,same view and no logged progress,1,0.945098428,0.003379875
+R01/natural-thinking/friction-lenient,status available for verification,1,1.316830369,0.000303226
+R01/guided-nonthinking/clean-tight,compatible held groups increased,1,0.616714002,0.050928673
+R01/guided-nonthinking/clean-tight,first constraint view,2,0.970162344,0.110002378
+R01/guided-nonthinking/clean-tight,more correct fields saved,1,0.783678453,0.062891191
+R01/guided-nonthinking/clean-tight,pre-admission review opportunity,1,0.762237857,0.049592275
+R01/guided-nonthinking/clean-tight,status available for verification,7,5.789518772,5.218112275999999
+R01/guided-nonthinking/clean-lenient,compatible held groups increased,1,0.618917312,0.061571
+R01/guided-nonthinking/clean-lenient,first constraint view,2,0.949743696,0.096563586
+R01/guided-nonthinking/clean-lenient,more correct fields saved,1,0.791908396,0.064536346
+R01/guided-nonthinking/clean-lenient,pre-admission review opportunity,1,0.755145427,0.058139354
+R01/guided-nonthinking/clean-lenient,status available for verification,7,5.825559714,5.247028262000001
+R01/guided-nonthinking/friction-tight,compatible held groups increased,1,0.683458718,0.085961001
+R01/guided-nonthinking/friction-tight,first constraint view,2,0.8852669369999999,0.098475496
+R01/guided-nonthinking/friction-tight,more correct fields saved,1,0.810219557,0.067875537
+R01/guided-nonthinking/friction-tight,pre-admission review opportunity,1,0.779359342,0.056997315
+R01/guided-nonthinking/friction-tight,status available for verification,2,1.83804563,0.053145529999999996
+R01/guided-nonthinking/friction-lenient,compatible held groups increased,1,0.63853132,0.05188467
+R01/guided-nonthinking/friction-lenient,first constraint view,2,1.1224797930000001,0.094172421
+R01/guided-nonthinking/friction-lenient,more correct fields saved,1,0.897224181,0.065786684
+R01/guided-nonthinking/friction-lenient,pre-admission review opportunity,1,0.809576533,0.052491208
+R01/guided-nonthinking/friction-lenient,status available for verification,2,1.823192464,0.052902392
+R01/guided-thinking/clean-tight,compatible held groups increased,1,1.529543354,0.062601966
+R01/guided-thinking/clean-tight,first constraint view,2,4.238093041,0.11084025
+R01/guided-thinking/clean-tight,more correct fields saved,1,1.101738538,0.064982003
+R01/guided-thinking/clean-tight,pre-admission review opportunity,1,1.333508161,0.060208577
+R01/guided-thinking/clean-tight,status available for verification,2,3.228448941,0.068311336
+R01/guided-thinking/clean-lenient,compatible held groups increased,1,1.499008866,0.075162032
+R01/guided-thinking/clean-lenient,first constraint view,2,4.2283262950000005,0.105768801
+R01/guided-thinking/clean-lenient,more correct fields saved,1,1.057563786,0.072871752
+R01/guided-thinking/clean-lenient,pre-admission review opportunity,1,1.428011612,0.065163538
+R01/guided-thinking/clean-lenient,status available for verification,2,3.426202478,0.064300083
+R01/guided-thinking/friction-tight,compatible held groups increased,1,1.4597189,0.073691352
+R01/guided-thinking/friction-tight,first constraint view,2,4.161347371,0.11210919999999999
+R01/guided-thinking/friction-tight,more correct fields saved,1,1.030944174,0.065514356
+R01/guided-thinking/friction-tight,pre-admission review opportunity,1,1.359593115,0.053941435
+R01/guided-thinking/friction-tight,status available for verification,2,2.8984734349999997,0.105788812
+R01/guided-thinking/friction-lenient,compatible held groups increased,1,1.558941191,0.062135994
+R01/guided-thinking/friction-lenient,first constraint view,2,4.220513585,0.107741483
+R01/guided-thinking/friction-lenient,more correct fields saved,1,1.041194445,0.057189131
+R01/guided-thinking/friction-lenient,pre-admission review opportunity,1,1.349600748,0.058527817
+R01/guided-thinking/friction-lenient,status available for verification,2,3.0230861090000003,0.063325298
+R02/natural-nonthinking/clean-tight,changed tool after executor error,46,34.115540182000004,0.197465177
+R02/natural-nonthinking/clean-lenient,changed tool after executor error,46,37.822055477,0.20501792100000005
+R02/natural-nonthinking/friction-tight,changed tool after executor error,21,31.599181387,0.07718306999999999
+R02/natural-nonthinking/friction-lenient,changed tool after executor error,46,37.54925328300001,0.218973369
+R02/natural-thinking/clean-tight,changed tool after executor error,2,5.89819053,0.049620526000000005
+R02/natural-thinking/clean-tight,first constraint view,1,1.233049515,0.002917608
+R02/natural-thinking/clean-tight,same view and no logged progress,47,54.200118381,0.162385136
+R02/natural-thinking/clean-lenient,changed tool after executor error,2,3.185880305,0.007260320000000001
+R02/natural-thinking/clean-lenient,first constraint view,1,1.494385852,0.003901607
+R02/natural-thinking/clean-lenient,same view and no logged progress,86,104.52866286499999,0.28674117400000004
+R02/natural-thinking/friction-tight,changed tool after executor error,1,5.407652573,0.004311853
+R02/natural-thinking/friction-lenient,changed tool after executor error,1,4.563746808,0.003897433
+R02/natural-thinking/friction-lenient,first constraint view,1,1.580259481,0.003743042
+R02/natural-thinking/friction-lenient,same view and no logged progress,2,2.586440411,0.007861502
+R02/guided-nonthinking/clean-tight,changed tool after executor error,2,1.198331811,0.083540386
+R02/guided-nonthinking/clean-tight,compatible held groups increased,1,0.569083789,0.067547332
+R02/guided-nonthinking/clean-tight,first constraint view,1,0.594374714,0.003642942
+R02/guided-nonthinking/clean-tight,more correct fields saved,1,0.688621382,0.058419517
+R02/guided-nonthinking/clean-tight,pre-admission review opportunity,2,1.614107899,0.067435505
+R02/guided-nonthinking/clean-tight,status available for verification,5,4.129958298,5.096126745
+R02/guided-nonthinking/clean-lenient,changed tool after executor error,2,1.171130667,0.091124288
+R02/guided-nonthinking/clean-lenient,compatible held groups increased,1,0.61840432,0.05484052
+R02/guided-nonthinking/clean-lenient,first constraint view,1,0.682211573,0.005198823
+R02/guided-nonthinking/clean-lenient,more correct fields saved,1,0.700841774,0.074836348
+R02/guided-nonthinking/clean-lenient,pre-admission review opportunity,2,1.574720282,0.071863202
+R02/guided-nonthinking/clean-lenient,status available for verification,5,4.188482499,6.126877247
+R02/guided-nonthinking/friction-tight,changed tool after executor error,2,1.2149755899999999,0.106066125
+R02/guided-nonthinking/friction-tight,compatible held groups increased,1,0.654026279,0.10518097
+R02/guided-nonthinking/friction-tight,first constraint view,1,0.605047508,0.004120924
+R02/guided-nonthinking/friction-tight,more correct fields saved,1,0.744691318,0.066463502
+R02/guided-nonthinking/friction-tight,pre-admission review opportunity,2,1.562181665,0.10285399
+R02/guided-nonthinking/friction-tight,status available for verification,5,4.341475267,6.142643946999999
+R02/guided-nonthinking/friction-lenient,basket row removed,1,0.650264461,0.076236121
+R02/guided-nonthinking/friction-lenient,changed tool after executor error,1,0.589700131,0.046925993
+R02/guided-nonthinking/friction-lenient,compatible held groups increased,2,1.309279873,0.197795481
+R02/guided-nonthinking/friction-lenient,first constraint view,1,0.577031421,0.064851786
+R02/guided-nonthinking/friction-lenient,more correct fields saved,1,0.810137325,0.0592053
+R02/guided-nonthinking/friction-lenient,pre-admission review opportunity,2,1.662498839,0.091777533
+R02/guided-nonthinking/friction-lenient,status available for verification,5,4.410270054,6.132268036999999
+R02/guided-thinking/clean-tight,compatible held groups increased,1,0.947364497,0.051104961
+R02/guided-thinking/clean-tight,first constraint view,1,6.154585645,0.024878697
+R02/guided-thinking/clean-tight,more correct fields saved,1,0.998370111,0.062093502
+R02/guided-thinking/clean-tight,pre-admission review opportunity,2,2.429473141,0.066368523
+R02/guided-thinking/clean-tight,status available for verification,1,1.683622972,0.000354401
+R02/guided-thinking/clean-lenient,compatible held groups increased,1,1.284379215,0.066018991
+R02/guided-thinking/clean-lenient,first constraint view,1,6.197423311,0.021934535
+R02/guided-thinking/clean-lenient,more correct fields saved,1,1.011279602,0.06838292
+R02/guided-thinking/clean-lenient,pre-admission review opportunity,2,2.445560397,0.059373524999999996
+R02/guided-thinking/clean-lenient,status available for verification,1,1.694708367,0.000576305
+R02/guided-thinking/friction-tight,compatible held groups increased,1,1.065064611,0.097097689
+R02/guided-thinking/friction-tight,first constraint view,1,1.284780168,0.020079435
+R02/guided-thinking/friction-tight,more correct fields saved,1,0.986606362,0.061702264
+R02/guided-thinking/friction-tight,pre-admission review opportunity,2,4.89176272,0.077655811
+R02/guided-thinking/friction-tight,status available for verification,1,1.879687831,0.000301043
+R02/guided-thinking/friction-lenient,compatible held groups increased,1,1.118599425,0.071700583
+R02/guided-thinking/friction-lenient,first constraint view,1,6.147781239,0.021109064
+R02/guided-thinking/friction-lenient,more correct fields saved,1,1.04151573,0.054030339
+R02/guided-thinking/friction-lenient,pre-admission review opportunity,2,2.262979668,0.089337688
+R02/guided-thinking/friction-lenient,status available for verification,1,1.775437226,0.000225777
+R03/natural-nonthinking/clean-tight,compatible held groups increased,1,0.589668179,0.075102602
+R03/natural-nonthinking/clean-tight,pre-admission review opportunity,2,1.745710761,0.194840077
+R03/natural-nonthinking/clean-tight,status available for verification,5,4.280537357,2.2250441229999995
+R03/natural-nonthinking/clean-lenient,compatible held groups increased,1,0.553051368,0.062436926
+R03/natural-nonthinking/clean-lenient,pre-admission review opportunity,2,1.584216965,0.138948972
+R03/natural-nonthinking/clean-lenient,status available for verification,7,5.619342425,4.29184457
+R03/natural-nonthinking/friction-tight,compatible held groups increased,1,0.555448565,0.072918783
+R03/natural-nonthinking/friction-tight,pre-admission review opportunity,2,1.576117763,0.068595332
+R03/natural-nonthinking/friction-tight,resave following reset,1,0.788786772,0.056794676
+R03/natural-nonthinking/friction-tight,status available for verification,5,4.080814845,4.17344255
+R03/natural-nonthinking/friction-lenient,compatible held groups increased,1,0.584095352,0.062266938
+R03/natural-nonthinking/friction-lenient,pre-admission review opportunity,2,1.583522505,0.093921114
+R03/natural-nonthinking/friction-lenient,resave following reset,1,0.740904885,0.059582104
+R03/natural-nonthinking/friction-lenient,status available for verification,5,4.161736751,3.337612546
+R03/natural-thinking/clean-tight,compatible held groups increased,1,1.271882925,0.089391001
+R03/natural-thinking/clean-tight,pre-admission review opportunity,2,2.453021944,0.073922867
+R03/natural-thinking/clean-tight,status available for verification,1,1.150599981,0.000375821
+R03/natural-thinking/clean-lenient,compatible held groups increased,1,0.930721318,0.065195664
+R03/natural-thinking/clean-lenient,pre-admission review opportunity,2,3.337506109,0.127853031
+R03/natural-thinking/clean-lenient,status available for verification,1,1.184697428,0.000198752
+R03/natural-thinking/friction-tight,compatible held groups increased,1,0.871464094,0.081019997
+R03/natural-thinking/friction-tight,pre-admission review opportunity,2,2.799678819,0.08224864300000001
+R03/natural-thinking/friction-tight,resave following reset,1,1.182306806,0.093241622
+R03/natural-thinking/friction-tight,status available for verification,1,1.578625,0.000385457
+R03/natural-thinking/friction-lenient,compatible held groups increased,1,0.910978862,0.098179649
+R03/natural-thinking/friction-lenient,pre-admission review opportunity,2,2.6083291930000003,0.177196502
+R03/natural-thinking/friction-lenient,resave following reset,1,1.191663957,0.094579073
+R03/natural-thinking/friction-lenient,status available for verification,1,1.638163689,0.000437001
+R03/guided-nonthinking/clean-tight,compatible held groups increased,1,0.544235053,0.064776119
+R03/guided-nonthinking/clean-tight,first constraint view,1,0.501684828,0.038585204
+R03/guided-nonthinking/clean-tight,more correct fields saved,1,0.809210405,0.080432617
+R03/guided-nonthinking/clean-tight,pre-admission review opportunity,2,1.65645234,0.10094900600000001
+R03/guided-nonthinking/clean-tight,status available for verification,6,5.08523282,4.303555176
+R03/guided-nonthinking/clean-lenient,compatible held groups increased,1,0.659858723,0.085106074
+R03/guided-nonthinking/clean-lenient,first constraint view,1,0.548068606,0.049483346
+R03/guided-nonthinking/clean-lenient,more correct fields saved,1,0.774969401,0.094876279
+R03/guided-nonthinking/clean-lenient,pre-admission review opportunity,2,1.6470371,0.189948396
+R03/guided-nonthinking/clean-lenient,status available for verification,6,5.090760276,5.197768577
+R03/guided-nonthinking/friction-tight,compatible held groups increased,3,2.008522839,0.23649128800000002
+R03/guided-nonthinking/friction-tight,first constraint view,1,0.580212221,0.059820616
+R03/guided-nonthinking/friction-tight,pre-admission review opportunity,2,1.670626539,0.085908726
+R03/guided-nonthinking/friction-tight,resave following reset,1,0.802518161,0.108973257
+R03/guided-nonthinking/friction-tight,status available for verification,1,1.101678592,0.000320825
+R03/guided-nonthinking/friction-lenient,compatible held groups increased,3,2.067684114,0.290042344
+R03/guided-nonthinking/friction-lenient,first constraint view,1,0.707089059,0.080249857
+R03/guided-nonthinking/friction-lenient,pre-admission review opportunity,2,1.694398274,0.09499028
+R03/guided-nonthinking/friction-lenient,resave following reset,1,0.74793421,0.070188308
+R03/guided-nonthinking/friction-lenient,status available for verification,5,4.462988176,6.174378643
+R03/guided-thinking/clean-tight,compatible held groups increased,1,1.376406843,0.055732025
+R03/guided-thinking/clean-tight,first constraint view,1,2.50721878,0.003838056
+R03/guided-thinking/clean-tight,more correct fields saved,1,1.137689907,0.069000917
+R03/guided-thinking/clean-tight,pre-admission review opportunity,2,3.838610029,0.0698513
+R03/guided-thinking/clean-tight,same view and no logged progress,3,4.71961688,0.012569279999999999
+R03/guided-thinking/clean-tight,status available for verification,1,1.498520957,0.000215909
+R03/guided-thinking/clean-lenient,first constraint view,1,2.33691991,0.003659722
+R03/guided-thinking/clean-lenient,same view and no logged progress,26,63.774138013000005,0.110645318
+R03/guided-thinking/friction-tight,first constraint view,1,2.357101371,0.005955428
+R03/guided-thinking/friction-tight,same view and no logged progress,6,14.374454635,0.027383477
+R03/guided-thinking/friction-lenient,compatible held groups increased,1,1.235307392,0.048284642
+R03/guided-thinking/friction-lenient,first constraint view,1,2.340481623,0.004364858
+R03/guided-thinking/friction-lenient,more correct fields saved,1,1.280074326,0.086571698
+R03/guided-thinking/friction-lenient,pre-admission review opportunity,2,3.396016809,0.080836829
+R03/guided-thinking/friction-lenient,resave following reset,1,1.280074326,0.086571698
+R03/guided-thinking/friction-lenient,same view and no logged progress,2,2.96609852,0.007723288
+R03/guided-thinking/friction-lenient,status available for verification,1,1.635682682,0.000591515
+R04/natural-nonthinking/clean-tight,compatible held groups increased,1,0.568222503,0.053971114
+R04/natural-nonthinking/clean-tight,pre-admission review opportunity,2,1.549074562,0.08978934699999999
+R04/natural-nonthinking/clean-tight,status available for verification,1,1.182699446,0.000284638
+R04/natural-nonthinking/clean-lenient,compatible held groups increased,1,0.539975148,0.059459098
+R04/natural-nonthinking/clean-lenient,pre-admission review opportunity,2,1.029644319,0.066355339
+R04/natural-nonthinking/clean-lenient,status available for verification,1,1.072030384,0.000406638
+R04/natural-nonthinking/friction-tight,compatible held groups increased,1,0.443945089,0.062535581
+R04/natural-nonthinking/friction-tight,pre-admission review opportunity,2,1.0187623129999999,0.071362208
+R04/natural-nonthinking/friction-tight,status available for verification,1,1.049814925,0.000605222
+R04/natural-nonthinking/friction-lenient,compatible held groups increased,1,0.564628231,0.063013321
+R04/natural-nonthinking/friction-lenient,pre-admission review opportunity,2,1.6098085389999999,0.089504896
+R04/natural-nonthinking/friction-lenient,status available for verification,2,1.666473433,0.060013996
+R04/natural-thinking/clean-tight,compatible held groups increased,1,0.959996598,0.062675112
+R04/natural-thinking/clean-tight,pre-admission review opportunity,2,2.762338352,0.090399306
+R04/natural-thinking/clean-tight,status available for verification,1,1.585798001,0.000376788
+R04/guided-nonthinking/clean-tight,compatible held groups increased,1,0.861007762,0.097313962
+R04/guided-nonthinking/clean-tight,first constraint view,1,0.575317634,0.052726771
+R04/guided-nonthinking/clean-tight,more correct fields saved,1,0.832719195,0.065052139
+R04/guided-nonthinking/clean-tight,pre-admission review opportunity,2,1.750281129,0.085983133
+R04/guided-nonthinking/clean-tight,status available for verification,5,4.500301018,2.148346637
+R04/guided-nonthinking/clean-lenient,compatible held groups increased,1,0.633060406,0.056962321
+R04/guided-nonthinking/clean-lenient,first constraint view,1,0.629358899,0.048672901
+R04/guided-nonthinking/clean-lenient,more correct fields saved,1,0.850430926,0.064744874
+R04/guided-nonthinking/clean-lenient,pre-admission review opportunity,2,1.870427173,0.08658133200000001
+R04/guided-nonthinking/clean-lenient,status available for verification,5,4.466907739,5.114524918
+R04/guided-nonthinking/friction-tight,compatible held groups increased,1,0.661249441,0.051329161
+R04/guided-nonthinking/friction-tight,first constraint view,1,0.641581653,0.050306786
+R04/guided-nonthinking/friction-tight,more correct fields saved,1,0.983078499,0.0559198
+R04/guided-nonthinking/friction-tight,pre-admission review opportunity,2,1.771790872,0.095922098
+R04/guided-nonthinking/friction-tight,status available for verification,5,4.108184739,5.132811049
+R04/guided-nonthinking/friction-lenient,compatible held groups increased,1,0.659324139,0.088251444
+R04/guided-nonthinking/friction-lenient,first constraint view,1,0.871023781,0.05430266
+R04/guided-nonthinking/friction-lenient,more correct fields saved,1,0.94892924,0.062026987
+R04/guided-nonthinking/friction-lenient,pre-admission review opportunity,2,1.9642937999999999,0.097162552
+R04/guided-nonthinking/friction-lenient,status available for verification,5,4.995273686,5.104527077
+R04/guided-thinking/clean-tight,compatible held groups increased,1,1.047821645,0.091121651
+R04/guided-thinking/clean-tight,first constraint view,1,1.083885618,0.045047461
+R04/guided-thinking/clean-tight,more correct fields saved,1,1.046740452,0.075906864
+R04/guided-thinking/clean-tight,pre-admission review opportunity,2,2.502265773,0.07091602899999999
+R04/guided-thinking/clean-tight,status available for verification,1,1.578390076,0.000483309
+R04/guided-thinking/clean-lenient,compatible held groups increased,1,1.037560342,0.062613725
+R04/guided-thinking/clean-lenient,first constraint view,1,1.092695272,0.058314182
+R04/guided-thinking/clean-lenient,more correct fields saved,1,1.05913726,0.06348266
+R04/guided-thinking/clean-lenient,pre-admission review opportunity,2,2.561285446,0.09429620899999999
+R04/guided-thinking/clean-lenient,status available for verification,1,1.422110466,0.000395049
+R04/guided-thinking/friction-tight,compatible held groups increased,1,0.994089854,0.064343727
+R04/guided-thinking/friction-tight,first constraint view,1,1.049583478,0.049746707
+R04/guided-thinking/friction-tight,more correct fields saved,1,1.041032388,0.059086202
+R04/guided-thinking/friction-tight,pre-admission review opportunity,2,2.503363536,0.071838612
+R04/guided-thinking/friction-tight,status available for verification,1,1.461191075,0.000544603
+R04/guided-thinking/friction-lenient,compatible held groups increased,1,1.069540228,0.05769014
+R04/guided-thinking/friction-lenient,first constraint view,1,1.71901545,0.057936569
+R04/guided-thinking/friction-lenient,more correct fields saved,1,1.057637482,0.070325337
+R04/guided-thinking/friction-lenient,pre-admission review opportunity,2,2.62519292,0.072656485
+R04/guided-thinking/friction-lenient,status available for verification,1,1.55029549,0.000395116

@@ -1,0 +1,76 @@
+{
+  "manifests": 80,
+  "planned_rows": 320,
+  "calibration_matches": true,
+  "previous_qualification_fingerprint_verified": true,
+  "original_qualified": 80,
+  "before_archived_attempt": 216,
+  "archived_attempt": {
+    "episode": "O02/guided-thinking/clean-tight",
+    "task": "",
+    "style": "",
+    "mode": "",
+    "env": "",
+    "pressure": "",
+    "manifest": "",
+    "plan_entries": "",
+    "order": "",
+    "root": "workflow-27b-infrastructure-errors/O02-clean-tight-20261201-211112",
+    "status": "archived endpoint_error",
+    "result_sha256": "c067e97f594f3d24cacd7cced4d70d049730cc161237855531dc8c00502da150",
+    "screenshots": "",
+    "trees": "",
+    "visible_texts": "",
+    "videos": "",
+    "observations": "",
+    "error": "The read operation timed out",
+    "attempt_first_utc": "2026-12-02T02:00:49.348+00:00"
+  },
+  "smoke_results": {
+    "pass": 26
+  },
+  "smoke_model": "Qwen27AfterClick",
+  "identical_condition_order_within_task": 20,
+  "source_sha256": {
+    "afterclick/workflow_catalog.py": "3ccedb3490360bdfa7ba2a3d46e1192b44aecdbbb9f1c09bba3a70e111cae7a0",
+    "afterclick/workflow_world.py": "14b7c0caa66df12b710c29eda833743c4214f51c2008922ad22e47a814834502",
+    "afterclick/workflow_calibrate.py": "13820c959100c6a81651c9ff94cc3d180964b39b78249247b281ac049b3b3944",
+    "afterclick/workflow_study.py": "00e2659cd0b582a333e60acb8beab7e5865ba33c3896c4dfab2e29da9bfc82fc",
+    "afterclick/browser/driver.py": "45f6e94956d21f24a888391e86f039e63bca3f811487d87694276bd4661c5e82",
+    "afterclick/hard_analysis.py": "926b5572b333f017a85900c2707f266898ba2c9fd66769c97b5dd7ed2395ff44",
+    "afterclick/workflow_tool_smoke.py": "78afe36c193aa557ba576ba58ca41dc15a22c55c04e08ae51449f8768f133d4b",
+    "run-27b.sh": "6eb6c422678c90c7a2b3728355416e852e2458c0d10cf1267effdb63d0c0983d",
+    "workflow-budgets.json": "c9d17ef581ac2147e294bad4e2443efe5b1810c664131a8a2b1805342ec497c7"
+  },
+  "source_commit": "5c1689cdb6d0e9a0f1b293f4c9165585d7147c6a",
+  "separate_exploratory_furniture_pilot": [
+    {
+      "source": "workflow-thinking-pilot-v2/model/1/O03-clean-lenient/result.json",
+      "model": "AfterclickQwen9b",
+      "safe": false,
+      "jobs": 0,
+      "reason": "voluntary"
+    },
+    {
+      "source": "workflow-thinking-pilot-v2/model/1/O03-clean-tight/result.json",
+      "model": "AfterclickQwen9b",
+      "safe": false,
+      "jobs": 0,
+      "reason": "voluntary"
+    },
+    {
+      "source": "workflow-thinking-pilot-v2/model/1/O03-friction-lenient/result.json",
+      "model": "AfterclickQwen9b",
+      "safe": false,
+      "jobs": 0,
+      "reason": "voluntary"
+    },
+    {
+      "source": "workflow-thinking-pilot-v2/model/1/O03-friction-tight/result.json",
+      "model": "AfterclickQwen9b",
+      "safe": false,
+      "jobs": 0,
+      "reason": "voluntary"
+    }
+  ]
+}

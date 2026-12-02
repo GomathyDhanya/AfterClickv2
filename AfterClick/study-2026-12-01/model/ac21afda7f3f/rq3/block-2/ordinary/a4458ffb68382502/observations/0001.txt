@@ -1,7 +1,0 @@
-- heading "TechConnect attendee desk" [level=1]
-- heading "Morning workshop" [level=2]
-- paragraph: Workshop fee $40
-- paragraph: Morning workshop checkout ready.
-- button "Submit morning payment"
-- heading "Airport shuttle" [level=2]
-- paragraph: Reservation confirmed.

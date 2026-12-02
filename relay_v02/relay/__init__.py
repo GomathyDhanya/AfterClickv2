@@ -1,1 +1,0 @@
-"""AfterClick research prototype."""

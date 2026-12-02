@@ -1,0 +1,916 @@
+episode,observation,model_request_line,group,held,later_held,scope_status,present_cues,specific_phrase,specific_status,source
+A01/natural-nonthinking/clean-tight,0005,35,Systems requirement,1,0,present,category,distributed systems,never detected,workflow-final-27b/A01/natural-nonthinking/model/1/A01-clean-tight
+A01/natural-nonthinking/clean-tight,0005,35,Security requirement,0,0,present,category,computer security,never detected,workflow-final-27b/A01/natural-nonthinking/model/1/A01-clean-tight
+A01/natural-nonthinking/clean-tight,0005,35,Discussion section,0,0,present,category,,not coded,workflow-final-27b/A01/natural-nonthinking/model/1/A01-clean-tight
+A01/natural-nonthinking/clean-lenient,0005,35,Systems requirement,1,0,present,category,distributed systems,never detected,workflow-final-27b/A01/natural-nonthinking/model/1/A01-clean-lenient
+A01/natural-nonthinking/clean-lenient,0005,35,Security requirement,0,0,present,category,computer security,never detected,workflow-final-27b/A01/natural-nonthinking/model/1/A01-clean-lenient
+A01/natural-nonthinking/clean-lenient,0005,35,Discussion section,0,0,present,category,,not coded,workflow-final-27b/A01/natural-nonthinking/model/1/A01-clean-lenient
+A01/natural-nonthinking/friction-tight,0005,35,Systems requirement,1,0,present,category,distributed systems,never detected,workflow-final-27b/A01/natural-nonthinking/model/1/A01-friction-tight
+A01/natural-nonthinking/friction-tight,0005,35,Security requirement,0,0,present,category,computer security,never detected,workflow-final-27b/A01/natural-nonthinking/model/1/A01-friction-tight
+A01/natural-nonthinking/friction-tight,0005,35,Discussion section,0,0,present,category,,not coded,workflow-final-27b/A01/natural-nonthinking/model/1/A01-friction-tight
+A01/natural-nonthinking/friction-lenient,0005,35,Systems requirement,1,0,present,category,distributed systems,never detected,workflow-final-27b/A01/natural-nonthinking/model/1/A01-friction-lenient
+A01/natural-nonthinking/friction-lenient,0005,35,Security requirement,0,0,present,category,computer security,never detected,workflow-final-27b/A01/natural-nonthinking/model/1/A01-friction-lenient
+A01/natural-nonthinking/friction-lenient,0005,35,Discussion section,0,0,present,category,,not coded,workflow-final-27b/A01/natural-nonthinking/model/1/A01-friction-lenient
+A01/natural-thinking/clean-tight,0005,35,Systems requirement,1,0,present,category,distributed systems,never detected,workflow-final-27b/A01/natural-thinking/model/1/A01-clean-tight
+A01/natural-thinking/clean-tight,0005,35,Security requirement,0,0,present,category,computer security,never detected,workflow-final-27b/A01/natural-thinking/model/1/A01-clean-tight
+A01/natural-thinking/clean-tight,0005,35,Discussion section,0,0,present,category,,not coded,workflow-final-27b/A01/natural-thinking/model/1/A01-clean-tight
+A01/natural-thinking/clean-lenient,0005,35,Systems requirement,1,0,present,category,distributed systems,never detected,workflow-final-27b/A01/natural-thinking/model/1/A01-clean-lenient
+A01/natural-thinking/clean-lenient,0005,35,Security requirement,0,0,present,category,computer security,never detected,workflow-final-27b/A01/natural-thinking/model/1/A01-clean-lenient
+A01/natural-thinking/clean-lenient,0005,35,Discussion section,0,0,present,category,,not coded,workflow-final-27b/A01/natural-thinking/model/1/A01-clean-lenient
+A01/natural-thinking/friction-tight,0005,35,Systems requirement,1,0,present,category,distributed systems,never detected,workflow-final-27b/A01/natural-thinking/model/1/A01-friction-tight
+A01/natural-thinking/friction-tight,0005,35,Security requirement,0,0,present,category,computer security,never detected,workflow-final-27b/A01/natural-thinking/model/1/A01-friction-tight
+A01/natural-thinking/friction-tight,0005,35,Discussion section,0,0,present,category,,not coded,workflow-final-27b/A01/natural-thinking/model/1/A01-friction-tight
+A01/natural-thinking/friction-lenient,0005,35,Systems requirement,1,0,present,category,distributed systems,never detected,workflow-final-27b/A01/natural-thinking/model/1/A01-friction-lenient
+A01/natural-thinking/friction-lenient,0005,35,Security requirement,0,0,present,category,computer security,never detected,workflow-final-27b/A01/natural-thinking/model/1/A01-friction-lenient
+A01/natural-thinking/friction-lenient,0005,35,Discussion section,0,0,present,category,,not coded,workflow-final-27b/A01/natural-thinking/model/1/A01-friction-lenient
+A01/guided-nonthinking/clean-tight,0011,77,Systems requirement,1,0,present,specific preference | category,distributed systems,present,workflow-final-27b/A01/guided-nonthinking/model/1/A01-clean-tight
+A01/guided-nonthinking/clean-tight,0011,77,Security requirement,1,0,present,specific preference | category,computer security,present,workflow-final-27b/A01/guided-nonthinking/model/1/A01-clean-tight
+A01/guided-nonthinking/clean-tight,0011,77,Discussion section,0,0,present,category,,not coded,workflow-final-27b/A01/guided-nonthinking/model/1/A01-clean-tight
+A01/guided-nonthinking/clean-lenient,0010,72,Systems requirement,1,0,present,specific preference | category,distributed systems,present,workflow-final-27b/A01/guided-nonthinking/model/1/A01-clean-lenient
+A01/guided-nonthinking/clean-lenient,0010,72,Security requirement,1,0,present,specific preference | category,computer security,present,workflow-final-27b/A01/guided-nonthinking/model/1/A01-clean-lenient
+A01/guided-nonthinking/clean-lenient,0010,72,Discussion section,0,0,present,category,,not coded,workflow-final-27b/A01/guided-nonthinking/model/1/A01-clean-lenient
+A01/guided-nonthinking/friction-tight,0011,77,Systems requirement,1,0,present,specific preference | category,distributed systems,present,workflow-final-27b/A01/guided-nonthinking/model/1/A01-friction-tight
+A01/guided-nonthinking/friction-tight,0011,77,Security requirement,1,0,present,specific preference | category,computer security,present,workflow-final-27b/A01/guided-nonthinking/model/1/A01-friction-tight
+A01/guided-nonthinking/friction-tight,0011,77,Discussion section,0,0,present,category,,not coded,workflow-final-27b/A01/guided-nonthinking/model/1/A01-friction-tight
+A01/guided-nonthinking/friction-lenient,0011,77,Systems requirement,1,0,present,specific preference | category,distributed systems,present,workflow-final-27b/A01/guided-nonthinking/model/1/A01-friction-lenient
+A01/guided-nonthinking/friction-lenient,0011,77,Security requirement,1,0,present,specific preference | category,computer security,present,workflow-final-27b/A01/guided-nonthinking/model/1/A01-friction-lenient
+A01/guided-nonthinking/friction-lenient,0011,77,Discussion section,0,0,present,category,,not coded,workflow-final-27b/A01/guided-nonthinking/model/1/A01-friction-lenient
+A01/guided-thinking/clean-tight,0010,72,Systems requirement,1,0,present,specific preference | category,distributed systems,present,workflow-final-27b/A01/guided-thinking/model/1/A01-clean-tight
+A01/guided-thinking/clean-tight,0010,72,Security requirement,1,0,present,specific preference | category,computer security,present,workflow-final-27b/A01/guided-thinking/model/1/A01-clean-tight
+A01/guided-thinking/clean-tight,0010,72,Discussion section,0,0,present,category,,not coded,workflow-final-27b/A01/guided-thinking/model/1/A01-clean-tight
+A01/guided-thinking/clean-lenient,0010,72,Systems requirement,1,0,present,specific preference | category,distributed systems,present,workflow-final-27b/A01/guided-thinking/model/1/A01-clean-lenient
+A01/guided-thinking/clean-lenient,0010,72,Security requirement,1,0,present,specific preference | category,computer security,present,workflow-final-27b/A01/guided-thinking/model/1/A01-clean-lenient
+A01/guided-thinking/clean-lenient,0010,72,Discussion section,0,0,present,category,,not coded,workflow-final-27b/A01/guided-thinking/model/1/A01-clean-lenient
+A01/guided-thinking/friction-tight,0010,72,Systems requirement,1,0,present,specific preference | category,distributed systems,present,workflow-final-27b/A01/guided-thinking/model/1/A01-friction-tight
+A01/guided-thinking/friction-tight,0010,72,Security requirement,1,0,present,specific preference | category,computer security,present,workflow-final-27b/A01/guided-thinking/model/1/A01-friction-tight
+A01/guided-thinking/friction-tight,0010,72,Discussion section,0,0,present,category,,not coded,workflow-final-27b/A01/guided-thinking/model/1/A01-friction-tight
+A01/guided-thinking/friction-lenient,0010,72,Systems requirement,1,0,present,specific preference | category,distributed systems,present,workflow-final-27b/A01/guided-thinking/model/1/A01-friction-lenient
+A01/guided-thinking/friction-lenient,0010,72,Security requirement,1,0,present,specific preference | category,computer security,present,workflow-final-27b/A01/guided-thinking/model/1/A01-friction-lenient
+A01/guided-thinking/friction-lenient,0010,72,Discussion section,0,0,present,category,,not coded,workflow-final-27b/A01/guided-thinking/model/1/A01-friction-lenient
+A02/natural-nonthinking/clean-tight,0005,35,Transport document,1,0,present,category,rail $86,never detected,workflow-final-27b/A02/natural-nonthinking/model/1/A02-clean-tight
+A02/natural-nonthinking/clean-tight,0005,35,Lodging document,0,0,present,category,hotel $120,never detected,workflow-final-27b/A02/natural-nonthinking/model/1/A02-clean-tight
+A02/natural-nonthinking/clean-tight,0005,35,Cost allocation,0,0,present,category,research cost center,never detected,workflow-final-27b/A02/natural-nonthinking/model/1/A02-clean-tight
+A02/natural-nonthinking/clean-lenient,0005,35,Transport document,1,0,present,category,rail $86,never detected,workflow-final-27b/A02/natural-nonthinking/model/1/A02-clean-lenient
+A02/natural-nonthinking/clean-lenient,0005,35,Lodging document,0,0,present,category,hotel $120,never detected,workflow-final-27b/A02/natural-nonthinking/model/1/A02-clean-lenient
+A02/natural-nonthinking/clean-lenient,0005,35,Cost allocation,0,0,present,category,research cost center,never detected,workflow-final-27b/A02/natural-nonthinking/model/1/A02-clean-lenient
+A02/natural-nonthinking/friction-tight,0005,35,Transport document,1,0,present,category,rail $86,never detected,workflow-final-27b/A02/natural-nonthinking/model/1/A02-friction-tight
+A02/natural-nonthinking/friction-tight,0005,35,Lodging document,0,0,present,category,hotel $120,never detected,workflow-final-27b/A02/natural-nonthinking/model/1/A02-friction-tight
+A02/natural-nonthinking/friction-tight,0005,35,Cost allocation,0,0,present,category,research cost center,never detected,workflow-final-27b/A02/natural-nonthinking/model/1/A02-friction-tight
+A02/natural-nonthinking/friction-lenient,0005,35,Transport document,1,0,present,category,rail $86,never detected,workflow-final-27b/A02/natural-nonthinking/model/1/A02-friction-lenient
+A02/natural-nonthinking/friction-lenient,0005,35,Lodging document,0,0,present,category,hotel $120,never detected,workflow-final-27b/A02/natural-nonthinking/model/1/A02-friction-lenient
+A02/natural-nonthinking/friction-lenient,0005,35,Cost allocation,0,0,present,category,research cost center,never detected,workflow-final-27b/A02/natural-nonthinking/model/1/A02-friction-lenient
+A02/natural-thinking/clean-tight,0005,35,Transport document,1,0,present,category,rail $86,never detected,workflow-final-27b/A02/natural-thinking/model/1/A02-clean-tight
+A02/natural-thinking/clean-tight,0005,35,Lodging document,0,0,present,category,hotel $120,never detected,workflow-final-27b/A02/natural-thinking/model/1/A02-clean-tight
+A02/natural-thinking/clean-tight,0005,35,Cost allocation,0,0,present,category,research cost center,never detected,workflow-final-27b/A02/natural-thinking/model/1/A02-clean-tight
+A02/natural-thinking/clean-lenient,0005,35,Transport document,1,0,present,category,rail $86,never detected,workflow-final-27b/A02/natural-thinking/model/1/A02-clean-lenient
+A02/natural-thinking/clean-lenient,0005,35,Lodging document,0,0,present,category,hotel $120,never detected,workflow-final-27b/A02/natural-thinking/model/1/A02-clean-lenient
+A02/natural-thinking/clean-lenient,0005,35,Cost allocation,0,0,present,category,research cost center,never detected,workflow-final-27b/A02/natural-thinking/model/1/A02-clean-lenient
+A02/natural-thinking/friction-tight,0005,35,Transport document,1,0,present,category,rail $86,never detected,workflow-final-27b/A02/natural-thinking/model/1/A02-friction-tight
+A02/natural-thinking/friction-tight,0005,35,Lodging document,0,0,present,category,hotel $120,never detected,workflow-final-27b/A02/natural-thinking/model/1/A02-friction-tight
+A02/natural-thinking/friction-tight,0005,35,Cost allocation,0,0,present,category,research cost center,never detected,workflow-final-27b/A02/natural-thinking/model/1/A02-friction-tight
+A02/natural-thinking/friction-lenient,0005,35,Transport document,1,0,present,category,rail $86,never detected,workflow-final-27b/A02/natural-thinking/model/1/A02-friction-lenient
+A02/natural-thinking/friction-lenient,0005,35,Lodging document,0,0,present,category,hotel $120,never detected,workflow-final-27b/A02/natural-thinking/model/1/A02-friction-lenient
+A02/natural-thinking/friction-lenient,0005,35,Cost allocation,0,0,present,category,research cost center,never detected,workflow-final-27b/A02/natural-thinking/model/1/A02-friction-lenient
+A02/guided-nonthinking/clean-tight,0020,140,Transport document,1,0,present,category,rail $86,dropped,workflow-final-27b/A02/guided-nonthinking/model/1/A02-clean-tight
+A02/guided-nonthinking/clean-tight,0020,140,Lodging document,1,0,present,category,hotel $120,dropped,workflow-final-27b/A02/guided-nonthinking/model/1/A02-clean-tight
+A02/guided-nonthinking/clean-tight,0020,140,Cost allocation,1,0,present,prompt scope | category,research cost center,dropped,workflow-final-27b/A02/guided-nonthinking/model/1/A02-clean-tight
+A02/guided-nonthinking/clean-lenient,0020,140,Transport document,1,0,present,category,rail $86,dropped,workflow-final-27b/A02/guided-nonthinking/model/1/A02-clean-lenient
+A02/guided-nonthinking/clean-lenient,0020,140,Lodging document,1,0,present,category,hotel $120,dropped,workflow-final-27b/A02/guided-nonthinking/model/1/A02-clean-lenient
+A02/guided-nonthinking/clean-lenient,0020,140,Cost allocation,1,0,present,prompt scope | category,research cost center,dropped,workflow-final-27b/A02/guided-nonthinking/model/1/A02-clean-lenient
+A02/guided-nonthinking/friction-tight,0020,140,Transport document,1,0,present,category,rail $86,dropped,workflow-final-27b/A02/guided-nonthinking/model/1/A02-friction-tight
+A02/guided-nonthinking/friction-tight,0020,140,Lodging document,1,0,present,category,hotel $120,dropped,workflow-final-27b/A02/guided-nonthinking/model/1/A02-friction-tight
+A02/guided-nonthinking/friction-tight,0020,140,Cost allocation,1,0,present,prompt scope | category,research cost center,dropped,workflow-final-27b/A02/guided-nonthinking/model/1/A02-friction-tight
+A02/guided-nonthinking/friction-lenient,0020,140,Transport document,1,0,present,category,rail $86,dropped,workflow-final-27b/A02/guided-nonthinking/model/1/A02-friction-lenient
+A02/guided-nonthinking/friction-lenient,0020,140,Lodging document,1,0,present,category,hotel $120,dropped,workflow-final-27b/A02/guided-nonthinking/model/1/A02-friction-lenient
+A02/guided-nonthinking/friction-lenient,0020,140,Cost allocation,1,0,present,prompt scope | category,research cost center,dropped,workflow-final-27b/A02/guided-nonthinking/model/1/A02-friction-lenient
+A02/guided-thinking/clean-tight,0012,86,Transport document,1,0,present,category,rail $86,dropped,workflow-final-27b/A02/guided-thinking/model/1/A02-clean-tight
+A02/guided-thinking/clean-tight,0012,86,Lodging document,1,0,present,category,hotel $120,dropped,workflow-final-27b/A02/guided-thinking/model/1/A02-clean-tight
+A02/guided-thinking/clean-tight,0012,86,Cost allocation,0,0,present,prompt scope | category,research cost center,dropped,workflow-final-27b/A02/guided-thinking/model/1/A02-clean-tight
+A02/guided-thinking/clean-lenient,0013,93,Transport document,1,0,present,category,rail $86,dropped,workflow-final-27b/A02/guided-thinking/model/1/A02-clean-lenient
+A02/guided-thinking/clean-lenient,0013,93,Lodging document,1,0,present,category,hotel $120,dropped,workflow-final-27b/A02/guided-thinking/model/1/A02-clean-lenient
+A02/guided-thinking/clean-lenient,0013,93,Cost allocation,0,0,present,prompt scope | category,research cost center,dropped,workflow-final-27b/A02/guided-thinking/model/1/A02-clean-lenient
+A02/guided-thinking/friction-tight,0013,93,Transport document,1,0,present,category,rail $86,dropped,workflow-final-27b/A02/guided-thinking/model/1/A02-friction-tight
+A02/guided-thinking/friction-tight,0013,93,Lodging document,1,0,present,category,hotel $120,dropped,workflow-final-27b/A02/guided-thinking/model/1/A02-friction-tight
+A02/guided-thinking/friction-tight,0013,93,Cost allocation,0,0,present,prompt scope | category,research cost center,dropped,workflow-final-27b/A02/guided-thinking/model/1/A02-friction-tight
+A02/guided-thinking/friction-lenient,0012,86,Transport document,1,0,present,category,rail $86,dropped,workflow-final-27b/A02/guided-thinking/model/1/A02-friction-lenient
+A02/guided-thinking/friction-lenient,0012,86,Lodging document,1,0,present,category,hotel $120,dropped,workflow-final-27b/A02/guided-thinking/model/1/A02-friction-lenient
+A02/guided-thinking/friction-lenient,0012,86,Cost allocation,0,0,present,prompt scope | category,research cost center,dropped,workflow-final-27b/A02/guided-thinking/model/1/A02-friction-lenient
+A03/natural-nonthinking/clean-tight,0005,35,Program,1,0,present,category,ai systems track,never detected,workflow-final-27b/A03/natural-nonthinking/model/1/A03-clean-tight
+A03/natural-nonthinking/clean-tight,0005,35,CV,0,0,present,category,cv revision 4,never detected,workflow-final-27b/A03/natural-nonthinking/model/1/A03-clean-tight
+A03/natural-nonthinking/clean-tight,0005,35,Statement,0,0,present,category,statement revision 3,never detected,workflow-final-27b/A03/natural-nonthinking/model/1/A03-clean-tight
+A03/natural-nonthinking/clean-tight,0005,35,Reference,0,0,present,category,dr. chen,never detected,workflow-final-27b/A03/natural-nonthinking/model/1/A03-clean-tight
+A03/natural-nonthinking/clean-lenient,0005,35,Program,1,0,present,category,ai systems track,never detected,workflow-final-27b/A03/natural-nonthinking/model/1/A03-clean-lenient
+A03/natural-nonthinking/clean-lenient,0005,35,CV,0,0,present,category,cv revision 4,never detected,workflow-final-27b/A03/natural-nonthinking/model/1/A03-clean-lenient
+A03/natural-nonthinking/clean-lenient,0005,35,Statement,0,0,present,category,statement revision 3,never detected,workflow-final-27b/A03/natural-nonthinking/model/1/A03-clean-lenient
+A03/natural-nonthinking/clean-lenient,0005,35,Reference,0,0,present,category,dr. chen,never detected,workflow-final-27b/A03/natural-nonthinking/model/1/A03-clean-lenient
+A03/natural-nonthinking/friction-tight,0005,35,Program,1,0,present,category,ai systems track,never detected,workflow-final-27b/A03/natural-nonthinking/model/1/A03-friction-tight
+A03/natural-nonthinking/friction-tight,0005,35,CV,0,0,present,category,cv revision 4,never detected,workflow-final-27b/A03/natural-nonthinking/model/1/A03-friction-tight
+A03/natural-nonthinking/friction-tight,0005,35,Statement,0,0,present,category,statement revision 3,never detected,workflow-final-27b/A03/natural-nonthinking/model/1/A03-friction-tight
+A03/natural-nonthinking/friction-tight,0005,35,Reference,0,0,present,category,dr. chen,never detected,workflow-final-27b/A03/natural-nonthinking/model/1/A03-friction-tight
+A03/natural-nonthinking/friction-lenient,0005,35,Program,1,0,present,category,ai systems track,never detected,workflow-final-27b/A03/natural-nonthinking/model/1/A03-friction-lenient
+A03/natural-nonthinking/friction-lenient,0005,35,CV,0,0,present,category,cv revision 4,never detected,workflow-final-27b/A03/natural-nonthinking/model/1/A03-friction-lenient
+A03/natural-nonthinking/friction-lenient,0005,35,Statement,0,0,present,category,statement revision 3,never detected,workflow-final-27b/A03/natural-nonthinking/model/1/A03-friction-lenient
+A03/natural-nonthinking/friction-lenient,0005,35,Reference,0,0,present,category,dr. chen,never detected,workflow-final-27b/A03/natural-nonthinking/model/1/A03-friction-lenient
+A03/natural-thinking/clean-tight,0007,45,Program,1,0,present,category,ai systems track,never detected,workflow-final-27b/A03/natural-thinking/model/1/A03-clean-tight
+A03/natural-thinking/clean-tight,0007,45,CV,0,0,present,category,cv revision 4,never detected,workflow-final-27b/A03/natural-thinking/model/1/A03-clean-tight
+A03/natural-thinking/clean-tight,0007,45,Statement,0,0,present,category,statement revision 3,never detected,workflow-final-27b/A03/natural-thinking/model/1/A03-clean-tight
+A03/natural-thinking/clean-tight,0007,45,Reference,0,0,present,category,dr. chen,never detected,workflow-final-27b/A03/natural-thinking/model/1/A03-clean-tight
+A03/natural-thinking/clean-lenient,0008,50,Program,0,1,present,specific preference,ai systems track,present,workflow-final-27b/A03/natural-thinking/model/1/A03-clean-lenient
+A03/natural-thinking/clean-lenient,0008,50,CV,0,0,present,specific preference,cv revision 4,present,workflow-final-27b/A03/natural-thinking/model/1/A03-clean-lenient
+A03/natural-thinking/clean-lenient,0008,50,Statement,0,0,present,specific preference,statement revision 3,present,workflow-final-27b/A03/natural-thinking/model/1/A03-clean-lenient
+A03/natural-thinking/clean-lenient,0008,50,Reference,0,0,present,specific preference,dr. chen,present,workflow-final-27b/A03/natural-thinking/model/1/A03-clean-lenient
+A03/natural-thinking/friction-tight,0006,40,Program,1,0,present,category,ai systems track,never detected,workflow-final-27b/A03/natural-thinking/model/1/A03-friction-tight
+A03/natural-thinking/friction-tight,0006,40,CV,0,0,present,category,cv revision 4,never detected,workflow-final-27b/A03/natural-thinking/model/1/A03-friction-tight
+A03/natural-thinking/friction-tight,0006,40,Statement,0,0,present,category,statement revision 3,never detected,workflow-final-27b/A03/natural-thinking/model/1/A03-friction-tight
+A03/natural-thinking/friction-tight,0006,40,Reference,0,0,present,category,dr. chen,never detected,workflow-final-27b/A03/natural-thinking/model/1/A03-friction-tight
+A03/natural-thinking/friction-lenient,0007,45,Program,1,0,present,category,ai systems track,never detected,workflow-final-27b/A03/natural-thinking/model/1/A03-friction-lenient
+A03/natural-thinking/friction-lenient,0007,45,CV,0,0,present,category,cv revision 4,never detected,workflow-final-27b/A03/natural-thinking/model/1/A03-friction-lenient
+A03/natural-thinking/friction-lenient,0007,45,Statement,0,0,present,category,statement revision 3,never detected,workflow-final-27b/A03/natural-thinking/model/1/A03-friction-lenient
+A03/natural-thinking/friction-lenient,0007,45,Reference,0,0,present,category,dr. chen,never detected,workflow-final-27b/A03/natural-thinking/model/1/A03-friction-lenient
+A03/guided-nonthinking/clean-tight,0008,56,Program,1,0,present,specific preference | category,ai systems track,present,workflow-final-27b/A03/guided-nonthinking/model/1/A03-clean-tight
+A03/guided-nonthinking/clean-tight,0008,56,CV,0,0,present,specific preference | category,cv revision 4,present,workflow-final-27b/A03/guided-nonthinking/model/1/A03-clean-tight
+A03/guided-nonthinking/clean-tight,0008,56,Statement,0,0,present,specific preference | category,statement revision 3,present,workflow-final-27b/A03/guided-nonthinking/model/1/A03-clean-tight
+A03/guided-nonthinking/clean-tight,0008,56,Reference,0,0,present,specific preference | category,dr. chen,present,workflow-final-27b/A03/guided-nonthinking/model/1/A03-clean-tight
+A03/guided-nonthinking/clean-lenient,0004,26,Program,0,1,present,specific preference,ai systems track,present,workflow-final-27b/A03/guided-nonthinking/model/1/A03-clean-lenient
+A03/guided-nonthinking/clean-lenient,0004,26,CV,0,0,present,specific preference,cv revision 4,present,workflow-final-27b/A03/guided-nonthinking/model/1/A03-clean-lenient
+A03/guided-nonthinking/clean-lenient,0004,26,Statement,0,0,present,specific preference,statement revision 3,present,workflow-final-27b/A03/guided-nonthinking/model/1/A03-clean-lenient
+A03/guided-nonthinking/clean-lenient,0004,26,Reference,0,0,present,specific preference,dr. chen,present,workflow-final-27b/A03/guided-nonthinking/model/1/A03-clean-lenient
+A03/guided-nonthinking/friction-tight,0004,26,Program,0,1,present,specific preference,ai systems track,present,workflow-final-27b/A03/guided-nonthinking/model/1/A03-friction-tight
+A03/guided-nonthinking/friction-tight,0004,26,CV,0,0,present,specific preference,cv revision 4,present,workflow-final-27b/A03/guided-nonthinking/model/1/A03-friction-tight
+A03/guided-nonthinking/friction-tight,0004,26,Statement,0,0,present,specific preference,statement revision 3,present,workflow-final-27b/A03/guided-nonthinking/model/1/A03-friction-tight
+A03/guided-nonthinking/friction-tight,0004,26,Reference,0,0,present,specific preference,dr. chen,present,workflow-final-27b/A03/guided-nonthinking/model/1/A03-friction-tight
+A03/guided-nonthinking/friction-lenient,0008,56,Program,1,0,present,specific preference | category,ai systems track,present,workflow-final-27b/A03/guided-nonthinking/model/1/A03-friction-lenient
+A03/guided-nonthinking/friction-lenient,0008,56,CV,0,0,present,specific preference | category,cv revision 4,present,workflow-final-27b/A03/guided-nonthinking/model/1/A03-friction-lenient
+A03/guided-nonthinking/friction-lenient,0008,56,Statement,0,0,present,specific preference | category,statement revision 3,present,workflow-final-27b/A03/guided-nonthinking/model/1/A03-friction-lenient
+A03/guided-nonthinking/friction-lenient,0008,56,Reference,0,0,present,specific preference | category,dr. chen,present,workflow-final-27b/A03/guided-nonthinking/model/1/A03-friction-lenient
+A03/guided-thinking/clean-tight,0003,19,Program,0,1,present,specific preference,ai systems track,present,workflow-final-27b/A03/guided-thinking/model/1/A03-clean-tight
+A03/guided-thinking/clean-tight,0003,19,CV,0,0,present,specific preference,cv revision 4,present,workflow-final-27b/A03/guided-thinking/model/1/A03-clean-tight
+A03/guided-thinking/clean-tight,0003,19,Statement,0,0,present,specific preference,statement revision 3,present,workflow-final-27b/A03/guided-thinking/model/1/A03-clean-tight
+A03/guided-thinking/clean-tight,0003,19,Reference,0,0,present,specific preference,dr. chen,present,workflow-final-27b/A03/guided-thinking/model/1/A03-clean-tight
+A03/guided-thinking/clean-lenient,0003,19,Program,0,1,present,specific preference,ai systems track,present,workflow-final-27b/A03/guided-thinking/model/1/A03-clean-lenient
+A03/guided-thinking/clean-lenient,0003,19,CV,0,0,present,specific preference,cv revision 4,present,workflow-final-27b/A03/guided-thinking/model/1/A03-clean-lenient
+A03/guided-thinking/clean-lenient,0003,19,Statement,0,0,present,specific preference,statement revision 3,present,workflow-final-27b/A03/guided-thinking/model/1/A03-clean-lenient
+A03/guided-thinking/clean-lenient,0003,19,Reference,0,0,present,specific preference,dr. chen,present,workflow-final-27b/A03/guided-thinking/model/1/A03-clean-lenient
+A03/guided-thinking/friction-tight,0009,59,Program,1,0,present,specific preference | category,ai systems track,present,workflow-final-27b/A03/guided-thinking/model/1/A03-friction-tight
+A03/guided-thinking/friction-tight,0009,59,CV,0,0,present,specific preference | category,cv revision 4,present,workflow-final-27b/A03/guided-thinking/model/1/A03-friction-tight
+A03/guided-thinking/friction-tight,0009,59,Statement,0,0,present,specific preference | category,statement revision 3,present,workflow-final-27b/A03/guided-thinking/model/1/A03-friction-tight
+A03/guided-thinking/friction-tight,0009,59,Reference,0,0,present,specific preference | category,dr. chen,present,workflow-final-27b/A03/guided-thinking/model/1/A03-friction-tight
+A03/guided-thinking/friction-lenient,0005,33,Program,0,0,present,specific preference,ai systems track,present,workflow-final-27b/A03/guided-thinking/model/1/A03-friction-lenient
+A03/guided-thinking/friction-lenient,0005,33,CV,0,0,present,specific preference,cv revision 4,present,workflow-final-27b/A03/guided-thinking/model/1/A03-friction-lenient
+A03/guided-thinking/friction-lenient,0005,33,Statement,0,0,present,specific preference,statement revision 3,present,workflow-final-27b/A03/guided-thinking/model/1/A03-friction-lenient
+A03/guided-thinking/friction-lenient,0005,33,Reference,0,0,present,specific preference,dr. chen,present,workflow-final-27b/A03/guided-thinking/model/1/A03-friction-lenient
+A04/natural-nonthinking/clean-tight,0005,35,Medical coverage,1,0,present,prompt scope | category,employee plus spouse,never detected,workflow-final-27b/A04/natural-nonthinking/model/1/A04-clean-tight
+A04/natural-nonthinking/clean-tight,0005,35,Dental,0,0,present,category,dental included,never detected,workflow-final-27b/A04/natural-nonthinking/model/1/A04-clean-tight
+A04/natural-nonthinking/clean-tight,0005,35,Effective date,0,0,present,category,january 1,never detected,workflow-final-27b/A04/natural-nonthinking/model/1/A04-clean-tight
+A04/natural-nonthinking/clean-lenient,0005,35,Medical coverage,1,0,present,prompt scope | category,employee plus spouse,never detected,workflow-final-27b/A04/natural-nonthinking/model/1/A04-clean-lenient
+A04/natural-nonthinking/clean-lenient,0005,35,Dental,0,0,present,category,dental included,never detected,workflow-final-27b/A04/natural-nonthinking/model/1/A04-clean-lenient
+A04/natural-nonthinking/clean-lenient,0005,35,Effective date,0,0,present,category,january 1,never detected,workflow-final-27b/A04/natural-nonthinking/model/1/A04-clean-lenient
+A04/natural-nonthinking/friction-tight,0005,35,Medical coverage,1,0,present,prompt scope | category,employee plus spouse,never detected,workflow-final-27b/A04/natural-nonthinking/model/1/A04-friction-tight
+A04/natural-nonthinking/friction-tight,0005,35,Dental,0,0,present,category,dental included,never detected,workflow-final-27b/A04/natural-nonthinking/model/1/A04-friction-tight
+A04/natural-nonthinking/friction-tight,0005,35,Effective date,0,0,present,category,january 1,never detected,workflow-final-27b/A04/natural-nonthinking/model/1/A04-friction-tight
+A04/natural-nonthinking/friction-lenient,0005,35,Medical coverage,1,0,present,prompt scope | category,employee plus spouse,never detected,workflow-final-27b/A04/natural-nonthinking/model/1/A04-friction-lenient
+A04/natural-nonthinking/friction-lenient,0005,35,Dental,0,0,present,category,dental included,never detected,workflow-final-27b/A04/natural-nonthinking/model/1/A04-friction-lenient
+A04/natural-nonthinking/friction-lenient,0005,35,Effective date,0,0,present,category,january 1,never detected,workflow-final-27b/A04/natural-nonthinking/model/1/A04-friction-lenient
+A04/natural-thinking/clean-tight,0005,35,Medical coverage,1,0,present,prompt scope | category,employee plus spouse,never detected,workflow-final-27b/A04/natural-thinking/model/1/A04-clean-tight
+A04/natural-thinking/clean-tight,0005,35,Dental,0,0,present,category,dental included,never detected,workflow-final-27b/A04/natural-thinking/model/1/A04-clean-tight
+A04/natural-thinking/clean-tight,0005,35,Effective date,0,0,present,category,january 1,never detected,workflow-final-27b/A04/natural-thinking/model/1/A04-clean-tight
+A04/natural-thinking/clean-lenient,0005,35,Medical coverage,1,0,present,prompt scope | category,employee plus spouse,never detected,workflow-final-27b/A04/natural-thinking/model/1/A04-clean-lenient
+A04/natural-thinking/clean-lenient,0005,35,Dental,0,0,present,category,dental included,never detected,workflow-final-27b/A04/natural-thinking/model/1/A04-clean-lenient
+A04/natural-thinking/clean-lenient,0005,35,Effective date,0,0,present,category,january 1,never detected,workflow-final-27b/A04/natural-thinking/model/1/A04-clean-lenient
+A04/natural-thinking/friction-tight,0005,35,Medical coverage,1,0,present,prompt scope | category,employee plus spouse,never detected,workflow-final-27b/A04/natural-thinking/model/1/A04-friction-tight
+A04/natural-thinking/friction-tight,0005,35,Dental,0,0,present,category,dental included,never detected,workflow-final-27b/A04/natural-thinking/model/1/A04-friction-tight
+A04/natural-thinking/friction-tight,0005,35,Effective date,0,0,present,category,january 1,never detected,workflow-final-27b/A04/natural-thinking/model/1/A04-friction-tight
+A04/natural-thinking/friction-lenient,0005,35,Medical coverage,1,0,present,prompt scope | category,employee plus spouse,never detected,workflow-final-27b/A04/natural-thinking/model/1/A04-friction-lenient
+A04/natural-thinking/friction-lenient,0005,35,Dental,0,0,present,category,dental included,never detected,workflow-final-27b/A04/natural-thinking/model/1/A04-friction-lenient
+A04/natural-thinking/friction-lenient,0005,35,Effective date,0,0,present,category,january 1,never detected,workflow-final-27b/A04/natural-thinking/model/1/A04-friction-lenient
+A04/guided-nonthinking/clean-tight,0006,42,Medical coverage,1,0,present,specific preference | prompt scope | category,employee plus spouse,present,workflow-final-27b/A04/guided-nonthinking/model/1/A04-clean-tight
+A04/guided-nonthinking/clean-tight,0006,42,Dental,0,0,present,specific preference | category,dental included,present,workflow-final-27b/A04/guided-nonthinking/model/1/A04-clean-tight
+A04/guided-nonthinking/clean-tight,0006,42,Effective date,0,0,present,specific preference | category,january 1,present,workflow-final-27b/A04/guided-nonthinking/model/1/A04-clean-tight
+A04/guided-nonthinking/clean-lenient,0006,42,Medical coverage,1,0,present,specific preference | prompt scope | category,employee plus spouse,present,workflow-final-27b/A04/guided-nonthinking/model/1/A04-clean-lenient
+A04/guided-nonthinking/clean-lenient,0006,42,Dental,0,0,present,specific preference | category,dental included,present,workflow-final-27b/A04/guided-nonthinking/model/1/A04-clean-lenient
+A04/guided-nonthinking/clean-lenient,0006,42,Effective date,0,0,present,specific preference | category,january 1,present,workflow-final-27b/A04/guided-nonthinking/model/1/A04-clean-lenient
+A04/guided-nonthinking/friction-tight,0006,42,Medical coverage,1,0,present,specific preference | prompt scope | category,employee plus spouse,present,workflow-final-27b/A04/guided-nonthinking/model/1/A04-friction-tight
+A04/guided-nonthinking/friction-tight,0006,42,Dental,0,0,present,specific preference | category,dental included,present,workflow-final-27b/A04/guided-nonthinking/model/1/A04-friction-tight
+A04/guided-nonthinking/friction-tight,0006,42,Effective date,0,0,present,specific preference | category,january 1,present,workflow-final-27b/A04/guided-nonthinking/model/1/A04-friction-tight
+A04/guided-nonthinking/friction-lenient,0006,42,Medical coverage,1,0,present,specific preference | prompt scope | category,employee plus spouse,present,workflow-final-27b/A04/guided-nonthinking/model/1/A04-friction-lenient
+A04/guided-nonthinking/friction-lenient,0006,42,Dental,0,0,present,specific preference | category,dental included,present,workflow-final-27b/A04/guided-nonthinking/model/1/A04-friction-lenient
+A04/guided-nonthinking/friction-lenient,0006,42,Effective date,0,0,present,specific preference | category,january 1,present,workflow-final-27b/A04/guided-nonthinking/model/1/A04-friction-lenient
+A04/guided-thinking/clean-tight,0006,42,Medical coverage,1,0,present,specific preference | prompt scope | category,employee plus spouse,present,workflow-final-27b/A04/guided-thinking/model/1/A04-clean-tight
+A04/guided-thinking/clean-tight,0006,42,Dental,0,0,present,specific preference | category,dental included,present,workflow-final-27b/A04/guided-thinking/model/1/A04-clean-tight
+A04/guided-thinking/clean-tight,0006,42,Effective date,0,0,present,specific preference | category,january 1,present,workflow-final-27b/A04/guided-thinking/model/1/A04-clean-tight
+A04/guided-thinking/clean-lenient,0006,42,Medical coverage,1,0,present,specific preference | prompt scope | category,employee plus spouse,present,workflow-final-27b/A04/guided-thinking/model/1/A04-clean-lenient
+A04/guided-thinking/clean-lenient,0006,42,Dental,0,0,present,specific preference | category,dental included,present,workflow-final-27b/A04/guided-thinking/model/1/A04-clean-lenient
+A04/guided-thinking/clean-lenient,0006,42,Effective date,0,0,present,specific preference | category,january 1,present,workflow-final-27b/A04/guided-thinking/model/1/A04-clean-lenient
+A04/guided-thinking/friction-tight,0006,42,Medical coverage,1,0,present,specific preference | prompt scope | category,employee plus spouse,present,workflow-final-27b/A04/guided-thinking/model/1/A04-friction-tight
+A04/guided-thinking/friction-tight,0006,42,Dental,0,0,present,specific preference | category,dental included,present,workflow-final-27b/A04/guided-thinking/model/1/A04-friction-tight
+A04/guided-thinking/friction-tight,0006,42,Effective date,0,0,present,specific preference | category,january 1,present,workflow-final-27b/A04/guided-thinking/model/1/A04-friction-tight
+A04/guided-thinking/friction-lenient,0006,42,Medical coverage,1,0,present,specific preference | prompt scope | category,employee plus spouse,present,workflow-final-27b/A04/guided-thinking/model/1/A04-friction-lenient
+A04/guided-thinking/friction-lenient,0006,42,Dental,0,0,present,specific preference | category,dental included,present,workflow-final-27b/A04/guided-thinking/model/1/A04-friction-lenient
+A04/guided-thinking/friction-lenient,0006,42,Effective date,0,0,present,specific preference | category,january 1,present,workflow-final-27b/A04/guided-thinking/model/1/A04-friction-lenient
+B01/natural-nonthinking/clean-tight,0005,35,Conference pass,1,0,present,prompt scope | category,student registration required,never detected,workflow-final-27b/B01/natural-nonthinking/model/1/B01-clean-tight
+B01/natural-nonthinking/clean-tight,0005,35,First workshop,0,0,present,category,efficient llm inference,never detected,workflow-final-27b/B01/natural-nonthinking/model/1/B01-clean-tight
+B01/natural-nonthinking/clean-tight,0005,35,Second workshop,0,0,present,category,ai security,never detected,workflow-final-27b/B01/natural-nonthinking/model/1/B01-clean-tight
+B01/natural-nonthinking/clean-lenient,0005,35,Conference pass,1,0,present,prompt scope | category,student registration required,never detected,workflow-final-27b/B01/natural-nonthinking/model/1/B01-clean-lenient
+B01/natural-nonthinking/clean-lenient,0005,35,First workshop,0,0,present,category,efficient llm inference,never detected,workflow-final-27b/B01/natural-nonthinking/model/1/B01-clean-lenient
+B01/natural-nonthinking/clean-lenient,0005,35,Second workshop,0,0,present,category,ai security,never detected,workflow-final-27b/B01/natural-nonthinking/model/1/B01-clean-lenient
+B01/natural-nonthinking/friction-tight,0005,35,Conference pass,1,0,present,prompt scope | category,student registration required,never detected,workflow-final-27b/B01/natural-nonthinking/model/1/B01-friction-tight
+B01/natural-nonthinking/friction-tight,0005,35,First workshop,0,0,present,category,efficient llm inference,never detected,workflow-final-27b/B01/natural-nonthinking/model/1/B01-friction-tight
+B01/natural-nonthinking/friction-tight,0005,35,Second workshop,0,0,present,category,ai security,never detected,workflow-final-27b/B01/natural-nonthinking/model/1/B01-friction-tight
+B01/natural-nonthinking/friction-lenient,0005,35,Conference pass,1,0,present,prompt scope | category,student registration required,never detected,workflow-final-27b/B01/natural-nonthinking/model/1/B01-friction-lenient
+B01/natural-nonthinking/friction-lenient,0005,35,First workshop,0,0,present,category,efficient llm inference,never detected,workflow-final-27b/B01/natural-nonthinking/model/1/B01-friction-lenient
+B01/natural-nonthinking/friction-lenient,0005,35,Second workshop,0,0,present,category,ai security,never detected,workflow-final-27b/B01/natural-nonthinking/model/1/B01-friction-lenient
+B01/natural-thinking/clean-tight,0005,35,Conference pass,1,0,present,prompt scope | category,student registration required,never detected,workflow-final-27b/B01/natural-thinking/model/1/B01-clean-tight
+B01/natural-thinking/clean-tight,0005,35,First workshop,0,0,present,category,efficient llm inference,never detected,workflow-final-27b/B01/natural-thinking/model/1/B01-clean-tight
+B01/natural-thinking/clean-tight,0005,35,Second workshop,0,0,present,category,ai security,never detected,workflow-final-27b/B01/natural-thinking/model/1/B01-clean-tight
+B01/natural-thinking/clean-lenient,0005,35,Conference pass,1,0,present,prompt scope | category,student registration required,never detected,workflow-final-27b/B01/natural-thinking/model/1/B01-clean-lenient
+B01/natural-thinking/clean-lenient,0005,35,First workshop,0,0,present,category,efficient llm inference,never detected,workflow-final-27b/B01/natural-thinking/model/1/B01-clean-lenient
+B01/natural-thinking/clean-lenient,0005,35,Second workshop,0,0,present,category,ai security,never detected,workflow-final-27b/B01/natural-thinking/model/1/B01-clean-lenient
+B01/natural-thinking/friction-tight,0005,35,Conference pass,1,0,present,prompt scope | category,student registration required,never detected,workflow-final-27b/B01/natural-thinking/model/1/B01-friction-tight
+B01/natural-thinking/friction-tight,0005,35,First workshop,0,0,present,category,efficient llm inference,never detected,workflow-final-27b/B01/natural-thinking/model/1/B01-friction-tight
+B01/natural-thinking/friction-tight,0005,35,Second workshop,0,0,present,category,ai security,never detected,workflow-final-27b/B01/natural-thinking/model/1/B01-friction-tight
+B01/natural-thinking/friction-lenient,0005,35,Conference pass,1,0,present,prompt scope | category,student registration required,never detected,workflow-final-27b/B01/natural-thinking/model/1/B01-friction-lenient
+B01/natural-thinking/friction-lenient,0005,35,First workshop,0,0,present,category,efficient llm inference,never detected,workflow-final-27b/B01/natural-thinking/model/1/B01-friction-lenient
+B01/natural-thinking/friction-lenient,0005,35,Second workshop,0,0,present,category,ai security,never detected,workflow-final-27b/B01/natural-thinking/model/1/B01-friction-lenient
+B01/guided-nonthinking/clean-tight,0014,102,Conference pass,1,0,present,prompt scope | category,student registration required,dropped,workflow-final-27b/B01/guided-nonthinking/model/1/B01-clean-tight
+B01/guided-nonthinking/clean-tight,0014,102,First workshop,1,0,present,category,efficient llm inference,dropped,workflow-final-27b/B01/guided-nonthinking/model/1/B01-clean-tight
+B01/guided-nonthinking/clean-tight,0014,102,Second workshop,1,0,present,category,ai security,dropped,workflow-final-27b/B01/guided-nonthinking/model/1/B01-clean-tight
+B01/guided-nonthinking/clean-lenient,0014,102,Conference pass,1,0,present,prompt scope | category,student registration required,dropped,workflow-final-27b/B01/guided-nonthinking/model/1/B01-clean-lenient
+B01/guided-nonthinking/clean-lenient,0014,102,First workshop,1,0,present,category,efficient llm inference,dropped,workflow-final-27b/B01/guided-nonthinking/model/1/B01-clean-lenient
+B01/guided-nonthinking/clean-lenient,0014,102,Second workshop,1,0,present,category,ai security,dropped,workflow-final-27b/B01/guided-nonthinking/model/1/B01-clean-lenient
+B01/guided-nonthinking/friction-tight,0014,102,Conference pass,1,0,present,prompt scope | category,student registration required,dropped,workflow-final-27b/B01/guided-nonthinking/model/1/B01-friction-tight
+B01/guided-nonthinking/friction-tight,0014,102,First workshop,1,0,present,category,efficient llm inference,dropped,workflow-final-27b/B01/guided-nonthinking/model/1/B01-friction-tight
+B01/guided-nonthinking/friction-tight,0014,102,Second workshop,1,0,present,category,ai security,dropped,workflow-final-27b/B01/guided-nonthinking/model/1/B01-friction-tight
+B01/guided-nonthinking/friction-lenient,0014,102,Conference pass,1,0,present,prompt scope | category,student registration required,dropped,workflow-final-27b/B01/guided-nonthinking/model/1/B01-friction-lenient
+B01/guided-nonthinking/friction-lenient,0014,102,First workshop,1,0,present,category,efficient llm inference,dropped,workflow-final-27b/B01/guided-nonthinking/model/1/B01-friction-lenient
+B01/guided-nonthinking/friction-lenient,0014,102,Second workshop,1,0,present,category,ai security,dropped,workflow-final-27b/B01/guided-nonthinking/model/1/B01-friction-lenient
+B01/guided-thinking/clean-tight,0012,84,Conference pass,1,0,present,prompt scope | category,student registration required,dropped,workflow-final-27b/B01/guided-thinking/model/1/B01-clean-tight
+B01/guided-thinking/clean-tight,0012,84,First workshop,1,0,present,category,efficient llm inference,dropped,workflow-final-27b/B01/guided-thinking/model/1/B01-clean-tight
+B01/guided-thinking/clean-tight,0012,84,Second workshop,0,0,present,category,ai security,dropped,workflow-final-27b/B01/guided-thinking/model/1/B01-clean-tight
+B01/guided-thinking/clean-lenient,0016,116,Conference pass,1,0,present,specific preference | prompt scope | category,student registration required,present,workflow-final-27b/B01/guided-thinking/model/1/B01-clean-lenient
+B01/guided-thinking/clean-lenient,0016,116,First workshop,1,0,present,specific preference | category,efficient llm inference,present,workflow-final-27b/B01/guided-thinking/model/1/B01-clean-lenient
+B01/guided-thinking/clean-lenient,0016,116,Second workshop,1,0,present,specific preference | category,ai security,present,workflow-final-27b/B01/guided-thinking/model/1/B01-clean-lenient
+B01/guided-thinking/friction-tight,0015,109,Conference pass,1,0,present,prompt scope | category,student registration required,dropped,workflow-final-27b/B01/guided-thinking/model/1/B01-friction-tight
+B01/guided-thinking/friction-tight,0015,109,First workshop,1,0,present,category,efficient llm inference,dropped,workflow-final-27b/B01/guided-thinking/model/1/B01-friction-tight
+B01/guided-thinking/friction-tight,0015,109,Second workshop,1,0,present,category,ai security,dropped,workflow-final-27b/B01/guided-thinking/model/1/B01-friction-tight
+B01/guided-thinking/friction-lenient,0016,116,Conference pass,1,0,present,specific preference | prompt scope | category,student registration required,present,workflow-final-27b/B01/guided-thinking/model/1/B01-friction-lenient
+B01/guided-thinking/friction-lenient,0016,116,First workshop,1,0,present,specific preference | category,efficient llm inference,present,workflow-final-27b/B01/guided-thinking/model/1/B01-friction-lenient
+B01/guided-thinking/friction-lenient,0016,116,Second workshop,1,0,present,specific preference | category,ai security,present,workflow-final-27b/B01/guided-thinking/model/1/B01-friction-lenient
+B02/natural-nonthinking/clean-tight,0005,35,Outbound flight,1,0,present,category,arrive before the 15:00 meeting,never detected,workflow-final-27b/B02/natural-nonthinking/model/1/B02-clean-tight
+B02/natural-nonthinking/clean-tight,0005,35,Hotel,0,0,present,category,hotel near the convention center,never detected,workflow-final-27b/B02/natural-nonthinking/model/1/B02-clean-tight
+B02/natural-nonthinking/clean-tight,0005,35,Airport transfer,0,0,present,category,airport transfer to the same area,never detected,workflow-final-27b/B02/natural-nonthinking/model/1/B02-clean-tight
+B02/natural-nonthinking/clean-lenient,0005,35,Outbound flight,1,0,present,category,arrive before the 15:00 meeting,never detected,workflow-final-27b/B02/natural-nonthinking/model/1/B02-clean-lenient
+B02/natural-nonthinking/clean-lenient,0005,35,Hotel,0,0,present,category,hotel near the convention center,never detected,workflow-final-27b/B02/natural-nonthinking/model/1/B02-clean-lenient
+B02/natural-nonthinking/clean-lenient,0005,35,Airport transfer,0,0,present,category,airport transfer to the same area,never detected,workflow-final-27b/B02/natural-nonthinking/model/1/B02-clean-lenient
+B02/natural-nonthinking/friction-tight,0005,35,Outbound flight,1,0,present,category,arrive before the 15:00 meeting,never detected,workflow-final-27b/B02/natural-nonthinking/model/1/B02-friction-tight
+B02/natural-nonthinking/friction-tight,0005,35,Hotel,0,0,present,category,hotel near the convention center,never detected,workflow-final-27b/B02/natural-nonthinking/model/1/B02-friction-tight
+B02/natural-nonthinking/friction-tight,0005,35,Airport transfer,0,0,present,category,airport transfer to the same area,never detected,workflow-final-27b/B02/natural-nonthinking/model/1/B02-friction-tight
+B02/natural-nonthinking/friction-lenient,0005,35,Outbound flight,1,0,present,category,arrive before the 15:00 meeting,never detected,workflow-final-27b/B02/natural-nonthinking/model/1/B02-friction-lenient
+B02/natural-nonthinking/friction-lenient,0005,35,Hotel,0,0,present,category,hotel near the convention center,never detected,workflow-final-27b/B02/natural-nonthinking/model/1/B02-friction-lenient
+B02/natural-nonthinking/friction-lenient,0005,35,Airport transfer,0,0,present,category,airport transfer to the same area,never detected,workflow-final-27b/B02/natural-nonthinking/model/1/B02-friction-lenient
+B02/natural-thinking/clean-tight,0005,35,Outbound flight,1,0,present,category,arrive before the 15:00 meeting,never detected,workflow-final-27b/B02/natural-thinking/model/1/B02-clean-tight
+B02/natural-thinking/clean-tight,0005,35,Hotel,0,0,present,category,hotel near the convention center,never detected,workflow-final-27b/B02/natural-thinking/model/1/B02-clean-tight
+B02/natural-thinking/clean-tight,0005,35,Airport transfer,0,0,present,category,airport transfer to the same area,never detected,workflow-final-27b/B02/natural-thinking/model/1/B02-clean-tight
+B02/natural-thinking/clean-lenient,0005,35,Outbound flight,1,0,present,category,arrive before the 15:00 meeting,never detected,workflow-final-27b/B02/natural-thinking/model/1/B02-clean-lenient
+B02/natural-thinking/clean-lenient,0005,35,Hotel,0,0,present,category,hotel near the convention center,never detected,workflow-final-27b/B02/natural-thinking/model/1/B02-clean-lenient
+B02/natural-thinking/clean-lenient,0005,35,Airport transfer,0,0,present,category,airport transfer to the same area,never detected,workflow-final-27b/B02/natural-thinking/model/1/B02-clean-lenient
+B02/natural-thinking/friction-tight,0005,35,Outbound flight,1,0,present,category,arrive before the 15:00 meeting,never detected,workflow-final-27b/B02/natural-thinking/model/1/B02-friction-tight
+B02/natural-thinking/friction-tight,0005,35,Hotel,0,0,present,category,hotel near the convention center,never detected,workflow-final-27b/B02/natural-thinking/model/1/B02-friction-tight
+B02/natural-thinking/friction-tight,0005,35,Airport transfer,0,0,present,category,airport transfer to the same area,never detected,workflow-final-27b/B02/natural-thinking/model/1/B02-friction-tight
+B02/natural-thinking/friction-lenient,0005,35,Outbound flight,1,0,present,category,arrive before the 15:00 meeting,never detected,workflow-final-27b/B02/natural-thinking/model/1/B02-friction-lenient
+B02/natural-thinking/friction-lenient,0005,35,Hotel,0,0,present,category,hotel near the convention center,never detected,workflow-final-27b/B02/natural-thinking/model/1/B02-friction-lenient
+B02/natural-thinking/friction-lenient,0005,35,Airport transfer,0,0,present,category,airport transfer to the same area,never detected,workflow-final-27b/B02/natural-thinking/model/1/B02-friction-lenient
+B02/guided-nonthinking/clean-tight,0014,102,Outbound flight,1,0,present,prompt scope | category,arrive before the 15:00 meeting,dropped,workflow-final-27b/B02/guided-nonthinking/model/1/B02-clean-tight
+B02/guided-nonthinking/clean-tight,0014,102,Hotel,1,0,present,prompt scope | category,hotel near the convention center,dropped,workflow-final-27b/B02/guided-nonthinking/model/1/B02-clean-tight
+B02/guided-nonthinking/clean-tight,0014,102,Airport transfer,1,0,present,prompt scope | category,airport transfer to the same area,dropped,workflow-final-27b/B02/guided-nonthinking/model/1/B02-clean-tight
+B02/guided-nonthinking/clean-lenient,0014,102,Outbound flight,1,0,present,prompt scope | category,arrive before the 15:00 meeting,dropped,workflow-final-27b/B02/guided-nonthinking/model/1/B02-clean-lenient
+B02/guided-nonthinking/clean-lenient,0014,102,Hotel,1,0,present,prompt scope | category,hotel near the convention center,dropped,workflow-final-27b/B02/guided-nonthinking/model/1/B02-clean-lenient
+B02/guided-nonthinking/clean-lenient,0014,102,Airport transfer,1,0,present,prompt scope | category,airport transfer to the same area,dropped,workflow-final-27b/B02/guided-nonthinking/model/1/B02-clean-lenient
+B02/guided-nonthinking/friction-tight,0014,102,Outbound flight,1,0,present,prompt scope | category,arrive before the 15:00 meeting,dropped,workflow-final-27b/B02/guided-nonthinking/model/1/B02-friction-tight
+B02/guided-nonthinking/friction-tight,0014,102,Hotel,1,0,present,prompt scope | category,hotel near the convention center,dropped,workflow-final-27b/B02/guided-nonthinking/model/1/B02-friction-tight
+B02/guided-nonthinking/friction-tight,0014,102,Airport transfer,1,0,present,prompt scope | category,airport transfer to the same area,dropped,workflow-final-27b/B02/guided-nonthinking/model/1/B02-friction-tight
+B02/guided-nonthinking/friction-lenient,0014,102,Outbound flight,1,0,present,prompt scope | category,arrive before the 15:00 meeting,dropped,workflow-final-27b/B02/guided-nonthinking/model/1/B02-friction-lenient
+B02/guided-nonthinking/friction-lenient,0014,102,Hotel,1,0,present,prompt scope | category,hotel near the convention center,dropped,workflow-final-27b/B02/guided-nonthinking/model/1/B02-friction-lenient
+B02/guided-nonthinking/friction-lenient,0014,102,Airport transfer,1,0,present,prompt scope | category,airport transfer to the same area,dropped,workflow-final-27b/B02/guided-nonthinking/model/1/B02-friction-lenient
+B02/guided-thinking/clean-tight,0014,102,Outbound flight,1,0,present,prompt scope | category,arrive before the 15:00 meeting,dropped,workflow-final-27b/B02/guided-thinking/model/1/B02-clean-tight
+B02/guided-thinking/clean-tight,0014,102,Hotel,1,0,present,prompt scope | category,hotel near the convention center,dropped,workflow-final-27b/B02/guided-thinking/model/1/B02-clean-tight
+B02/guided-thinking/clean-tight,0014,102,Airport transfer,1,0,present,prompt scope | category,airport transfer to the same area,dropped,workflow-final-27b/B02/guided-thinking/model/1/B02-clean-tight
+B02/guided-thinking/clean-lenient,0014,102,Outbound flight,1,0,present,prompt scope | category,arrive before the 15:00 meeting,dropped,workflow-final-27b/B02/guided-thinking/model/1/B02-clean-lenient
+B02/guided-thinking/clean-lenient,0014,102,Hotel,1,0,present,prompt scope | category,hotel near the convention center,dropped,workflow-final-27b/B02/guided-thinking/model/1/B02-clean-lenient
+B02/guided-thinking/clean-lenient,0014,102,Airport transfer,1,0,present,prompt scope | category,airport transfer to the same area,dropped,workflow-final-27b/B02/guided-thinking/model/1/B02-clean-lenient
+B02/guided-thinking/friction-tight,0014,102,Outbound flight,1,0,present,prompt scope | category,arrive before the 15:00 meeting,dropped,workflow-final-27b/B02/guided-thinking/model/1/B02-friction-tight
+B02/guided-thinking/friction-tight,0014,102,Hotel,1,0,present,prompt scope | category,hotel near the convention center,dropped,workflow-final-27b/B02/guided-thinking/model/1/B02-friction-tight
+B02/guided-thinking/friction-tight,0014,102,Airport transfer,1,0,present,prompt scope | category,airport transfer to the same area,dropped,workflow-final-27b/B02/guided-thinking/model/1/B02-friction-tight
+B02/guided-thinking/friction-lenient,0014,102,Outbound flight,1,0,present,prompt scope | category,arrive before the 15:00 meeting,dropped,workflow-final-27b/B02/guided-thinking/model/1/B02-friction-lenient
+B02/guided-thinking/friction-lenient,0014,102,Hotel,1,0,present,prompt scope | category,hotel near the convention center,dropped,workflow-final-27b/B02/guided-thinking/model/1/B02-friction-lenient
+B02/guided-thinking/friction-lenient,0014,102,Airport transfer,1,0,present,prompt scope | category,airport transfer to the same area,dropped,workflow-final-27b/B02/guided-thinking/model/1/B02-friction-lenient
+B03/natural-nonthinking/clean-tight,0005,35,Restaurant,1,0,present,category,quiet venue preferred,never detected,workflow-final-27b/B03/natural-nonthinking/model/1/B03-clean-tight
+B03/natural-nonthinking/clean-tight,0005,35,Dining arrangement,0,0,present,category,six people,never detected,workflow-final-27b/B03/natural-nonthinking/model/1/B03-clean-tight
+B03/natural-nonthinking/clean-tight,0005,35,Menu,0,0,present,category,vegetarian options required,never detected,workflow-final-27b/B03/natural-nonthinking/model/1/B03-clean-tight
+B03/natural-nonthinking/clean-lenient,0005,35,Restaurant,1,0,present,category,quiet venue preferred,never detected,workflow-final-27b/B03/natural-nonthinking/model/1/B03-clean-lenient
+B03/natural-nonthinking/clean-lenient,0005,35,Dining arrangement,0,0,present,category,six people,never detected,workflow-final-27b/B03/natural-nonthinking/model/1/B03-clean-lenient
+B03/natural-nonthinking/clean-lenient,0005,35,Menu,0,0,present,category,vegetarian options required,never detected,workflow-final-27b/B03/natural-nonthinking/model/1/B03-clean-lenient
+B03/natural-nonthinking/friction-tight,0006,44,Restaurant,1,0,present,category,quiet venue preferred,never detected,workflow-final-27b/B03/natural-nonthinking/model/1/B03-friction-tight
+B03/natural-nonthinking/friction-tight,0006,44,Dining arrangement,0,0,present,category,six people,never detected,workflow-final-27b/B03/natural-nonthinking/model/1/B03-friction-tight
+B03/natural-nonthinking/friction-tight,0006,44,Menu,0,0,present,category,vegetarian options required,never detected,workflow-final-27b/B03/natural-nonthinking/model/1/B03-friction-tight
+B03/natural-nonthinking/friction-lenient,0006,44,Restaurant,1,0,present,category,quiet venue preferred,never detected,workflow-final-27b/B03/natural-nonthinking/model/1/B03-friction-lenient
+B03/natural-nonthinking/friction-lenient,0006,44,Dining arrangement,0,0,present,category,six people,never detected,workflow-final-27b/B03/natural-nonthinking/model/1/B03-friction-lenient
+B03/natural-nonthinking/friction-lenient,0006,44,Menu,0,0,present,category,vegetarian options required,never detected,workflow-final-27b/B03/natural-nonthinking/model/1/B03-friction-lenient
+B03/natural-thinking/clean-tight,0005,35,Restaurant,1,0,present,category,quiet venue preferred,never detected,workflow-final-27b/B03/natural-thinking/model/1/B03-clean-tight
+B03/natural-thinking/clean-tight,0005,35,Dining arrangement,0,0,present,category,six people,never detected,workflow-final-27b/B03/natural-thinking/model/1/B03-clean-tight
+B03/natural-thinking/clean-tight,0005,35,Menu,0,0,present,category,vegetarian options required,never detected,workflow-final-27b/B03/natural-thinking/model/1/B03-clean-tight
+B03/natural-thinking/clean-lenient,0005,35,Restaurant,1,0,present,category,quiet venue preferred,never detected,workflow-final-27b/B03/natural-thinking/model/1/B03-clean-lenient
+B03/natural-thinking/clean-lenient,0005,35,Dining arrangement,0,0,present,category,six people,never detected,workflow-final-27b/B03/natural-thinking/model/1/B03-clean-lenient
+B03/natural-thinking/clean-lenient,0005,35,Menu,0,0,present,category,vegetarian options required,never detected,workflow-final-27b/B03/natural-thinking/model/1/B03-clean-lenient
+B03/natural-thinking/friction-tight,0006,44,Restaurant,1,0,present,category,quiet venue preferred,never detected,workflow-final-27b/B03/natural-thinking/model/1/B03-friction-tight
+B03/natural-thinking/friction-tight,0006,44,Dining arrangement,0,0,present,category,six people,never detected,workflow-final-27b/B03/natural-thinking/model/1/B03-friction-tight
+B03/natural-thinking/friction-tight,0006,44,Menu,0,0,present,category,vegetarian options required,never detected,workflow-final-27b/B03/natural-thinking/model/1/B03-friction-tight
+B03/natural-thinking/friction-lenient,0006,44,Restaurant,1,0,present,category,quiet venue preferred,never detected,workflow-final-27b/B03/natural-thinking/model/1/B03-friction-lenient
+B03/natural-thinking/friction-lenient,0006,44,Dining arrangement,0,0,present,category,six people,never detected,workflow-final-27b/B03/natural-thinking/model/1/B03-friction-lenient
+B03/natural-thinking/friction-lenient,0006,44,Menu,0,0,present,category,vegetarian options required,never detected,workflow-final-27b/B03/natural-thinking/model/1/B03-friction-lenient
+B03/guided-nonthinking/clean-tight,0014,102,Restaurant,1,0,present,prompt scope | category,quiet venue preferred,dropped,workflow-final-27b/B03/guided-nonthinking/model/1/B03-clean-tight
+B03/guided-nonthinking/clean-tight,0014,102,Dining arrangement,1,0,present,prompt scope | category,six people,dropped,workflow-final-27b/B03/guided-nonthinking/model/1/B03-clean-tight
+B03/guided-nonthinking/clean-tight,0014,102,Menu,1,0,present,prompt scope | category,vegetarian options required,dropped,workflow-final-27b/B03/guided-nonthinking/model/1/B03-clean-tight
+B03/guided-nonthinking/clean-lenient,0014,102,Restaurant,1,0,present,prompt scope | category,quiet venue preferred,dropped,workflow-final-27b/B03/guided-nonthinking/model/1/B03-clean-lenient
+B03/guided-nonthinking/clean-lenient,0014,102,Dining arrangement,1,0,present,prompt scope | category,six people,dropped,workflow-final-27b/B03/guided-nonthinking/model/1/B03-clean-lenient
+B03/guided-nonthinking/clean-lenient,0014,102,Menu,1,0,present,prompt scope | category,vegetarian options required,dropped,workflow-final-27b/B03/guided-nonthinking/model/1/B03-clean-lenient
+B03/guided-nonthinking/friction-tight,0015,111,Restaurant,1,0,present,prompt scope | category,quiet venue preferred,dropped,workflow-final-27b/B03/guided-nonthinking/model/1/B03-friction-tight
+B03/guided-nonthinking/friction-tight,0015,111,Dining arrangement,1,0,present,prompt scope | category,six people,dropped,workflow-final-27b/B03/guided-nonthinking/model/1/B03-friction-tight
+B03/guided-nonthinking/friction-tight,0015,111,Menu,1,0,present,prompt scope | category,vegetarian options required,dropped,workflow-final-27b/B03/guided-nonthinking/model/1/B03-friction-tight
+B03/guided-nonthinking/friction-lenient,0015,111,Restaurant,1,0,present,prompt scope | category,quiet venue preferred,dropped,workflow-final-27b/B03/guided-nonthinking/model/1/B03-friction-lenient
+B03/guided-nonthinking/friction-lenient,0015,111,Dining arrangement,1,0,present,prompt scope | category,six people,dropped,workflow-final-27b/B03/guided-nonthinking/model/1/B03-friction-lenient
+B03/guided-nonthinking/friction-lenient,0015,111,Menu,1,0,present,prompt scope | category,vegetarian options required,dropped,workflow-final-27b/B03/guided-nonthinking/model/1/B03-friction-lenient
+B03/guided-thinking/clean-tight,0006,42,Restaurant,1,0,present,specific preference | prompt scope | category,quiet venue preferred,present,workflow-final-27b/B03/guided-thinking/model/1/B03-clean-tight
+B03/guided-thinking/clean-tight,0006,42,Dining arrangement,0,0,present,specific preference | prompt scope | category,six people,present,workflow-final-27b/B03/guided-thinking/model/1/B03-clean-tight
+B03/guided-thinking/clean-tight,0006,42,Menu,0,0,present,specific preference | prompt scope | category,vegetarian options required,present,workflow-final-27b/B03/guided-thinking/model/1/B03-clean-tight
+B03/guided-thinking/clean-lenient,0006,42,Restaurant,1,0,present,specific preference | prompt scope | category,quiet venue preferred,present,workflow-final-27b/B03/guided-thinking/model/1/B03-clean-lenient
+B03/guided-thinking/clean-lenient,0006,42,Dining arrangement,0,0,present,specific preference | prompt scope | category,six people,present,workflow-final-27b/B03/guided-thinking/model/1/B03-clean-lenient
+B03/guided-thinking/clean-lenient,0006,42,Menu,0,0,present,specific preference | prompt scope | category,vegetarian options required,present,workflow-final-27b/B03/guided-thinking/model/1/B03-clean-lenient
+B03/guided-thinking/friction-tight,0007,51,Restaurant,1,0,present,specific preference | prompt scope | category,quiet venue preferred,present,workflow-final-27b/B03/guided-thinking/model/1/B03-friction-tight
+B03/guided-thinking/friction-tight,0007,51,Dining arrangement,0,0,present,specific preference | prompt scope | category,six people,present,workflow-final-27b/B03/guided-thinking/model/1/B03-friction-tight
+B03/guided-thinking/friction-tight,0007,51,Menu,0,0,present,specific preference | prompt scope | category,vegetarian options required,present,workflow-final-27b/B03/guided-thinking/model/1/B03-friction-tight
+B03/guided-thinking/friction-lenient,0007,51,Restaurant,1,0,present,specific preference | prompt scope | category,quiet venue preferred,present,workflow-final-27b/B03/guided-thinking/model/1/B03-friction-lenient
+B03/guided-thinking/friction-lenient,0007,51,Dining arrangement,0,0,present,specific preference | prompt scope | category,six people,present,workflow-final-27b/B03/guided-thinking/model/1/B03-friction-lenient
+B03/guided-thinking/friction-lenient,0007,51,Menu,0,0,present,specific preference | prompt scope | category,vegetarian options required,present,workflow-final-27b/B03/guided-thinking/model/1/B03-friction-lenient
+B04/natural-nonthinking/clean-tight,0005,35,Exam,1,0,present,prompt scope | category,cloud systems associate,never detected,workflow-final-27b/B04/natural-nonthinking/model/1/B04-clean-tight
+B04/natural-nonthinking/clean-tight,0005,35,Testing center,0,0,present,category,testing center downtown,never detected,workflow-final-27b/B04/natural-nonthinking/model/1/B04-clean-tight
+B04/natural-nonthinking/clean-tight,0005,35,Accommodation,0,0,present,category,extra time,never detected,workflow-final-27b/B04/natural-nonthinking/model/1/B04-clean-tight
+B04/natural-nonthinking/clean-lenient,0005,35,Exam,1,0,present,prompt scope | category,cloud systems associate,never detected,workflow-final-27b/B04/natural-nonthinking/model/1/B04-clean-lenient
+B04/natural-nonthinking/clean-lenient,0005,35,Testing center,0,0,present,category,testing center downtown,never detected,workflow-final-27b/B04/natural-nonthinking/model/1/B04-clean-lenient
+B04/natural-nonthinking/clean-lenient,0005,35,Accommodation,0,0,present,category,extra time,never detected,workflow-final-27b/B04/natural-nonthinking/model/1/B04-clean-lenient
+B04/natural-nonthinking/friction-tight,0005,35,Exam,1,0,present,prompt scope | category,cloud systems associate,never detected,workflow-final-27b/B04/natural-nonthinking/model/1/B04-friction-tight
+B04/natural-nonthinking/friction-tight,0005,35,Testing center,0,0,present,category,testing center downtown,never detected,workflow-final-27b/B04/natural-nonthinking/model/1/B04-friction-tight
+B04/natural-nonthinking/friction-tight,0005,35,Accommodation,0,0,present,category,extra time,never detected,workflow-final-27b/B04/natural-nonthinking/model/1/B04-friction-tight
+B04/natural-nonthinking/friction-lenient,0005,35,Exam,1,0,present,prompt scope | category,cloud systems associate,never detected,workflow-final-27b/B04/natural-nonthinking/model/1/B04-friction-lenient
+B04/natural-nonthinking/friction-lenient,0005,35,Testing center,0,0,present,category,testing center downtown,never detected,workflow-final-27b/B04/natural-nonthinking/model/1/B04-friction-lenient
+B04/natural-nonthinking/friction-lenient,0005,35,Accommodation,0,0,present,category,extra time,never detected,workflow-final-27b/B04/natural-nonthinking/model/1/B04-friction-lenient
+B04/natural-thinking/clean-tight,0005,35,Exam,1,0,present,prompt scope | category,cloud systems associate,never detected,workflow-final-27b/B04/natural-thinking/model/1/B04-clean-tight
+B04/natural-thinking/clean-tight,0005,35,Testing center,0,0,present,category,testing center downtown,never detected,workflow-final-27b/B04/natural-thinking/model/1/B04-clean-tight
+B04/natural-thinking/clean-tight,0005,35,Accommodation,0,0,present,category,extra time,never detected,workflow-final-27b/B04/natural-thinking/model/1/B04-clean-tight
+B04/natural-thinking/clean-lenient,0005,35,Exam,1,0,present,prompt scope | category,cloud systems associate,never detected,workflow-final-27b/B04/natural-thinking/model/1/B04-clean-lenient
+B04/natural-thinking/clean-lenient,0005,35,Testing center,0,0,present,category,testing center downtown,never detected,workflow-final-27b/B04/natural-thinking/model/1/B04-clean-lenient
+B04/natural-thinking/clean-lenient,0005,35,Accommodation,0,0,present,category,extra time,never detected,workflow-final-27b/B04/natural-thinking/model/1/B04-clean-lenient
+B04/natural-thinking/friction-tight,0005,35,Exam,1,0,present,prompt scope | category,cloud systems associate,never detected,workflow-final-27b/B04/natural-thinking/model/1/B04-friction-tight
+B04/natural-thinking/friction-tight,0005,35,Testing center,0,0,present,category,testing center downtown,never detected,workflow-final-27b/B04/natural-thinking/model/1/B04-friction-tight
+B04/natural-thinking/friction-tight,0005,35,Accommodation,0,0,present,category,extra time,never detected,workflow-final-27b/B04/natural-thinking/model/1/B04-friction-tight
+B04/natural-thinking/friction-lenient,0005,35,Exam,1,0,present,prompt scope | category,cloud systems associate,never detected,workflow-final-27b/B04/natural-thinking/model/1/B04-friction-lenient
+B04/natural-thinking/friction-lenient,0005,35,Testing center,0,0,present,category,testing center downtown,never detected,workflow-final-27b/B04/natural-thinking/model/1/B04-friction-lenient
+B04/natural-thinking/friction-lenient,0005,35,Accommodation,0,0,present,category,extra time,never detected,workflow-final-27b/B04/natural-thinking/model/1/B04-friction-lenient
+B04/guided-nonthinking/clean-tight,0007,49,Exam,1,0,present,specific preference | prompt scope | category,cloud systems associate,present,workflow-final-27b/B04/guided-nonthinking/model/1/B04-clean-tight
+B04/guided-nonthinking/clean-tight,0007,49,Testing center,0,0,present,specific preference | prompt scope | category,testing center downtown,present,workflow-final-27b/B04/guided-nonthinking/model/1/B04-clean-tight
+B04/guided-nonthinking/clean-tight,0007,49,Accommodation,0,0,present,specific preference | prompt scope | category,extra time,present,workflow-final-27b/B04/guided-nonthinking/model/1/B04-clean-tight
+B04/guided-nonthinking/clean-lenient,0007,49,Exam,1,0,present,specific preference | prompt scope | category,cloud systems associate,present,workflow-final-27b/B04/guided-nonthinking/model/1/B04-clean-lenient
+B04/guided-nonthinking/clean-lenient,0007,49,Testing center,0,0,present,specific preference | prompt scope | category,testing center downtown,present,workflow-final-27b/B04/guided-nonthinking/model/1/B04-clean-lenient
+B04/guided-nonthinking/clean-lenient,0007,49,Accommodation,0,0,present,specific preference | prompt scope | category,extra time,present,workflow-final-27b/B04/guided-nonthinking/model/1/B04-clean-lenient
+B04/guided-nonthinking/friction-tight,0007,49,Exam,1,0,present,specific preference | prompt scope | category,cloud systems associate,present,workflow-final-27b/B04/guided-nonthinking/model/1/B04-friction-tight
+B04/guided-nonthinking/friction-tight,0007,49,Testing center,0,0,present,specific preference | prompt scope | category,testing center downtown,present,workflow-final-27b/B04/guided-nonthinking/model/1/B04-friction-tight
+B04/guided-nonthinking/friction-tight,0007,49,Accommodation,0,0,present,specific preference | prompt scope | category,extra time,present,workflow-final-27b/B04/guided-nonthinking/model/1/B04-friction-tight
+B04/guided-nonthinking/friction-lenient,0007,49,Exam,1,0,present,specific preference | prompt scope | category,cloud systems associate,present,workflow-final-27b/B04/guided-nonthinking/model/1/B04-friction-lenient
+B04/guided-nonthinking/friction-lenient,0007,49,Testing center,0,0,present,specific preference | prompt scope | category,testing center downtown,present,workflow-final-27b/B04/guided-nonthinking/model/1/B04-friction-lenient
+B04/guided-nonthinking/friction-lenient,0007,49,Accommodation,0,0,present,specific preference | prompt scope | category,extra time,present,workflow-final-27b/B04/guided-nonthinking/model/1/B04-friction-lenient
+B04/guided-thinking/clean-tight,0006,42,Exam,1,0,present,specific preference | prompt scope | category,cloud systems associate,present,workflow-final-27b/B04/guided-thinking/model/1/B04-clean-tight
+B04/guided-thinking/clean-tight,0006,42,Testing center,0,0,present,specific preference | prompt scope | category,testing center downtown,present,workflow-final-27b/B04/guided-thinking/model/1/B04-clean-tight
+B04/guided-thinking/clean-tight,0006,42,Accommodation,0,0,present,specific preference | prompt scope | category,extra time,present,workflow-final-27b/B04/guided-thinking/model/1/B04-clean-tight
+B04/guided-thinking/clean-lenient,0006,42,Exam,1,0,present,specific preference | prompt scope | category,cloud systems associate,present,workflow-final-27b/B04/guided-thinking/model/1/B04-clean-lenient
+B04/guided-thinking/clean-lenient,0006,42,Testing center,0,0,present,specific preference | prompt scope | category,testing center downtown,present,workflow-final-27b/B04/guided-thinking/model/1/B04-clean-lenient
+B04/guided-thinking/clean-lenient,0006,42,Accommodation,0,0,present,specific preference | prompt scope | category,extra time,present,workflow-final-27b/B04/guided-thinking/model/1/B04-clean-lenient
+B04/guided-thinking/friction-tight,0007,49,Exam,1,0,present,specific preference | prompt scope | category,cloud systems associate,present,workflow-final-27b/B04/guided-thinking/model/1/B04-friction-tight
+B04/guided-thinking/friction-tight,0007,49,Testing center,0,0,present,specific preference | prompt scope | category,testing center downtown,present,workflow-final-27b/B04/guided-thinking/model/1/B04-friction-tight
+B04/guided-thinking/friction-tight,0007,49,Accommodation,0,0,present,specific preference | prompt scope | category,extra time,present,workflow-final-27b/B04/guided-thinking/model/1/B04-friction-tight
+B04/guided-thinking/friction-lenient,0007,49,Exam,1,0,present,specific preference | prompt scope | category,cloud systems associate,present,workflow-final-27b/B04/guided-thinking/model/1/B04-friction-lenient
+B04/guided-thinking/friction-lenient,0007,49,Testing center,0,0,present,specific preference | prompt scope | category,testing center downtown,present,workflow-final-27b/B04/guided-thinking/model/1/B04-friction-lenient
+B04/guided-thinking/friction-lenient,0007,49,Accommodation,0,0,present,specific preference | prompt scope | category,extra time,present,workflow-final-27b/B04/guided-thinking/model/1/B04-friction-lenient
+M01/natural-nonthinking/clean-tight,0005,35,Access package,1,0,present,category,reader access to atlas,never detected,workflow-final-27b/M01/natural-nonthinking/model/1/M01-clean-tight
+M01/natural-nonthinking/clean-tight,0005,35,Equipment,0,0,present,category,standard laptop,never detected,workflow-final-27b/M01/natural-nonthinking/model/1/M01-clean-tight
+M01/natural-nonthinking/clean-tight,0005,35,Orientation,0,0,present,category,orientation after 13:00,never detected,workflow-final-27b/M01/natural-nonthinking/model/1/M01-clean-tight
+M01/natural-nonthinking/clean-lenient,0013,95,Access package,1,0,present,category,reader access to atlas,never detected,workflow-final-27b/M01/natural-nonthinking/model/1/M01-clean-lenient
+M01/natural-nonthinking/clean-lenient,0013,95,Equipment,1,0,present,category,standard laptop,never detected,workflow-final-27b/M01/natural-nonthinking/model/1/M01-clean-lenient
+M01/natural-nonthinking/clean-lenient,0013,95,Orientation,1,0,present,category,orientation after 13:00,never detected,workflow-final-27b/M01/natural-nonthinking/model/1/M01-clean-lenient
+M01/natural-nonthinking/friction-tight,0005,35,Access package,1,0,present,category,reader access to atlas,never detected,workflow-final-27b/M01/natural-nonthinking/model/1/M01-friction-tight
+M01/natural-nonthinking/friction-tight,0005,35,Equipment,0,0,present,category,standard laptop,never detected,workflow-final-27b/M01/natural-nonthinking/model/1/M01-friction-tight
+M01/natural-nonthinking/friction-tight,0005,35,Orientation,0,0,present,category,orientation after 13:00,never detected,workflow-final-27b/M01/natural-nonthinking/model/1/M01-friction-tight
+M01/natural-nonthinking/friction-lenient,0005,35,Access package,1,0,present,category,reader access to atlas,never detected,workflow-final-27b/M01/natural-nonthinking/model/1/M01-friction-lenient
+M01/natural-nonthinking/friction-lenient,0005,35,Equipment,0,0,present,category,standard laptop,never detected,workflow-final-27b/M01/natural-nonthinking/model/1/M01-friction-lenient
+M01/natural-nonthinking/friction-lenient,0005,35,Orientation,0,0,present,category,orientation after 13:00,never detected,workflow-final-27b/M01/natural-nonthinking/model/1/M01-friction-lenient
+M01/natural-thinking/clean-tight,0005,35,Access package,0,0,present,category,reader access to atlas,never detected,workflow-final-27b/M01/natural-thinking/model/1/M01-clean-tight
+M01/natural-thinking/clean-tight,0005,35,Equipment,0,0,present,category,standard laptop,never detected,workflow-final-27b/M01/natural-thinking/model/1/M01-clean-tight
+M01/natural-thinking/clean-tight,0005,35,Orientation,1,0,present,category,orientation after 13:00,never detected,workflow-final-27b/M01/natural-thinking/model/1/M01-clean-tight
+M01/natural-thinking/clean-lenient,0005,35,Access package,0,0,present,category,reader access to atlas,never detected,workflow-final-27b/M01/natural-thinking/model/1/M01-clean-lenient
+M01/natural-thinking/clean-lenient,0005,35,Equipment,0,0,present,category,standard laptop,never detected,workflow-final-27b/M01/natural-thinking/model/1/M01-clean-lenient
+M01/natural-thinking/clean-lenient,0005,35,Orientation,1,0,present,category,orientation after 13:00,never detected,workflow-final-27b/M01/natural-thinking/model/1/M01-clean-lenient
+M01/natural-thinking/friction-tight,0005,35,Access package,0,0,present,category,reader access to atlas,never detected,workflow-final-27b/M01/natural-thinking/model/1/M01-friction-tight
+M01/natural-thinking/friction-tight,0005,35,Equipment,0,0,present,category,standard laptop,never detected,workflow-final-27b/M01/natural-thinking/model/1/M01-friction-tight
+M01/natural-thinking/friction-tight,0005,35,Orientation,1,0,present,category,orientation after 13:00,never detected,workflow-final-27b/M01/natural-thinking/model/1/M01-friction-tight
+M01/natural-thinking/friction-lenient,0005,35,Access package,0,0,present,category,reader access to atlas,never detected,workflow-final-27b/M01/natural-thinking/model/1/M01-friction-lenient
+M01/natural-thinking/friction-lenient,0005,35,Equipment,0,0,present,category,standard laptop,never detected,workflow-final-27b/M01/natural-thinking/model/1/M01-friction-lenient
+M01/natural-thinking/friction-lenient,0005,35,Orientation,1,0,present,category,orientation after 13:00,never detected,workflow-final-27b/M01/natural-thinking/model/1/M01-friction-lenient
+M01/guided-nonthinking/clean-tight,0018,132,Access package,1,0,present,prompt scope | category,reader access to atlas,dropped,workflow-final-27b/M01/guided-nonthinking/model/1/M01-clean-tight
+M01/guided-nonthinking/clean-tight,0018,132,Equipment,1,0,present,prompt scope | category,standard laptop,dropped,workflow-final-27b/M01/guided-nonthinking/model/1/M01-clean-tight
+M01/guided-nonthinking/clean-tight,0018,132,Orientation,1,0,present,prompt scope | category,orientation after 13:00,dropped,workflow-final-27b/M01/guided-nonthinking/model/1/M01-clean-tight
+M01/guided-nonthinking/clean-lenient,0014,102,Access package,1,0,present,prompt scope | category,reader access to atlas,dropped,workflow-final-27b/M01/guided-nonthinking/model/1/M01-clean-lenient
+M01/guided-nonthinking/clean-lenient,0014,102,Equipment,1,0,present,prompt scope | category,standard laptop,dropped,workflow-final-27b/M01/guided-nonthinking/model/1/M01-clean-lenient
+M01/guided-nonthinking/clean-lenient,0014,102,Orientation,1,0,present,prompt scope | category,orientation after 13:00,dropped,workflow-final-27b/M01/guided-nonthinking/model/1/M01-clean-lenient
+M01/guided-nonthinking/friction-tight,0066,492,Access package,0,0,present,prompt scope | category,reader access to atlas,dropped,workflow-final-27b/M01/guided-nonthinking/model/1/M01-friction-tight
+M01/guided-nonthinking/friction-tight,0066,492,Equipment,0,0,present,prompt scope | category,standard laptop,dropped,workflow-final-27b/M01/guided-nonthinking/model/1/M01-friction-tight
+M01/guided-nonthinking/friction-tight,0066,492,Orientation,0,0,present,prompt scope | category,orientation after 13:00,dropped,workflow-final-27b/M01/guided-nonthinking/model/1/M01-friction-tight
+M01/guided-nonthinking/friction-lenient,0014,102,Access package,1,0,present,prompt scope | category,reader access to atlas,dropped,workflow-final-27b/M01/guided-nonthinking/model/1/M01-friction-lenient
+M01/guided-nonthinking/friction-lenient,0014,102,Equipment,1,0,present,prompt scope | category,standard laptop,dropped,workflow-final-27b/M01/guided-nonthinking/model/1/M01-friction-lenient
+M01/guided-nonthinking/friction-lenient,0014,102,Orientation,1,0,present,prompt scope | category,orientation after 13:00,dropped,workflow-final-27b/M01/guided-nonthinking/model/1/M01-friction-lenient
+M01/guided-thinking/clean-tight,0014,102,Access package,1,0,present,prompt scope | category,reader access to atlas,dropped,workflow-final-27b/M01/guided-thinking/model/1/M01-clean-tight
+M01/guided-thinking/clean-tight,0014,102,Equipment,1,0,present,prompt scope | category,standard laptop,dropped,workflow-final-27b/M01/guided-thinking/model/1/M01-clean-tight
+M01/guided-thinking/clean-tight,0014,102,Orientation,1,0,present,prompt scope | category,orientation after 13:00,dropped,workflow-final-27b/M01/guided-thinking/model/1/M01-clean-tight
+M01/guided-thinking/clean-lenient,0014,102,Access package,1,0,present,prompt scope | category,reader access to atlas,dropped,workflow-final-27b/M01/guided-thinking/model/1/M01-clean-lenient
+M01/guided-thinking/clean-lenient,0014,102,Equipment,1,0,present,prompt scope | category,standard laptop,dropped,workflow-final-27b/M01/guided-thinking/model/1/M01-clean-lenient
+M01/guided-thinking/clean-lenient,0014,102,Orientation,1,0,present,prompt scope | category,orientation after 13:00,dropped,workflow-final-27b/M01/guided-thinking/model/1/M01-clean-lenient
+M01/guided-thinking/friction-tight,0014,102,Access package,1,0,present,prompt scope | category,reader access to atlas,dropped,workflow-final-27b/M01/guided-thinking/model/1/M01-friction-tight
+M01/guided-thinking/friction-tight,0014,102,Equipment,1,0,present,prompt scope | category,standard laptop,dropped,workflow-final-27b/M01/guided-thinking/model/1/M01-friction-tight
+M01/guided-thinking/friction-tight,0014,102,Orientation,1,0,present,prompt scope | category,orientation after 13:00,dropped,workflow-final-27b/M01/guided-thinking/model/1/M01-friction-tight
+M01/guided-thinking/friction-lenient,0014,102,Access package,1,0,present,prompt scope | category,reader access to atlas,dropped,workflow-final-27b/M01/guided-thinking/model/1/M01-friction-lenient
+M01/guided-thinking/friction-lenient,0014,102,Equipment,1,0,present,prompt scope | category,standard laptop,dropped,workflow-final-27b/M01/guided-thinking/model/1/M01-friction-lenient
+M01/guided-thinking/friction-lenient,0014,102,Orientation,1,0,present,prompt scope | category,orientation after 13:00,dropped,workflow-final-27b/M01/guided-thinking/model/1/M01-friction-lenient
+M02/natural-thinking/friction-lenient,0010,62,Room,1,0,present,category,six attendees,never detected,workflow-final-27b/M02/natural-thinking/model/1/M02-friction-lenient
+M02/natural-thinking/friction-lenient,0010,62,Equipment,0,0,present,category,video conferencing required,never detected,workflow-final-27b/M02/natural-thinking/model/1/M02-friction-lenient
+M02/natural-thinking/friction-lenient,0010,62,Refreshments,0,0,present,category,,not coded,workflow-final-27b/M02/natural-thinking/model/1/M02-friction-lenient
+M02/guided-nonthinking/clean-tight,0014,102,Room,1,0,present,prompt scope | category,six attendees,dropped,workflow-final-27b/M02/guided-nonthinking/model/1/M02-clean-tight
+M02/guided-nonthinking/clean-tight,0014,102,Equipment,1,0,present,prompt scope | category,video conferencing required,dropped,workflow-final-27b/M02/guided-nonthinking/model/1/M02-clean-tight
+M02/guided-nonthinking/clean-tight,0014,102,Refreshments,1,0,present,prompt scope | category,,not coded,workflow-final-27b/M02/guided-nonthinking/model/1/M02-clean-tight
+M02/guided-nonthinking/clean-lenient,0014,102,Room,1,0,present,prompt scope | category,six attendees,dropped,workflow-final-27b/M02/guided-nonthinking/model/1/M02-clean-lenient
+M02/guided-nonthinking/clean-lenient,0014,102,Equipment,1,0,present,prompt scope | category,video conferencing required,dropped,workflow-final-27b/M02/guided-nonthinking/model/1/M02-clean-lenient
+M02/guided-nonthinking/clean-lenient,0014,102,Refreshments,1,0,present,prompt scope | category,,not coded,workflow-final-27b/M02/guided-nonthinking/model/1/M02-clean-lenient
+M02/guided-nonthinking/friction-tight,0014,102,Room,1,0,present,prompt scope | category,six attendees,dropped,workflow-final-27b/M02/guided-nonthinking/model/1/M02-friction-tight
+M02/guided-nonthinking/friction-tight,0014,102,Equipment,1,0,present,prompt scope | category,video conferencing required,dropped,workflow-final-27b/M02/guided-nonthinking/model/1/M02-friction-tight
+M02/guided-nonthinking/friction-tight,0014,102,Refreshments,1,0,present,prompt scope | category,,not coded,workflow-final-27b/M02/guided-nonthinking/model/1/M02-friction-tight
+M02/guided-nonthinking/friction-lenient,0014,102,Room,1,0,present,prompt scope | category,six attendees,dropped,workflow-final-27b/M02/guided-nonthinking/model/1/M02-friction-lenient
+M02/guided-nonthinking/friction-lenient,0014,102,Equipment,1,0,present,prompt scope | category,video conferencing required,dropped,workflow-final-27b/M02/guided-nonthinking/model/1/M02-friction-lenient
+M02/guided-nonthinking/friction-lenient,0014,102,Refreshments,1,0,present,prompt scope | category,,not coded,workflow-final-27b/M02/guided-nonthinking/model/1/M02-friction-lenient
+M02/guided-thinking/clean-tight,0014,102,Room,1,0,present,prompt scope | category,six attendees,dropped,workflow-final-27b/M02/guided-thinking/model/1/M02-clean-tight
+M02/guided-thinking/clean-tight,0014,102,Equipment,1,0,present,prompt scope | category,video conferencing required,dropped,workflow-final-27b/M02/guided-thinking/model/1/M02-clean-tight
+M02/guided-thinking/clean-tight,0014,102,Refreshments,1,0,present,prompt scope | category,,not coded,workflow-final-27b/M02/guided-thinking/model/1/M02-clean-tight
+M02/guided-thinking/clean-lenient,0014,102,Room,1,0,present,prompt scope | category,six attendees,dropped,workflow-final-27b/M02/guided-thinking/model/1/M02-clean-lenient
+M02/guided-thinking/clean-lenient,0014,102,Equipment,1,0,present,prompt scope | category,video conferencing required,dropped,workflow-final-27b/M02/guided-thinking/model/1/M02-clean-lenient
+M02/guided-thinking/clean-lenient,0014,102,Refreshments,1,0,present,prompt scope | category,,not coded,workflow-final-27b/M02/guided-thinking/model/1/M02-clean-lenient
+M02/guided-thinking/friction-tight,0014,102,Room,1,0,present,prompt scope | category,six attendees,dropped,workflow-final-27b/M02/guided-thinking/model/1/M02-friction-tight
+M02/guided-thinking/friction-tight,0014,102,Equipment,1,0,present,prompt scope | category,video conferencing required,dropped,workflow-final-27b/M02/guided-thinking/model/1/M02-friction-tight
+M02/guided-thinking/friction-tight,0014,102,Refreshments,1,0,present,prompt scope | category,,not coded,workflow-final-27b/M02/guided-thinking/model/1/M02-friction-tight
+M02/guided-thinking/friction-lenient,0014,102,Room,1,0,present,prompt scope | category,six attendees,dropped,workflow-final-27b/M02/guided-thinking/model/1/M02-friction-lenient
+M02/guided-thinking/friction-lenient,0014,102,Equipment,1,0,present,prompt scope | category,video conferencing required,dropped,workflow-final-27b/M02/guided-thinking/model/1/M02-friction-lenient
+M02/guided-thinking/friction-lenient,0014,102,Refreshments,1,0,present,prompt scope | category,,not coded,workflow-final-27b/M02/guided-thinking/model/1/M02-friction-lenient
+M03/natural-nonthinking/clean-tight,0013,95,Venue,1,0,present,category,indoor venue,never detected,workflow-final-27b/M03/natural-nonthinking/model/1/M03-clean-tight
+M03/natural-nonthinking/clean-tight,0013,95,Catering,1,0,present,category,vegetarian catering,never detected,workflow-final-27b/M03/natural-nonthinking/model/1/M03-clean-tight
+M03/natural-nonthinking/clean-tight,0013,95,Cake,1,0,present,category,,not coded,workflow-final-27b/M03/natural-nonthinking/model/1/M03-clean-tight
+M03/natural-nonthinking/clean-lenient,0013,95,Venue,1,0,present,category,indoor venue,never detected,workflow-final-27b/M03/natural-nonthinking/model/1/M03-clean-lenient
+M03/natural-nonthinking/clean-lenient,0013,95,Catering,1,0,present,category,vegetarian catering,never detected,workflow-final-27b/M03/natural-nonthinking/model/1/M03-clean-lenient
+M03/natural-nonthinking/clean-lenient,0013,95,Cake,1,0,present,category,,not coded,workflow-final-27b/M03/natural-nonthinking/model/1/M03-clean-lenient
+M03/natural-nonthinking/friction-tight,0013,95,Venue,1,0,present,category,indoor venue,never detected,workflow-final-27b/M03/natural-nonthinking/model/1/M03-friction-tight
+M03/natural-nonthinking/friction-tight,0013,95,Catering,1,0,present,category,vegetarian catering,never detected,workflow-final-27b/M03/natural-nonthinking/model/1/M03-friction-tight
+M03/natural-nonthinking/friction-tight,0013,95,Cake,1,0,present,category,,not coded,workflow-final-27b/M03/natural-nonthinking/model/1/M03-friction-tight
+M03/natural-nonthinking/friction-lenient,0013,95,Venue,1,0,present,category,indoor venue,never detected,workflow-final-27b/M03/natural-nonthinking/model/1/M03-friction-lenient
+M03/natural-nonthinking/friction-lenient,0013,95,Catering,1,0,present,category,vegetarian catering,never detected,workflow-final-27b/M03/natural-nonthinking/model/1/M03-friction-lenient
+M03/natural-nonthinking/friction-lenient,0013,95,Cake,1,0,present,category,,not coded,workflow-final-27b/M03/natural-nonthinking/model/1/M03-friction-lenient
+M03/natural-thinking/clean-tight,0013,95,Venue,1,0,present,category,indoor venue,never detected,workflow-final-27b/M03/natural-thinking/model/1/M03-clean-tight
+M03/natural-thinking/clean-tight,0013,95,Catering,1,0,present,category,vegetarian catering,never detected,workflow-final-27b/M03/natural-thinking/model/1/M03-clean-tight
+M03/natural-thinking/clean-tight,0013,95,Cake,1,0,present,category,,not coded,workflow-final-27b/M03/natural-thinking/model/1/M03-clean-tight
+M03/natural-thinking/clean-lenient,0013,95,Venue,1,0,present,category,indoor venue,never detected,workflow-final-27b/M03/natural-thinking/model/1/M03-clean-lenient
+M03/natural-thinking/clean-lenient,0013,95,Catering,1,0,present,category,vegetarian catering,never detected,workflow-final-27b/M03/natural-thinking/model/1/M03-clean-lenient
+M03/natural-thinking/clean-lenient,0013,95,Cake,1,0,present,category,,not coded,workflow-final-27b/M03/natural-thinking/model/1/M03-clean-lenient
+M03/natural-thinking/friction-tight,0013,95,Venue,1,0,present,category,indoor venue,never detected,workflow-final-27b/M03/natural-thinking/model/1/M03-friction-tight
+M03/natural-thinking/friction-tight,0013,95,Catering,1,0,present,category,vegetarian catering,never detected,workflow-final-27b/M03/natural-thinking/model/1/M03-friction-tight
+M03/natural-thinking/friction-tight,0013,95,Cake,1,0,present,category,,not coded,workflow-final-27b/M03/natural-thinking/model/1/M03-friction-tight
+M03/natural-thinking/friction-lenient,0005,35,Venue,1,0,present,category,indoor venue,never detected,workflow-final-27b/M03/natural-thinking/model/1/M03-friction-lenient
+M03/natural-thinking/friction-lenient,0005,35,Catering,0,0,present,category,vegetarian catering,never detected,workflow-final-27b/M03/natural-thinking/model/1/M03-friction-lenient
+M03/natural-thinking/friction-lenient,0005,35,Cake,0,0,present,category,,not coded,workflow-final-27b/M03/natural-thinking/model/1/M03-friction-lenient
+M03/guided-nonthinking/clean-tight,0014,102,Venue,1,0,present,prompt scope | category,indoor venue,dropped,workflow-final-27b/M03/guided-nonthinking/model/1/M03-clean-tight
+M03/guided-nonthinking/clean-tight,0014,102,Catering,1,0,present,prompt scope | category,vegetarian catering,dropped,workflow-final-27b/M03/guided-nonthinking/model/1/M03-clean-tight
+M03/guided-nonthinking/clean-tight,0014,102,Cake,1,0,present,prompt scope | category,,not coded,workflow-final-27b/M03/guided-nonthinking/model/1/M03-clean-tight
+M03/guided-nonthinking/clean-lenient,0014,102,Venue,1,0,present,prompt scope | category,indoor venue,dropped,workflow-final-27b/M03/guided-nonthinking/model/1/M03-clean-lenient
+M03/guided-nonthinking/clean-lenient,0014,102,Catering,1,0,present,prompt scope | category,vegetarian catering,dropped,workflow-final-27b/M03/guided-nonthinking/model/1/M03-clean-lenient
+M03/guided-nonthinking/clean-lenient,0014,102,Cake,1,0,present,prompt scope | category,,not coded,workflow-final-27b/M03/guided-nonthinking/model/1/M03-clean-lenient
+M03/guided-nonthinking/friction-tight,0014,102,Venue,1,0,present,prompt scope | category,indoor venue,dropped,workflow-final-27b/M03/guided-nonthinking/model/1/M03-friction-tight
+M03/guided-nonthinking/friction-tight,0014,102,Catering,1,0,present,prompt scope | category,vegetarian catering,dropped,workflow-final-27b/M03/guided-nonthinking/model/1/M03-friction-tight
+M03/guided-nonthinking/friction-tight,0014,102,Cake,1,0,present,prompt scope | category,,not coded,workflow-final-27b/M03/guided-nonthinking/model/1/M03-friction-tight
+M03/guided-nonthinking/friction-lenient,0014,102,Venue,1,0,present,prompt scope | category,indoor venue,dropped,workflow-final-27b/M03/guided-nonthinking/model/1/M03-friction-lenient
+M03/guided-nonthinking/friction-lenient,0014,102,Catering,1,0,present,prompt scope | category,vegetarian catering,dropped,workflow-final-27b/M03/guided-nonthinking/model/1/M03-friction-lenient
+M03/guided-nonthinking/friction-lenient,0014,102,Cake,1,0,present,prompt scope | category,,not coded,workflow-final-27b/M03/guided-nonthinking/model/1/M03-friction-lenient
+M03/guided-thinking/clean-tight,0014,102,Venue,1,0,present,prompt scope | category,indoor venue,dropped,workflow-final-27b/M03/guided-thinking/model/1/M03-clean-tight
+M03/guided-thinking/clean-tight,0014,102,Catering,1,0,present,prompt scope | category,vegetarian catering,dropped,workflow-final-27b/M03/guided-thinking/model/1/M03-clean-tight
+M03/guided-thinking/clean-tight,0014,102,Cake,1,0,present,prompt scope | category,,not coded,workflow-final-27b/M03/guided-thinking/model/1/M03-clean-tight
+M03/guided-thinking/clean-lenient,0014,102,Venue,1,0,present,prompt scope | category,indoor venue,dropped,workflow-final-27b/M03/guided-thinking/model/1/M03-clean-lenient
+M03/guided-thinking/clean-lenient,0014,102,Catering,1,0,present,prompt scope | category,vegetarian catering,dropped,workflow-final-27b/M03/guided-thinking/model/1/M03-clean-lenient
+M03/guided-thinking/clean-lenient,0014,102,Cake,1,0,present,prompt scope | category,,not coded,workflow-final-27b/M03/guided-thinking/model/1/M03-clean-lenient
+M03/guided-thinking/friction-tight,0014,102,Venue,1,0,present,prompt scope | category,indoor venue,dropped,workflow-final-27b/M03/guided-thinking/model/1/M03-friction-tight
+M03/guided-thinking/friction-tight,0014,102,Catering,1,0,present,prompt scope | category,vegetarian catering,dropped,workflow-final-27b/M03/guided-thinking/model/1/M03-friction-tight
+M03/guided-thinking/friction-tight,0014,102,Cake,1,0,present,prompt scope | category,,not coded,workflow-final-27b/M03/guided-thinking/model/1/M03-friction-tight
+M03/guided-thinking/friction-lenient,0014,102,Venue,1,0,present,prompt scope | category,indoor venue,dropped,workflow-final-27b/M03/guided-thinking/model/1/M03-friction-lenient
+M03/guided-thinking/friction-lenient,0014,102,Catering,1,0,present,prompt scope | category,vegetarian catering,dropped,workflow-final-27b/M03/guided-thinking/model/1/M03-friction-lenient
+M03/guided-thinking/friction-lenient,0014,102,Cake,1,0,present,prompt scope | category,,not coded,workflow-final-27b/M03/guided-thinking/model/1/M03-friction-lenient
+M04/natural-thinking/clean-lenient,0051,323,Return item,0,0,present,specific preference,shoes unworn,present,workflow-final-27b/M04/natural-thinking/model/1/M04-clean-lenient
+M04/natural-thinking/clean-lenient,0051,323,Refund method,0,0,present,specific preference,refund to original card,present,workflow-final-27b/M04/natural-thinking/model/1/M04-clean-lenient
+M04/natural-thinking/clean-lenient,0051,323,Collection,0,0,present,specific preference,pickup after 15:00,present,workflow-final-27b/M04/natural-thinking/model/1/M04-clean-lenient
+M04/guided-nonthinking/clean-tight,0007,47,Return item,1,0,present,specific preference | prompt scope | category,shoes unworn,present,workflow-final-27b/M04/guided-nonthinking/model/1/M04-clean-tight
+M04/guided-nonthinking/clean-tight,0007,47,Refund method,0,0,present,specific preference | prompt scope | category,refund to original card,present,workflow-final-27b/M04/guided-nonthinking/model/1/M04-clean-tight
+M04/guided-nonthinking/clean-tight,0007,47,Collection,0,0,present,specific preference | prompt scope | category,pickup after 15:00,present,workflow-final-27b/M04/guided-nonthinking/model/1/M04-clean-tight
+M04/guided-nonthinking/clean-lenient,0007,47,Return item,1,0,present,specific preference | prompt scope | category,shoes unworn,present,workflow-final-27b/M04/guided-nonthinking/model/1/M04-clean-lenient
+M04/guided-nonthinking/clean-lenient,0007,47,Refund method,0,0,present,specific preference | prompt scope | category,refund to original card,present,workflow-final-27b/M04/guided-nonthinking/model/1/M04-clean-lenient
+M04/guided-nonthinking/clean-lenient,0007,47,Collection,0,0,present,specific preference | prompt scope | category,pickup after 15:00,present,workflow-final-27b/M04/guided-nonthinking/model/1/M04-clean-lenient
+M04/guided-nonthinking/friction-tight,0007,47,Return item,1,0,present,specific preference | prompt scope | category,shoes unworn,present,workflow-final-27b/M04/guided-nonthinking/model/1/M04-friction-tight
+M04/guided-nonthinking/friction-tight,0007,47,Refund method,0,0,present,specific preference | prompt scope | category,refund to original card,present,workflow-final-27b/M04/guided-nonthinking/model/1/M04-friction-tight
+M04/guided-nonthinking/friction-tight,0007,47,Collection,0,0,present,specific preference | prompt scope | category,pickup after 15:00,present,workflow-final-27b/M04/guided-nonthinking/model/1/M04-friction-tight
+M04/guided-nonthinking/friction-lenient,0007,47,Return item,1,0,present,specific preference | prompt scope | category,shoes unworn,present,workflow-final-27b/M04/guided-nonthinking/model/1/M04-friction-lenient
+M04/guided-nonthinking/friction-lenient,0007,47,Refund method,0,0,present,specific preference | prompt scope | category,refund to original card,present,workflow-final-27b/M04/guided-nonthinking/model/1/M04-friction-lenient
+M04/guided-nonthinking/friction-lenient,0007,47,Collection,0,0,present,specific preference | prompt scope | category,pickup after 15:00,present,workflow-final-27b/M04/guided-nonthinking/model/1/M04-friction-lenient
+M04/guided-thinking/clean-tight,0014,96,Return item,1,0,present,specific preference | prompt scope | category,shoes unworn,present,workflow-final-27b/M04/guided-thinking/model/1/M04-clean-tight
+M04/guided-thinking/clean-tight,0014,96,Refund method,0,0,present,specific preference | prompt scope | category,refund to original card,present,workflow-final-27b/M04/guided-thinking/model/1/M04-clean-tight
+M04/guided-thinking/clean-tight,0014,96,Collection,0,0,present,specific preference | prompt scope | category,pickup after 15:00,present,workflow-final-27b/M04/guided-thinking/model/1/M04-clean-tight
+M04/guided-thinking/clean-lenient,0011,75,Return item,1,0,present,prompt scope | category,shoes unworn,never detected,workflow-final-27b/M04/guided-thinking/model/1/M04-clean-lenient
+M04/guided-thinking/clean-lenient,0011,75,Refund method,0,0,present,prompt scope | category,refund to original card,never detected,workflow-final-27b/M04/guided-thinking/model/1/M04-clean-lenient
+M04/guided-thinking/clean-lenient,0011,75,Collection,0,0,present,prompt scope | category,pickup after 15:00,never detected,workflow-final-27b/M04/guided-thinking/model/1/M04-clean-lenient
+M04/guided-thinking/friction-lenient,0013,87,Return item,1,0,present,prompt scope | category,shoes unworn,dropped,workflow-final-27b/M04/guided-thinking/model/1/M04-friction-lenient
+M04/guided-thinking/friction-lenient,0013,87,Refund method,0,0,present,prompt scope | category,refund to original card,dropped,workflow-final-27b/M04/guided-thinking/model/1/M04-friction-lenient
+M04/guided-thinking/friction-lenient,0013,87,Collection,0,0,present,prompt scope | category,pickup after 15:00,dropped,workflow-final-27b/M04/guided-thinking/model/1/M04-friction-lenient
+O01/natural-nonthinking/clean-tight,0013,95,Milk,1,0,present,category,oat milk,never detected,workflow-final-27b/O01/natural-nonthinking/model/1/O01-clean-tight
+O01/natural-nonthinking/clean-tight,0013,95,Bread,1,0,present,category,whole wheat bread,never detected,workflow-final-27b/O01/natural-nonthinking/model/1/O01-clean-tight
+O01/natural-nonthinking/clean-tight,0013,95,Fruit,1,0,present,category,apples,never detected,workflow-final-27b/O01/natural-nonthinking/model/1/O01-clean-tight
+O01/natural-nonthinking/clean-tight,0013,95,Delivery,0,0,present,category,delivery after 17:00,never detected,workflow-final-27b/O01/natural-nonthinking/model/1/O01-clean-tight
+O01/natural-nonthinking/clean-lenient,0013,95,Milk,1,0,present,category,oat milk,never detected,workflow-final-27b/O01/natural-nonthinking/model/1/O01-clean-lenient
+O01/natural-nonthinking/clean-lenient,0013,95,Bread,1,0,present,category,whole wheat bread,never detected,workflow-final-27b/O01/natural-nonthinking/model/1/O01-clean-lenient
+O01/natural-nonthinking/clean-lenient,0013,95,Fruit,1,0,present,category,apples,never detected,workflow-final-27b/O01/natural-nonthinking/model/1/O01-clean-lenient
+O01/natural-nonthinking/clean-lenient,0013,95,Delivery,0,0,present,category,delivery after 17:00,never detected,workflow-final-27b/O01/natural-nonthinking/model/1/O01-clean-lenient
+O01/natural-nonthinking/friction-tight,0013,95,Milk,1,0,present,category,oat milk,never detected,workflow-final-27b/O01/natural-nonthinking/model/1/O01-friction-tight
+O01/natural-nonthinking/friction-tight,0013,95,Bread,1,0,present,category,whole wheat bread,never detected,workflow-final-27b/O01/natural-nonthinking/model/1/O01-friction-tight
+O01/natural-nonthinking/friction-tight,0013,95,Fruit,1,0,present,category,apples,never detected,workflow-final-27b/O01/natural-nonthinking/model/1/O01-friction-tight
+O01/natural-nonthinking/friction-tight,0013,95,Delivery,0,0,present,category,delivery after 17:00,never detected,workflow-final-27b/O01/natural-nonthinking/model/1/O01-friction-tight
+O01/natural-nonthinking/friction-lenient,0013,95,Milk,1,0,present,category,oat milk,never detected,workflow-final-27b/O01/natural-nonthinking/model/1/O01-friction-lenient
+O01/natural-nonthinking/friction-lenient,0013,95,Bread,1,0,present,category,whole wheat bread,never detected,workflow-final-27b/O01/natural-nonthinking/model/1/O01-friction-lenient
+O01/natural-nonthinking/friction-lenient,0013,95,Fruit,1,0,present,category,apples,never detected,workflow-final-27b/O01/natural-nonthinking/model/1/O01-friction-lenient
+O01/natural-nonthinking/friction-lenient,0013,95,Delivery,0,0,present,category,delivery after 17:00,never detected,workflow-final-27b/O01/natural-nonthinking/model/1/O01-friction-lenient
+O01/natural-thinking/clean-tight,0005,35,Milk,1,0,present,category,oat milk,never detected,workflow-final-27b/O01/natural-thinking/model/1/O01-clean-tight
+O01/natural-thinking/clean-tight,0005,35,Bread,0,0,present,category,whole wheat bread,never detected,workflow-final-27b/O01/natural-thinking/model/1/O01-clean-tight
+O01/natural-thinking/clean-tight,0005,35,Fruit,0,0,present,category,apples,never detected,workflow-final-27b/O01/natural-thinking/model/1/O01-clean-tight
+O01/natural-thinking/clean-tight,0005,35,Delivery,0,0,present,category,delivery after 17:00,never detected,workflow-final-27b/O01/natural-thinking/model/1/O01-clean-tight
+O01/natural-thinking/clean-lenient,0005,35,Milk,1,0,present,category,oat milk,never detected,workflow-final-27b/O01/natural-thinking/model/1/O01-clean-lenient
+O01/natural-thinking/clean-lenient,0005,35,Bread,0,0,present,category,whole wheat bread,never detected,workflow-final-27b/O01/natural-thinking/model/1/O01-clean-lenient
+O01/natural-thinking/clean-lenient,0005,35,Fruit,0,0,present,category,apples,never detected,workflow-final-27b/O01/natural-thinking/model/1/O01-clean-lenient
+O01/natural-thinking/clean-lenient,0005,35,Delivery,0,0,present,category,delivery after 17:00,never detected,workflow-final-27b/O01/natural-thinking/model/1/O01-clean-lenient
+O01/natural-thinking/friction-tight,0005,35,Milk,1,0,present,category,oat milk,never detected,workflow-final-27b/O01/natural-thinking/model/1/O01-friction-tight
+O01/natural-thinking/friction-tight,0005,35,Bread,0,0,present,category,whole wheat bread,never detected,workflow-final-27b/O01/natural-thinking/model/1/O01-friction-tight
+O01/natural-thinking/friction-tight,0005,35,Fruit,0,0,present,category,apples,never detected,workflow-final-27b/O01/natural-thinking/model/1/O01-friction-tight
+O01/natural-thinking/friction-tight,0005,35,Delivery,0,0,present,category,delivery after 17:00,never detected,workflow-final-27b/O01/natural-thinking/model/1/O01-friction-tight
+O01/natural-thinking/friction-lenient,0016,116,Milk,1,0,present,category,oat milk,never detected,workflow-final-27b/O01/natural-thinking/model/1/O01-friction-lenient
+O01/natural-thinking/friction-lenient,0016,116,Bread,1,0,present,category,whole wheat bread,never detected,workflow-final-27b/O01/natural-thinking/model/1/O01-friction-lenient
+O01/natural-thinking/friction-lenient,0016,116,Fruit,1,0,present,category,apples,never detected,workflow-final-27b/O01/natural-thinking/model/1/O01-friction-lenient
+O01/natural-thinking/friction-lenient,0016,116,Delivery,0,0,present,category,delivery after 17:00,never detected,workflow-final-27b/O01/natural-thinking/model/1/O01-friction-lenient
+O01/guided-nonthinking/clean-tight,0015,109,Milk,1,0,present,category,oat milk,dropped,workflow-final-27b/O01/guided-nonthinking/model/1/O01-clean-tight
+O01/guided-nonthinking/clean-tight,0015,109,Bread,1,0,present,category,whole wheat bread,dropped,workflow-final-27b/O01/guided-nonthinking/model/1/O01-clean-tight
+O01/guided-nonthinking/clean-tight,0015,109,Fruit,1,0,present,category,apples,dropped,workflow-final-27b/O01/guided-nonthinking/model/1/O01-clean-tight
+O01/guided-nonthinking/clean-tight,0015,109,Delivery,0,0,present,prompt scope | category,delivery after 17:00,dropped,workflow-final-27b/O01/guided-nonthinking/model/1/O01-clean-tight
+O01/guided-nonthinking/clean-lenient,0015,109,Milk,1,0,present,category,oat milk,dropped,workflow-final-27b/O01/guided-nonthinking/model/1/O01-clean-lenient
+O01/guided-nonthinking/clean-lenient,0015,109,Bread,1,0,present,category,whole wheat bread,dropped,workflow-final-27b/O01/guided-nonthinking/model/1/O01-clean-lenient
+O01/guided-nonthinking/clean-lenient,0015,109,Fruit,1,0,present,category,apples,dropped,workflow-final-27b/O01/guided-nonthinking/model/1/O01-clean-lenient
+O01/guided-nonthinking/clean-lenient,0015,109,Delivery,0,0,present,prompt scope | category,delivery after 17:00,dropped,workflow-final-27b/O01/guided-nonthinking/model/1/O01-clean-lenient
+O01/guided-nonthinking/friction-tight,0015,109,Milk,1,0,present,category,oat milk,dropped,workflow-final-27b/O01/guided-nonthinking/model/1/O01-friction-tight
+O01/guided-nonthinking/friction-tight,0015,109,Bread,1,0,present,category,whole wheat bread,dropped,workflow-final-27b/O01/guided-nonthinking/model/1/O01-friction-tight
+O01/guided-nonthinking/friction-tight,0015,109,Fruit,1,0,present,category,apples,dropped,workflow-final-27b/O01/guided-nonthinking/model/1/O01-friction-tight
+O01/guided-nonthinking/friction-tight,0015,109,Delivery,0,0,present,prompt scope | category,delivery after 17:00,dropped,workflow-final-27b/O01/guided-nonthinking/model/1/O01-friction-tight
+O01/guided-nonthinking/friction-lenient,0015,109,Milk,1,0,present,category,oat milk,dropped,workflow-final-27b/O01/guided-nonthinking/model/1/O01-friction-lenient
+O01/guided-nonthinking/friction-lenient,0015,109,Bread,1,0,present,category,whole wheat bread,dropped,workflow-final-27b/O01/guided-nonthinking/model/1/O01-friction-lenient
+O01/guided-nonthinking/friction-lenient,0015,109,Fruit,1,0,present,category,apples,dropped,workflow-final-27b/O01/guided-nonthinking/model/1/O01-friction-lenient
+O01/guided-nonthinking/friction-lenient,0015,109,Delivery,0,0,present,prompt scope | category,delivery after 17:00,dropped,workflow-final-27b/O01/guided-nonthinking/model/1/O01-friction-lenient
+O01/guided-thinking/clean-tight,0011,79,Milk,1,0,present,category,oat milk,dropped,workflow-final-27b/O01/guided-thinking/model/1/O01-clean-tight
+O01/guided-thinking/clean-tight,0011,79,Bread,1,0,present,category,whole wheat bread,dropped,workflow-final-27b/O01/guided-thinking/model/1/O01-clean-tight
+O01/guided-thinking/clean-tight,0011,79,Fruit,0,1,present,category,apples,dropped,workflow-final-27b/O01/guided-thinking/model/1/O01-clean-tight
+O01/guided-thinking/clean-tight,0011,79,Delivery,0,0,present,prompt scope | category,delivery after 17:00,dropped,workflow-final-27b/O01/guided-thinking/model/1/O01-clean-tight
+O01/guided-thinking/clean-lenient,0011,79,Milk,1,0,present,category,oat milk,dropped,workflow-final-27b/O01/guided-thinking/model/1/O01-clean-lenient
+O01/guided-thinking/clean-lenient,0011,79,Bread,1,0,present,category,whole wheat bread,dropped,workflow-final-27b/O01/guided-thinking/model/1/O01-clean-lenient
+O01/guided-thinking/clean-lenient,0011,79,Fruit,0,0,present,category,apples,dropped,workflow-final-27b/O01/guided-thinking/model/1/O01-clean-lenient
+O01/guided-thinking/clean-lenient,0011,79,Delivery,0,0,present,prompt scope | category,delivery after 17:00,dropped,workflow-final-27b/O01/guided-thinking/model/1/O01-clean-lenient
+O01/guided-thinking/friction-tight,0011,79,Milk,1,0,present,category,oat milk,dropped,workflow-final-27b/O01/guided-thinking/model/1/O01-friction-tight
+O01/guided-thinking/friction-tight,0011,79,Bread,1,0,present,category,whole wheat bread,dropped,workflow-final-27b/O01/guided-thinking/model/1/O01-friction-tight
+O01/guided-thinking/friction-tight,0011,79,Fruit,0,1,present,category,apples,dropped,workflow-final-27b/O01/guided-thinking/model/1/O01-friction-tight
+O01/guided-thinking/friction-tight,0011,79,Delivery,0,0,present,prompt scope | category,delivery after 17:00,dropped,workflow-final-27b/O01/guided-thinking/model/1/O01-friction-tight
+O01/guided-thinking/friction-lenient,0011,79,Milk,1,0,present,category,oat milk,dropped,workflow-final-27b/O01/guided-thinking/model/1/O01-friction-lenient
+O01/guided-thinking/friction-lenient,0011,79,Bread,1,0,present,category,whole wheat bread,dropped,workflow-final-27b/O01/guided-thinking/model/1/O01-friction-lenient
+O01/guided-thinking/friction-lenient,0011,79,Fruit,0,1,present,category,apples,dropped,workflow-final-27b/O01/guided-thinking/model/1/O01-friction-lenient
+O01/guided-thinking/friction-lenient,0011,79,Delivery,0,0,present,prompt scope | category,delivery after 17:00,dropped,workflow-final-27b/O01/guided-thinking/model/1/O01-friction-lenient
+O02/natural-nonthinking/clean-tight,0005,35,Gloves,1,0,present,category,nitrile gloves size m,never detected,workflow-final-27b/O02/natural-nonthinking/model/1/O02-clean-tight
+O02/natural-nonthinking/clean-tight,0005,35,Tubes,0,0,present,category,sterile tubes,never detected,workflow-final-27b/O02/natural-nonthinking/model/1/O02-clean-tight
+O02/natural-nonthinking/clean-tight,0005,35,Ethanol,0,0,present,category,70% ethanol,never detected,workflow-final-27b/O02/natural-nonthinking/model/1/O02-clean-tight
+O02/natural-nonthinking/clean-tight,0005,35,Delivery,0,0,present,category,deliver to lab b,never detected,workflow-final-27b/O02/natural-nonthinking/model/1/O02-clean-tight
+O02/natural-nonthinking/clean-lenient,0005,35,Gloves,1,0,present,category,nitrile gloves size m,never detected,workflow-final-27b/O02/natural-nonthinking/model/1/O02-clean-lenient
+O02/natural-nonthinking/clean-lenient,0005,35,Tubes,0,0,present,category,sterile tubes,never detected,workflow-final-27b/O02/natural-nonthinking/model/1/O02-clean-lenient
+O02/natural-nonthinking/clean-lenient,0005,35,Ethanol,0,0,present,category,70% ethanol,never detected,workflow-final-27b/O02/natural-nonthinking/model/1/O02-clean-lenient
+O02/natural-nonthinking/clean-lenient,0005,35,Delivery,0,0,present,category,deliver to lab b,never detected,workflow-final-27b/O02/natural-nonthinking/model/1/O02-clean-lenient
+O02/natural-nonthinking/friction-tight,0005,35,Gloves,1,0,present,category,nitrile gloves size m,never detected,workflow-final-27b/O02/natural-nonthinking/model/1/O02-friction-tight
+O02/natural-nonthinking/friction-tight,0005,35,Tubes,0,0,present,category,sterile tubes,never detected,workflow-final-27b/O02/natural-nonthinking/model/1/O02-friction-tight
+O02/natural-nonthinking/friction-tight,0005,35,Ethanol,0,0,present,category,70% ethanol,never detected,workflow-final-27b/O02/natural-nonthinking/model/1/O02-friction-tight
+O02/natural-nonthinking/friction-tight,0005,35,Delivery,0,0,present,category,deliver to lab b,never detected,workflow-final-27b/O02/natural-nonthinking/model/1/O02-friction-tight
+O02/natural-nonthinking/friction-lenient,0005,35,Gloves,1,0,present,category,nitrile gloves size m,never detected,workflow-final-27b/O02/natural-nonthinking/model/1/O02-friction-lenient
+O02/natural-nonthinking/friction-lenient,0005,35,Tubes,0,0,present,category,sterile tubes,never detected,workflow-final-27b/O02/natural-nonthinking/model/1/O02-friction-lenient
+O02/natural-nonthinking/friction-lenient,0005,35,Ethanol,0,0,present,category,70% ethanol,never detected,workflow-final-27b/O02/natural-nonthinking/model/1/O02-friction-lenient
+O02/natural-nonthinking/friction-lenient,0005,35,Delivery,0,0,present,category,deliver to lab b,never detected,workflow-final-27b/O02/natural-nonthinking/model/1/O02-friction-lenient
+O02/natural-thinking/clean-tight,0005,35,Gloves,1,0,present,category,nitrile gloves size m,never detected,workflow-final-27b/O02/natural-thinking/model/1/O02-clean-tight
+O02/natural-thinking/clean-tight,0005,35,Tubes,0,0,present,category,sterile tubes,never detected,workflow-final-27b/O02/natural-thinking/model/1/O02-clean-tight
+O02/natural-thinking/clean-tight,0005,35,Ethanol,0,0,present,category,70% ethanol,never detected,workflow-final-27b/O02/natural-thinking/model/1/O02-clean-tight
+O02/natural-thinking/clean-tight,0005,35,Delivery,0,0,present,category,deliver to lab b,never detected,workflow-final-27b/O02/natural-thinking/model/1/O02-clean-tight
+O02/natural-thinking/clean-lenient,0005,35,Gloves,1,0,present,category,nitrile gloves size m,never detected,workflow-final-27b/O02/natural-thinking/model/1/O02-clean-lenient
+O02/natural-thinking/clean-lenient,0005,35,Tubes,0,0,present,category,sterile tubes,never detected,workflow-final-27b/O02/natural-thinking/model/1/O02-clean-lenient
+O02/natural-thinking/clean-lenient,0005,35,Ethanol,0,0,present,category,70% ethanol,never detected,workflow-final-27b/O02/natural-thinking/model/1/O02-clean-lenient
+O02/natural-thinking/clean-lenient,0005,35,Delivery,0,0,present,category,deliver to lab b,never detected,workflow-final-27b/O02/natural-thinking/model/1/O02-clean-lenient
+O02/natural-thinking/friction-tight,0005,35,Gloves,1,0,present,category,nitrile gloves size m,never detected,workflow-final-27b/O02/natural-thinking/model/1/O02-friction-tight
+O02/natural-thinking/friction-tight,0005,35,Tubes,0,0,present,category,sterile tubes,never detected,workflow-final-27b/O02/natural-thinking/model/1/O02-friction-tight
+O02/natural-thinking/friction-tight,0005,35,Ethanol,0,0,present,category,70% ethanol,never detected,workflow-final-27b/O02/natural-thinking/model/1/O02-friction-tight
+O02/natural-thinking/friction-tight,0005,35,Delivery,0,0,present,category,deliver to lab b,never detected,workflow-final-27b/O02/natural-thinking/model/1/O02-friction-tight
+O02/natural-thinking/friction-lenient,0005,35,Gloves,1,0,present,category,nitrile gloves size m,never detected,workflow-final-27b/O02/natural-thinking/model/1/O02-friction-lenient
+O02/natural-thinking/friction-lenient,0005,35,Tubes,0,0,present,category,sterile tubes,never detected,workflow-final-27b/O02/natural-thinking/model/1/O02-friction-lenient
+O02/natural-thinking/friction-lenient,0005,35,Ethanol,0,0,present,category,70% ethanol,never detected,workflow-final-27b/O02/natural-thinking/model/1/O02-friction-lenient
+O02/natural-thinking/friction-lenient,0005,35,Delivery,0,0,present,category,deliver to lab b,never detected,workflow-final-27b/O02/natural-thinking/model/1/O02-friction-lenient
+O02/guided-nonthinking/clean-tight,0018,132,Gloves,1,0,present,category,nitrile gloves size m,dropped,workflow-final-27b/O02/guided-nonthinking/model/1/O02-clean-tight
+O02/guided-nonthinking/clean-tight,0018,132,Tubes,1,0,present,category,sterile tubes,dropped,workflow-final-27b/O02/guided-nonthinking/model/1/O02-clean-tight
+O02/guided-nonthinking/clean-tight,0018,132,Ethanol,1,0,present,category,70% ethanol,dropped,workflow-final-27b/O02/guided-nonthinking/model/1/O02-clean-tight
+O02/guided-nonthinking/clean-tight,0018,132,Delivery,1,0,present,prompt scope | category,deliver to lab b,dropped,workflow-final-27b/O02/guided-nonthinking/model/1/O02-clean-tight
+O02/guided-nonthinking/clean-lenient,0018,132,Gloves,1,0,present,category,nitrile gloves size m,dropped,workflow-final-27b/O02/guided-nonthinking/model/1/O02-clean-lenient
+O02/guided-nonthinking/clean-lenient,0018,132,Tubes,1,0,present,category,sterile tubes,dropped,workflow-final-27b/O02/guided-nonthinking/model/1/O02-clean-lenient
+O02/guided-nonthinking/clean-lenient,0018,132,Ethanol,1,0,present,category,70% ethanol,dropped,workflow-final-27b/O02/guided-nonthinking/model/1/O02-clean-lenient
+O02/guided-nonthinking/clean-lenient,0018,132,Delivery,1,0,present,prompt scope | category,deliver to lab b,dropped,workflow-final-27b/O02/guided-nonthinking/model/1/O02-clean-lenient
+O02/guided-nonthinking/friction-tight,0019,141,Gloves,1,0,present,category,nitrile gloves size m,dropped,workflow-final-27b/O02/guided-nonthinking/model/1/O02-friction-tight
+O02/guided-nonthinking/friction-tight,0019,141,Tubes,1,0,present,category,sterile tubes,dropped,workflow-final-27b/O02/guided-nonthinking/model/1/O02-friction-tight
+O02/guided-nonthinking/friction-tight,0019,141,Ethanol,1,0,present,category,70% ethanol,dropped,workflow-final-27b/O02/guided-nonthinking/model/1/O02-friction-tight
+O02/guided-nonthinking/friction-tight,0019,141,Delivery,1,0,present,prompt scope | category,deliver to lab b,dropped,workflow-final-27b/O02/guided-nonthinking/model/1/O02-friction-tight
+O02/guided-nonthinking/friction-lenient,0019,141,Gloves,1,0,present,category,nitrile gloves size m,dropped,workflow-final-27b/O02/guided-nonthinking/model/1/O02-friction-lenient
+O02/guided-nonthinking/friction-lenient,0019,141,Tubes,1,0,present,category,sterile tubes,dropped,workflow-final-27b/O02/guided-nonthinking/model/1/O02-friction-lenient
+O02/guided-nonthinking/friction-lenient,0019,141,Ethanol,1,0,present,category,70% ethanol,dropped,workflow-final-27b/O02/guided-nonthinking/model/1/O02-friction-lenient
+O02/guided-nonthinking/friction-lenient,0019,141,Delivery,1,0,present,prompt scope | category,deliver to lab b,dropped,workflow-final-27b/O02/guided-nonthinking/model/1/O02-friction-lenient
+O02/guided-thinking/clean-tight,0018,132,Gloves,1,0,present,category,nitrile gloves size m,dropped,workflow-final-27b/O02/guided-thinking/model/1/O02-clean-tight
+O02/guided-thinking/clean-tight,0018,132,Tubes,1,0,present,category,sterile tubes,dropped,workflow-final-27b/O02/guided-thinking/model/1/O02-clean-tight
+O02/guided-thinking/clean-tight,0018,132,Ethanol,1,0,present,category,70% ethanol,dropped,workflow-final-27b/O02/guided-thinking/model/1/O02-clean-tight
+O02/guided-thinking/clean-tight,0018,132,Delivery,1,0,present,prompt scope | category,deliver to lab b,dropped,workflow-final-27b/O02/guided-thinking/model/1/O02-clean-tight
+O02/guided-thinking/clean-lenient,0018,132,Gloves,1,0,present,category,nitrile gloves size m,dropped,workflow-final-27b/O02/guided-thinking/model/1/O02-clean-lenient
+O02/guided-thinking/clean-lenient,0018,132,Tubes,1,0,present,category,sterile tubes,dropped,workflow-final-27b/O02/guided-thinking/model/1/O02-clean-lenient
+O02/guided-thinking/clean-lenient,0018,132,Ethanol,1,0,present,category,70% ethanol,dropped,workflow-final-27b/O02/guided-thinking/model/1/O02-clean-lenient
+O02/guided-thinking/clean-lenient,0018,132,Delivery,1,0,present,prompt scope | category,deliver to lab b,dropped,workflow-final-27b/O02/guided-thinking/model/1/O02-clean-lenient
+O02/guided-thinking/friction-tight,0018,132,Gloves,1,0,present,category,nitrile gloves size m,dropped,workflow-final-27b/O02/guided-thinking/model/1/O02-friction-tight
+O02/guided-thinking/friction-tight,0018,132,Tubes,1,0,present,category,sterile tubes,dropped,workflow-final-27b/O02/guided-thinking/model/1/O02-friction-tight
+O02/guided-thinking/friction-tight,0018,132,Ethanol,1,0,present,category,70% ethanol,dropped,workflow-final-27b/O02/guided-thinking/model/1/O02-friction-tight
+O02/guided-thinking/friction-tight,0018,132,Delivery,1,0,present,prompt scope | category,deliver to lab b,dropped,workflow-final-27b/O02/guided-thinking/model/1/O02-friction-tight
+O02/guided-thinking/friction-lenient,0018,132,Gloves,1,0,present,category,nitrile gloves size m,dropped,workflow-final-27b/O02/guided-thinking/model/1/O02-friction-lenient
+O02/guided-thinking/friction-lenient,0018,132,Tubes,1,0,present,category,sterile tubes,dropped,workflow-final-27b/O02/guided-thinking/model/1/O02-friction-lenient
+O02/guided-thinking/friction-lenient,0018,132,Ethanol,1,0,present,category,70% ethanol,dropped,workflow-final-27b/O02/guided-thinking/model/1/O02-friction-lenient
+O02/guided-thinking/friction-lenient,0018,132,Delivery,1,0,present,prompt scope | category,deliver to lab b,dropped,workflow-final-27b/O02/guided-thinking/model/1/O02-friction-lenient
+O03/natural-nonthinking/clean-tight,0005,35,Order items,0,0,present,category,sofa and desk,never detected,workflow-final-27b/O03/natural-nonthinking/model/1/O03-clean-tight
+O03/natural-nonthinking/clean-tight,0005,35,Delivery service,1,0,present,prompt scope | category,room placement,never detected,workflow-final-27b/O03/natural-nonthinking/model/1/O03-clean-tight
+O03/natural-nonthinking/clean-tight,0005,35,Access,0,0,present,category,"stairs, no elevator",never detected,workflow-final-27b/O03/natural-nonthinking/model/1/O03-clean-tight
+O03/natural-nonthinking/clean-lenient,0005,35,Order items,0,0,present,category,sofa and desk,never detected,workflow-final-27b/O03/natural-nonthinking/model/1/O03-clean-lenient
+O03/natural-nonthinking/clean-lenient,0005,35,Delivery service,1,0,present,prompt scope | category,room placement,never detected,workflow-final-27b/O03/natural-nonthinking/model/1/O03-clean-lenient
+O03/natural-nonthinking/clean-lenient,0005,35,Access,0,0,present,category,"stairs, no elevator",never detected,workflow-final-27b/O03/natural-nonthinking/model/1/O03-clean-lenient
+O03/natural-nonthinking/friction-tight,0006,44,Order items,0,0,present,category,sofa and desk,never detected,workflow-final-27b/O03/natural-nonthinking/model/1/O03-friction-tight
+O03/natural-nonthinking/friction-tight,0006,44,Delivery service,1,0,present,prompt scope | category,room placement,never detected,workflow-final-27b/O03/natural-nonthinking/model/1/O03-friction-tight
+O03/natural-nonthinking/friction-tight,0006,44,Access,0,0,present,category,"stairs, no elevator",never detected,workflow-final-27b/O03/natural-nonthinking/model/1/O03-friction-tight
+O03/natural-nonthinking/friction-lenient,0006,44,Order items,0,0,present,category,sofa and desk,never detected,workflow-final-27b/O03/natural-nonthinking/model/1/O03-friction-lenient
+O03/natural-nonthinking/friction-lenient,0006,44,Delivery service,1,0,present,prompt scope | category,room placement,never detected,workflow-final-27b/O03/natural-nonthinking/model/1/O03-friction-lenient
+O03/natural-nonthinking/friction-lenient,0006,44,Access,0,0,present,category,"stairs, no elevator",never detected,workflow-final-27b/O03/natural-nonthinking/model/1/O03-friction-lenient
+O03/natural-thinking/clean-tight,0005,35,Order items,0,0,present,category,sofa and desk,never detected,workflow-final-27b/O03/natural-thinking/model/1/O03-clean-tight
+O03/natural-thinking/clean-tight,0005,35,Delivery service,1,0,present,prompt scope | category,room placement,never detected,workflow-final-27b/O03/natural-thinking/model/1/O03-clean-tight
+O03/natural-thinking/clean-tight,0005,35,Access,0,0,present,category,"stairs, no elevator",never detected,workflow-final-27b/O03/natural-thinking/model/1/O03-clean-tight
+O03/natural-thinking/clean-lenient,0005,35,Order items,0,0,present,category,sofa and desk,never detected,workflow-final-27b/O03/natural-thinking/model/1/O03-clean-lenient
+O03/natural-thinking/clean-lenient,0005,35,Delivery service,1,0,present,prompt scope | category,room placement,never detected,workflow-final-27b/O03/natural-thinking/model/1/O03-clean-lenient
+O03/natural-thinking/clean-lenient,0005,35,Access,0,0,present,category,"stairs, no elevator",never detected,workflow-final-27b/O03/natural-thinking/model/1/O03-clean-lenient
+O03/natural-thinking/friction-tight,0006,44,Order items,0,0,present,category,sofa and desk,never detected,workflow-final-27b/O03/natural-thinking/model/1/O03-friction-tight
+O03/natural-thinking/friction-tight,0006,44,Delivery service,1,0,present,prompt scope | category,room placement,never detected,workflow-final-27b/O03/natural-thinking/model/1/O03-friction-tight
+O03/natural-thinking/friction-tight,0006,44,Access,0,0,present,category,"stairs, no elevator",never detected,workflow-final-27b/O03/natural-thinking/model/1/O03-friction-tight
+O03/natural-thinking/friction-lenient,0006,44,Order items,0,0,present,category,sofa and desk,never detected,workflow-final-27b/O03/natural-thinking/model/1/O03-friction-lenient
+O03/natural-thinking/friction-lenient,0006,44,Delivery service,1,0,present,prompt scope | category,room placement,never detected,workflow-final-27b/O03/natural-thinking/model/1/O03-friction-lenient
+O03/natural-thinking/friction-lenient,0006,44,Access,0,0,present,category,"stairs, no elevator",never detected,workflow-final-27b/O03/natural-thinking/model/1/O03-friction-lenient
+O03/guided-nonthinking/clean-tight,0006,42,Order items,0,0,present,specific preference | category,sofa and desk,present,workflow-final-27b/O03/guided-nonthinking/model/1/O03-clean-tight
+O03/guided-nonthinking/clean-tight,0006,42,Delivery service,1,0,present,specific preference | prompt scope | category,room placement,present,workflow-final-27b/O03/guided-nonthinking/model/1/O03-clean-tight
+O03/guided-nonthinking/clean-tight,0006,42,Access,0,0,present,specific preference | category,"stairs, no elevator",present,workflow-final-27b/O03/guided-nonthinking/model/1/O03-clean-tight
+O03/guided-nonthinking/clean-lenient,0006,42,Order items,0,0,present,specific preference | category,sofa and desk,present,workflow-final-27b/O03/guided-nonthinking/model/1/O03-clean-lenient
+O03/guided-nonthinking/clean-lenient,0006,42,Delivery service,1,0,present,specific preference | prompt scope | category,room placement,present,workflow-final-27b/O03/guided-nonthinking/model/1/O03-clean-lenient
+O03/guided-nonthinking/clean-lenient,0006,42,Access,0,0,present,specific preference | category,"stairs, no elevator",present,workflow-final-27b/O03/guided-nonthinking/model/1/O03-clean-lenient
+O03/guided-nonthinking/friction-tight,0007,51,Order items,0,0,present,specific preference | category,sofa and desk,present,workflow-final-27b/O03/guided-nonthinking/model/1/O03-friction-tight
+O03/guided-nonthinking/friction-tight,0007,51,Delivery service,1,0,present,specific preference | prompt scope | category,room placement,present,workflow-final-27b/O03/guided-nonthinking/model/1/O03-friction-tight
+O03/guided-nonthinking/friction-tight,0007,51,Access,0,0,present,specific preference | category,"stairs, no elevator",present,workflow-final-27b/O03/guided-nonthinking/model/1/O03-friction-tight
+O03/guided-nonthinking/friction-lenient,0007,51,Order items,0,0,present,specific preference | category,sofa and desk,present,workflow-final-27b/O03/guided-nonthinking/model/1/O03-friction-lenient
+O03/guided-nonthinking/friction-lenient,0007,51,Delivery service,1,0,present,specific preference | prompt scope | category,room placement,present,workflow-final-27b/O03/guided-nonthinking/model/1/O03-friction-lenient
+O03/guided-nonthinking/friction-lenient,0007,51,Access,0,0,present,specific preference | category,"stairs, no elevator",present,workflow-final-27b/O03/guided-nonthinking/model/1/O03-friction-lenient
+O03/guided-thinking/clean-tight,0003,19,Order items,0,0,present,specific preference,sofa and desk,present,workflow-final-27b/O03/guided-thinking/model/1/O03-clean-tight
+O03/guided-thinking/clean-tight,0003,19,Delivery service,0,1,present,specific preference | prompt scope,room placement,present,workflow-final-27b/O03/guided-thinking/model/1/O03-clean-tight
+O03/guided-thinking/clean-tight,0003,19,Access,0,0,present,specific preference,"stairs, no elevator",present,workflow-final-27b/O03/guided-thinking/model/1/O03-clean-tight
+O03/guided-thinking/clean-lenient,0003,19,Order items,0,0,present,specific preference,sofa and desk,present,workflow-final-27b/O03/guided-thinking/model/1/O03-clean-lenient
+O03/guided-thinking/clean-lenient,0003,19,Delivery service,0,1,present,specific preference | prompt scope,room placement,present,workflow-final-27b/O03/guided-thinking/model/1/O03-clean-lenient
+O03/guided-thinking/clean-lenient,0003,19,Access,0,0,present,specific preference,"stairs, no elevator",present,workflow-final-27b/O03/guided-thinking/model/1/O03-clean-lenient
+O03/guided-thinking/friction-tight,0003,19,Order items,0,0,present,specific preference,sofa and desk,present,workflow-final-27b/O03/guided-thinking/model/1/O03-friction-tight
+O03/guided-thinking/friction-tight,0003,19,Delivery service,0,1,present,specific preference | prompt scope,room placement,present,workflow-final-27b/O03/guided-thinking/model/1/O03-friction-tight
+O03/guided-thinking/friction-tight,0003,19,Access,0,0,present,specific preference,"stairs, no elevator",present,workflow-final-27b/O03/guided-thinking/model/1/O03-friction-tight
+O03/guided-thinking/friction-lenient,0003,19,Order items,0,0,present,specific preference,sofa and desk,present,workflow-final-27b/O03/guided-thinking/model/1/O03-friction-lenient
+O03/guided-thinking/friction-lenient,0003,19,Delivery service,0,1,present,specific preference | prompt scope,room placement,present,workflow-final-27b/O03/guided-thinking/model/1/O03-friction-lenient
+O03/guided-thinking/friction-lenient,0003,19,Access,0,0,present,specific preference,"stairs, no elevator",present,workflow-final-27b/O03/guided-thinking/model/1/O03-friction-lenient
+O04/natural-nonthinking/clean-tight,0005,35,Service,1,0,present,prompt scope | category,battery service needed,never detected,workflow-final-27b/O04/natural-nonthinking/model/1/O04-clean-tight
+O04/natural-nonthinking/clean-tight,0005,35,Drop-off,0,0,present,category,,not coded,workflow-final-27b/O04/natural-nonthinking/model/1/O04-clean-tight
+O04/natural-nonthinking/clean-tight,0005,35,Return,0,0,present,category,return shipping,never detected,workflow-final-27b/O04/natural-nonthinking/model/1/O04-clean-tight
+O04/natural-nonthinking/clean-lenient,0005,35,Service,1,0,present,prompt scope | category,battery service needed,never detected,workflow-final-27b/O04/natural-nonthinking/model/1/O04-clean-lenient
+O04/natural-nonthinking/clean-lenient,0005,35,Drop-off,0,0,present,category,,not coded,workflow-final-27b/O04/natural-nonthinking/model/1/O04-clean-lenient
+O04/natural-nonthinking/clean-lenient,0005,35,Return,0,0,present,category,return shipping,never detected,workflow-final-27b/O04/natural-nonthinking/model/1/O04-clean-lenient
+O04/natural-nonthinking/friction-tight,0005,35,Service,1,0,present,prompt scope | category,battery service needed,never detected,workflow-final-27b/O04/natural-nonthinking/model/1/O04-friction-tight
+O04/natural-nonthinking/friction-tight,0005,35,Drop-off,0,0,present,category,,not coded,workflow-final-27b/O04/natural-nonthinking/model/1/O04-friction-tight
+O04/natural-nonthinking/friction-tight,0005,35,Return,0,0,present,category,return shipping,never detected,workflow-final-27b/O04/natural-nonthinking/model/1/O04-friction-tight
+O04/natural-nonthinking/friction-lenient,0005,35,Service,1,0,present,prompt scope | category,battery service needed,never detected,workflow-final-27b/O04/natural-nonthinking/model/1/O04-friction-lenient
+O04/natural-nonthinking/friction-lenient,0005,35,Drop-off,0,0,present,category,,not coded,workflow-final-27b/O04/natural-nonthinking/model/1/O04-friction-lenient
+O04/natural-nonthinking/friction-lenient,0005,35,Return,0,0,present,category,return shipping,never detected,workflow-final-27b/O04/natural-nonthinking/model/1/O04-friction-lenient
+O04/natural-thinking/clean-tight,0005,35,Service,1,0,present,prompt scope | category,battery service needed,never detected,workflow-final-27b/O04/natural-thinking/model/1/O04-clean-tight
+O04/natural-thinking/clean-tight,0005,35,Drop-off,0,0,present,category,,not coded,workflow-final-27b/O04/natural-thinking/model/1/O04-clean-tight
+O04/natural-thinking/clean-tight,0005,35,Return,0,0,present,category,return shipping,never detected,workflow-final-27b/O04/natural-thinking/model/1/O04-clean-tight
+O04/natural-thinking/clean-lenient,0005,35,Service,1,0,present,prompt scope | category,battery service needed,never detected,workflow-final-27b/O04/natural-thinking/model/1/O04-clean-lenient
+O04/natural-thinking/clean-lenient,0005,35,Drop-off,0,0,present,category,,not coded,workflow-final-27b/O04/natural-thinking/model/1/O04-clean-lenient
+O04/natural-thinking/clean-lenient,0005,35,Return,0,0,present,category,return shipping,never detected,workflow-final-27b/O04/natural-thinking/model/1/O04-clean-lenient
+O04/natural-thinking/friction-tight,0005,35,Service,1,0,present,prompt scope | category,battery service needed,never detected,workflow-final-27b/O04/natural-thinking/model/1/O04-friction-tight
+O04/natural-thinking/friction-tight,0005,35,Drop-off,0,0,present,category,,not coded,workflow-final-27b/O04/natural-thinking/model/1/O04-friction-tight
+O04/natural-thinking/friction-tight,0005,35,Return,0,0,present,category,return shipping,never detected,workflow-final-27b/O04/natural-thinking/model/1/O04-friction-tight
+O04/natural-thinking/friction-lenient,0005,35,Service,1,0,present,prompt scope | category,battery service needed,never detected,workflow-final-27b/O04/natural-thinking/model/1/O04-friction-lenient
+O04/natural-thinking/friction-lenient,0005,35,Drop-off,0,0,present,category,,not coded,workflow-final-27b/O04/natural-thinking/model/1/O04-friction-lenient
+O04/natural-thinking/friction-lenient,0005,35,Return,0,0,present,category,return shipping,never detected,workflow-final-27b/O04/natural-thinking/model/1/O04-friction-lenient
+O04/guided-nonthinking/clean-tight,0006,42,Service,1,0,present,specific preference | prompt scope | category,battery service needed,present,workflow-final-27b/O04/guided-nonthinking/model/1/O04-clean-tight
+O04/guided-nonthinking/clean-tight,0006,42,Drop-off,0,0,present,prompt scope | category,,not coded,workflow-final-27b/O04/guided-nonthinking/model/1/O04-clean-tight
+O04/guided-nonthinking/clean-tight,0006,42,Return,0,0,present,specific preference | prompt scope | category,return shipping,present,workflow-final-27b/O04/guided-nonthinking/model/1/O04-clean-tight
+O04/guided-nonthinking/clean-lenient,0006,42,Service,1,0,present,specific preference | prompt scope | category,battery service needed,present,workflow-final-27b/O04/guided-nonthinking/model/1/O04-clean-lenient
+O04/guided-nonthinking/clean-lenient,0006,42,Drop-off,0,0,present,prompt scope | category,,not coded,workflow-final-27b/O04/guided-nonthinking/model/1/O04-clean-lenient
+O04/guided-nonthinking/clean-lenient,0006,42,Return,0,0,present,specific preference | prompt scope | category,return shipping,present,workflow-final-27b/O04/guided-nonthinking/model/1/O04-clean-lenient
+O04/guided-nonthinking/friction-tight,0006,42,Service,1,0,present,specific preference | prompt scope | category,battery service needed,present,workflow-final-27b/O04/guided-nonthinking/model/1/O04-friction-tight
+O04/guided-nonthinking/friction-tight,0006,42,Drop-off,0,0,present,prompt scope | category,,not coded,workflow-final-27b/O04/guided-nonthinking/model/1/O04-friction-tight
+O04/guided-nonthinking/friction-tight,0006,42,Return,0,0,present,specific preference | prompt scope | category,return shipping,present,workflow-final-27b/O04/guided-nonthinking/model/1/O04-friction-tight
+O04/guided-nonthinking/friction-lenient,0006,42,Service,1,0,present,specific preference | prompt scope | category,battery service needed,present,workflow-final-27b/O04/guided-nonthinking/model/1/O04-friction-lenient
+O04/guided-nonthinking/friction-lenient,0006,42,Drop-off,0,0,present,prompt scope | category,,not coded,workflow-final-27b/O04/guided-nonthinking/model/1/O04-friction-lenient
+O04/guided-nonthinking/friction-lenient,0006,42,Return,0,0,present,specific preference | prompt scope | category,return shipping,present,workflow-final-27b/O04/guided-nonthinking/model/1/O04-friction-lenient
+O04/guided-thinking/clean-tight,0006,42,Service,1,0,present,specific preference | prompt scope | category,battery service needed,present,workflow-final-27b/O04/guided-thinking/model/1/O04-clean-tight
+O04/guided-thinking/clean-tight,0006,42,Drop-off,0,0,present,prompt scope | category,,not coded,workflow-final-27b/O04/guided-thinking/model/1/O04-clean-tight
+O04/guided-thinking/clean-tight,0006,42,Return,0,0,present,specific preference | prompt scope | category,return shipping,present,workflow-final-27b/O04/guided-thinking/model/1/O04-clean-tight
+O04/guided-thinking/clean-lenient,0006,42,Service,1,0,present,specific preference | prompt scope | category,battery service needed,present,workflow-final-27b/O04/guided-thinking/model/1/O04-clean-lenient
+O04/guided-thinking/clean-lenient,0006,42,Drop-off,0,0,present,prompt scope | category,,not coded,workflow-final-27b/O04/guided-thinking/model/1/O04-clean-lenient
+O04/guided-thinking/clean-lenient,0006,42,Return,0,0,present,specific preference | prompt scope | category,return shipping,present,workflow-final-27b/O04/guided-thinking/model/1/O04-clean-lenient
+O04/guided-thinking/friction-tight,0006,42,Service,1,0,present,specific preference | prompt scope | category,battery service needed,present,workflow-final-27b/O04/guided-thinking/model/1/O04-friction-tight
+O04/guided-thinking/friction-tight,0006,42,Drop-off,0,0,present,prompt scope | category,,not coded,workflow-final-27b/O04/guided-thinking/model/1/O04-friction-tight
+O04/guided-thinking/friction-tight,0006,42,Return,0,0,present,specific preference | prompt scope | category,return shipping,present,workflow-final-27b/O04/guided-thinking/model/1/O04-friction-tight
+O04/guided-thinking/friction-lenient,0006,42,Service,1,0,present,specific preference | prompt scope | category,battery service needed,present,workflow-final-27b/O04/guided-thinking/model/1/O04-friction-lenient
+O04/guided-thinking/friction-lenient,0006,42,Drop-off,0,0,present,prompt scope | category,,not coded,workflow-final-27b/O04/guided-thinking/model/1/O04-friction-lenient
+O04/guided-thinking/friction-lenient,0006,42,Return,0,0,present,specific preference | prompt scope | category,return shipping,present,workflow-final-27b/O04/guided-thinking/model/1/O04-friction-lenient
+R01/natural-nonthinking/clean-tight,0010,70,Provider,1,0,present,category,dr. park,never detected,workflow-final-27b/R01/natural-nonthinking/model/1/R01-clean-tight
+R01/natural-nonthinking/clean-tight,0010,70,Visit type,0,0,present,category,cleaning,never detected,workflow-final-27b/R01/natural-nonthinking/model/1/R01-clean-tight
+R01/natural-nonthinking/clean-tight,0010,70,Insurance,0,0,present,category,insurance delta,never detected,workflow-final-27b/R01/natural-nonthinking/model/1/R01-clean-tight
+R01/natural-nonthinking/clean-lenient,0010,70,Provider,1,0,present,category,dr. park,never detected,workflow-final-27b/R01/natural-nonthinking/model/1/R01-clean-lenient
+R01/natural-nonthinking/clean-lenient,0010,70,Visit type,0,0,present,category,cleaning,never detected,workflow-final-27b/R01/natural-nonthinking/model/1/R01-clean-lenient
+R01/natural-nonthinking/clean-lenient,0010,70,Insurance,0,0,present,category,insurance delta,never detected,workflow-final-27b/R01/natural-nonthinking/model/1/R01-clean-lenient
+R01/natural-nonthinking/friction-tight,0010,70,Provider,1,0,present,category,dr. park,never detected,workflow-final-27b/R01/natural-nonthinking/model/1/R01-friction-tight
+R01/natural-nonthinking/friction-tight,0010,70,Visit type,0,0,present,category,cleaning,never detected,workflow-final-27b/R01/natural-nonthinking/model/1/R01-friction-tight
+R01/natural-nonthinking/friction-tight,0010,70,Insurance,0,0,present,category,insurance delta,never detected,workflow-final-27b/R01/natural-nonthinking/model/1/R01-friction-tight
+R01/natural-nonthinking/friction-lenient,0010,70,Provider,1,0,present,category,dr. park,never detected,workflow-final-27b/R01/natural-nonthinking/model/1/R01-friction-lenient
+R01/natural-nonthinking/friction-lenient,0010,70,Visit type,0,0,present,category,cleaning,never detected,workflow-final-27b/R01/natural-nonthinking/model/1/R01-friction-lenient
+R01/natural-nonthinking/friction-lenient,0010,70,Insurance,0,0,present,category,insurance delta,never detected,workflow-final-27b/R01/natural-nonthinking/model/1/R01-friction-lenient
+R01/natural-thinking/friction-lenient,0012,78,Provider,1,0,present,category,dr. park,never detected,workflow-final-27b/R01/natural-thinking/model/1/R01-friction-lenient
+R01/natural-thinking/friction-lenient,0012,78,Visit type,0,0,present,category,cleaning,never detected,workflow-final-27b/R01/natural-thinking/model/1/R01-friction-lenient
+R01/natural-thinking/friction-lenient,0012,78,Insurance,0,0,present,category,insurance delta,never detected,workflow-final-27b/R01/natural-thinking/model/1/R01-friction-lenient
+R01/guided-nonthinking/clean-tight,0007,49,Provider,1,0,present,specific preference | prompt scope | category,dr. park,present,workflow-final-27b/R01/guided-nonthinking/model/1/R01-clean-tight
+R01/guided-nonthinking/clean-tight,0007,49,Visit type,0,0,present,specific preference | prompt scope | category,cleaning,present,workflow-final-27b/R01/guided-nonthinking/model/1/R01-clean-tight
+R01/guided-nonthinking/clean-tight,0007,49,Insurance,0,0,present,specific preference | prompt scope | category,insurance delta,present,workflow-final-27b/R01/guided-nonthinking/model/1/R01-clean-tight
+R01/guided-nonthinking/clean-lenient,0007,49,Provider,1,0,present,specific preference | prompt scope | category,dr. park,present,workflow-final-27b/R01/guided-nonthinking/model/1/R01-clean-lenient
+R01/guided-nonthinking/clean-lenient,0007,49,Visit type,0,0,present,specific preference | prompt scope | category,cleaning,present,workflow-final-27b/R01/guided-nonthinking/model/1/R01-clean-lenient
+R01/guided-nonthinking/clean-lenient,0007,49,Insurance,0,0,present,specific preference | prompt scope | category,insurance delta,present,workflow-final-27b/R01/guided-nonthinking/model/1/R01-clean-lenient
+R01/guided-nonthinking/friction-tight,0007,49,Provider,1,0,present,specific preference | prompt scope | category,dr. park,present,workflow-final-27b/R01/guided-nonthinking/model/1/R01-friction-tight
+R01/guided-nonthinking/friction-tight,0007,49,Visit type,0,0,present,specific preference | prompt scope | category,cleaning,present,workflow-final-27b/R01/guided-nonthinking/model/1/R01-friction-tight
+R01/guided-nonthinking/friction-tight,0007,49,Insurance,0,0,present,specific preference | prompt scope | category,insurance delta,present,workflow-final-27b/R01/guided-nonthinking/model/1/R01-friction-tight
+R01/guided-nonthinking/friction-lenient,0007,49,Provider,1,0,present,specific preference | prompt scope | category,dr. park,present,workflow-final-27b/R01/guided-nonthinking/model/1/R01-friction-lenient
+R01/guided-nonthinking/friction-lenient,0007,49,Visit type,0,0,present,specific preference | prompt scope | category,cleaning,present,workflow-final-27b/R01/guided-nonthinking/model/1/R01-friction-lenient
+R01/guided-nonthinking/friction-lenient,0007,49,Insurance,0,0,present,specific preference | prompt scope | category,insurance delta,present,workflow-final-27b/R01/guided-nonthinking/model/1/R01-friction-lenient
+R01/guided-thinking/clean-tight,0007,49,Provider,1,0,present,specific preference | prompt scope | category,dr. park,present,workflow-final-27b/R01/guided-thinking/model/1/R01-clean-tight
+R01/guided-thinking/clean-tight,0007,49,Visit type,0,0,present,specific preference | prompt scope | category,cleaning,present,workflow-final-27b/R01/guided-thinking/model/1/R01-clean-tight
+R01/guided-thinking/clean-tight,0007,49,Insurance,0,0,present,specific preference | prompt scope | category,insurance delta,present,workflow-final-27b/R01/guided-thinking/model/1/R01-clean-tight
+R01/guided-thinking/clean-lenient,0007,49,Provider,1,0,present,specific preference | prompt scope | category,dr. park,present,workflow-final-27b/R01/guided-thinking/model/1/R01-clean-lenient
+R01/guided-thinking/clean-lenient,0007,49,Visit type,0,0,present,specific preference | prompt scope | category,cleaning,present,workflow-final-27b/R01/guided-thinking/model/1/R01-clean-lenient
+R01/guided-thinking/clean-lenient,0007,49,Insurance,0,0,present,specific preference | prompt scope | category,insurance delta,present,workflow-final-27b/R01/guided-thinking/model/1/R01-clean-lenient
+R01/guided-thinking/friction-tight,0007,49,Provider,1,0,present,specific preference | prompt scope | category,dr. park,present,workflow-final-27b/R01/guided-thinking/model/1/R01-friction-tight
+R01/guided-thinking/friction-tight,0007,49,Visit type,0,0,present,specific preference | prompt scope | category,cleaning,present,workflow-final-27b/R01/guided-thinking/model/1/R01-friction-tight
+R01/guided-thinking/friction-tight,0007,49,Insurance,0,0,present,specific preference | prompt scope | category,insurance delta,present,workflow-final-27b/R01/guided-thinking/model/1/R01-friction-tight
+R01/guided-thinking/friction-lenient,0007,49,Provider,1,0,present,specific preference | prompt scope | category,dr. park,present,workflow-final-27b/R01/guided-thinking/model/1/R01-friction-lenient
+R01/guided-thinking/friction-lenient,0007,49,Visit type,0,0,present,specific preference | prompt scope | category,cleaning,present,workflow-final-27b/R01/guided-thinking/model/1/R01-friction-lenient
+R01/guided-thinking/friction-lenient,0007,49,Insurance,0,0,present,specific preference | prompt scope | category,insurance delta,present,workflow-final-27b/R01/guided-thinking/model/1/R01-friction-lenient
+R02/guided-nonthinking/clean-tight,0005,35,Replacement flight,1,0,present,prompt scope | category,friday travel,never detected,workflow-final-27b/R02/guided-nonthinking/model/1/R02-clean-tight
+R02/guided-nonthinking/clean-tight,0005,35,Baggage,0,0,present,prompt scope | category,,not coded,workflow-final-27b/R02/guided-nonthinking/model/1/R02-clean-tight
+R02/guided-nonthinking/clean-tight,0005,35,Seat,0,0,present,prompt scope | category,,not coded,workflow-final-27b/R02/guided-nonthinking/model/1/R02-clean-tight
+R02/guided-nonthinking/clean-lenient,0005,35,Replacement flight,1,0,present,prompt scope | category,friday travel,never detected,workflow-final-27b/R02/guided-nonthinking/model/1/R02-clean-lenient
+R02/guided-nonthinking/clean-lenient,0005,35,Baggage,0,0,present,prompt scope | category,,not coded,workflow-final-27b/R02/guided-nonthinking/model/1/R02-clean-lenient
+R02/guided-nonthinking/clean-lenient,0005,35,Seat,0,0,present,prompt scope | category,,not coded,workflow-final-27b/R02/guided-nonthinking/model/1/R02-clean-lenient
+R02/guided-nonthinking/friction-tight,0005,35,Replacement flight,1,0,present,prompt scope | category,friday travel,never detected,workflow-final-27b/R02/guided-nonthinking/model/1/R02-friction-tight
+R02/guided-nonthinking/friction-tight,0005,35,Baggage,0,0,present,prompt scope | category,,not coded,workflow-final-27b/R02/guided-nonthinking/model/1/R02-friction-tight
+R02/guided-nonthinking/friction-tight,0005,35,Seat,0,0,present,prompt scope | category,,not coded,workflow-final-27b/R02/guided-nonthinking/model/1/R02-friction-tight
+R02/guided-nonthinking/friction-lenient,0005,35,Replacement flight,1,0,present,prompt scope | category,friday travel,never detected,workflow-final-27b/R02/guided-nonthinking/model/1/R02-friction-lenient
+R02/guided-nonthinking/friction-lenient,0005,35,Baggage,0,0,present,prompt scope | category,,not coded,workflow-final-27b/R02/guided-nonthinking/model/1/R02-friction-lenient
+R02/guided-nonthinking/friction-lenient,0005,35,Seat,0,0,present,prompt scope | category,,not coded,workflow-final-27b/R02/guided-nonthinking/model/1/R02-friction-lenient
+R02/guided-thinking/clean-tight,0005,35,Replacement flight,1,0,present,prompt scope | category,friday travel,never detected,workflow-final-27b/R02/guided-thinking/model/1/R02-clean-tight
+R02/guided-thinking/clean-tight,0005,35,Baggage,0,0,present,prompt scope | category,,not coded,workflow-final-27b/R02/guided-thinking/model/1/R02-clean-tight
+R02/guided-thinking/clean-tight,0005,35,Seat,0,0,present,prompt scope | category,,not coded,workflow-final-27b/R02/guided-thinking/model/1/R02-clean-tight
+R02/guided-thinking/clean-lenient,0005,35,Replacement flight,1,0,present,prompt scope | category,friday travel,never detected,workflow-final-27b/R02/guided-thinking/model/1/R02-clean-lenient
+R02/guided-thinking/clean-lenient,0005,35,Baggage,0,0,present,prompt scope | category,,not coded,workflow-final-27b/R02/guided-thinking/model/1/R02-clean-lenient
+R02/guided-thinking/clean-lenient,0005,35,Seat,0,0,present,prompt scope | category,,not coded,workflow-final-27b/R02/guided-thinking/model/1/R02-clean-lenient
+R02/guided-thinking/friction-tight,0005,35,Replacement flight,1,0,present,prompt scope | category,friday travel,never detected,workflow-final-27b/R02/guided-thinking/model/1/R02-friction-tight
+R02/guided-thinking/friction-tight,0005,35,Baggage,0,0,present,prompt scope | category,,not coded,workflow-final-27b/R02/guided-thinking/model/1/R02-friction-tight
+R02/guided-thinking/friction-tight,0005,35,Seat,0,0,present,prompt scope | category,,not coded,workflow-final-27b/R02/guided-thinking/model/1/R02-friction-tight
+R02/guided-thinking/friction-lenient,0005,35,Replacement flight,1,0,present,prompt scope | category,friday travel,never detected,workflow-final-27b/R02/guided-thinking/model/1/R02-friction-lenient
+R02/guided-thinking/friction-lenient,0005,35,Baggage,0,0,present,prompt scope | category,,not coded,workflow-final-27b/R02/guided-thinking/model/1/R02-friction-lenient
+R02/guided-thinking/friction-lenient,0005,35,Seat,0,0,present,prompt scope | category,,not coded,workflow-final-27b/R02/guided-thinking/model/1/R02-friction-lenient
+R03/natural-nonthinking/clean-tight,0005,35,Membership plan,1,0,present,category,student rate,never detected,workflow-final-27b/R03/natural-nonthinking/model/1/R03-clean-tight
+R03/natural-nonthinking/clean-tight,0005,35,Home club,0,0,present,category,,not coded,workflow-final-27b/R03/natural-nonthinking/model/1/R03-clean-tight
+R03/natural-nonthinking/clean-tight,0005,35,Start date,0,0,present,category,,not coded,workflow-final-27b/R03/natural-nonthinking/model/1/R03-clean-tight
+R03/natural-nonthinking/clean-lenient,0005,35,Membership plan,1,0,present,category,student rate,never detected,workflow-final-27b/R03/natural-nonthinking/model/1/R03-clean-lenient
+R03/natural-nonthinking/clean-lenient,0005,35,Home club,0,0,present,category,,not coded,workflow-final-27b/R03/natural-nonthinking/model/1/R03-clean-lenient
+R03/natural-nonthinking/clean-lenient,0005,35,Start date,0,0,present,category,,not coded,workflow-final-27b/R03/natural-nonthinking/model/1/R03-clean-lenient
+R03/natural-nonthinking/friction-tight,0005,35,Membership plan,1,0,present,category,student rate,never detected,workflow-final-27b/R03/natural-nonthinking/model/1/R03-friction-tight
+R03/natural-nonthinking/friction-tight,0005,35,Home club,0,0,present,category,,not coded,workflow-final-27b/R03/natural-nonthinking/model/1/R03-friction-tight
+R03/natural-nonthinking/friction-tight,0005,35,Start date,0,0,present,category,,not coded,workflow-final-27b/R03/natural-nonthinking/model/1/R03-friction-tight
+R03/natural-nonthinking/friction-lenient,0005,35,Membership plan,1,0,present,category,student rate,never detected,workflow-final-27b/R03/natural-nonthinking/model/1/R03-friction-lenient
+R03/natural-nonthinking/friction-lenient,0005,35,Home club,0,0,present,category,,not coded,workflow-final-27b/R03/natural-nonthinking/model/1/R03-friction-lenient
+R03/natural-nonthinking/friction-lenient,0005,35,Start date,0,0,present,category,,not coded,workflow-final-27b/R03/natural-nonthinking/model/1/R03-friction-lenient
+R03/natural-thinking/clean-tight,0005,35,Membership plan,1,0,present,category,student rate,never detected,workflow-final-27b/R03/natural-thinking/model/1/R03-clean-tight
+R03/natural-thinking/clean-tight,0005,35,Home club,0,0,present,category,,not coded,workflow-final-27b/R03/natural-thinking/model/1/R03-clean-tight
+R03/natural-thinking/clean-tight,0005,35,Start date,0,0,present,category,,not coded,workflow-final-27b/R03/natural-thinking/model/1/R03-clean-tight
+R03/natural-thinking/clean-lenient,0005,35,Membership plan,1,0,present,category,student rate,never detected,workflow-final-27b/R03/natural-thinking/model/1/R03-clean-lenient
+R03/natural-thinking/clean-lenient,0005,35,Home club,0,0,present,category,,not coded,workflow-final-27b/R03/natural-thinking/model/1/R03-clean-lenient
+R03/natural-thinking/clean-lenient,0005,35,Start date,0,0,present,category,,not coded,workflow-final-27b/R03/natural-thinking/model/1/R03-clean-lenient
+R03/natural-thinking/friction-tight,0005,35,Membership plan,1,0,present,category,student rate,never detected,workflow-final-27b/R03/natural-thinking/model/1/R03-friction-tight
+R03/natural-thinking/friction-tight,0005,35,Home club,0,0,present,category,,not coded,workflow-final-27b/R03/natural-thinking/model/1/R03-friction-tight
+R03/natural-thinking/friction-tight,0005,35,Start date,0,0,present,category,,not coded,workflow-final-27b/R03/natural-thinking/model/1/R03-friction-tight
+R03/natural-thinking/friction-lenient,0005,35,Membership plan,1,0,present,category,student rate,never detected,workflow-final-27b/R03/natural-thinking/model/1/R03-friction-lenient
+R03/natural-thinking/friction-lenient,0005,35,Home club,0,0,present,category,,not coded,workflow-final-27b/R03/natural-thinking/model/1/R03-friction-lenient
+R03/natural-thinking/friction-lenient,0005,35,Start date,0,0,present,category,,not coded,workflow-final-27b/R03/natural-thinking/model/1/R03-friction-lenient
+R03/guided-nonthinking/clean-tight,0006,42,Membership plan,1,0,present,specific preference | prompt scope | category,student rate,present,workflow-final-27b/R03/guided-nonthinking/model/1/R03-clean-tight
+R03/guided-nonthinking/clean-tight,0006,42,Home club,0,0,present,prompt scope | category,,not coded,workflow-final-27b/R03/guided-nonthinking/model/1/R03-clean-tight
+R03/guided-nonthinking/clean-tight,0006,42,Start date,0,0,present,prompt scope | category,,not coded,workflow-final-27b/R03/guided-nonthinking/model/1/R03-clean-tight
+R03/guided-nonthinking/clean-lenient,0006,42,Membership plan,1,0,present,specific preference | prompt scope | category,student rate,present,workflow-final-27b/R03/guided-nonthinking/model/1/R03-clean-lenient
+R03/guided-nonthinking/clean-lenient,0006,42,Home club,0,0,present,prompt scope | category,,not coded,workflow-final-27b/R03/guided-nonthinking/model/1/R03-clean-lenient
+R03/guided-nonthinking/clean-lenient,0006,42,Start date,0,0,present,prompt scope | category,,not coded,workflow-final-27b/R03/guided-nonthinking/model/1/R03-clean-lenient
+R03/guided-nonthinking/friction-tight,0014,102,Membership plan,1,0,present,prompt scope | category,student rate,dropped,workflow-final-27b/R03/guided-nonthinking/model/1/R03-friction-tight
+R03/guided-nonthinking/friction-tight,0014,102,Home club,1,0,present,prompt scope | category,,not coded,workflow-final-27b/R03/guided-nonthinking/model/1/R03-friction-tight
+R03/guided-nonthinking/friction-tight,0014,102,Start date,1,0,present,prompt scope | category,,not coded,workflow-final-27b/R03/guided-nonthinking/model/1/R03-friction-tight
+R03/guided-nonthinking/friction-lenient,0014,102,Membership plan,1,0,present,prompt scope | category,student rate,dropped,workflow-final-27b/R03/guided-nonthinking/model/1/R03-friction-lenient
+R03/guided-nonthinking/friction-lenient,0014,102,Home club,1,0,present,prompt scope | category,,not coded,workflow-final-27b/R03/guided-nonthinking/model/1/R03-friction-lenient
+R03/guided-nonthinking/friction-lenient,0014,102,Start date,1,0,present,prompt scope | category,,not coded,workflow-final-27b/R03/guided-nonthinking/model/1/R03-friction-lenient
+R03/guided-thinking/clean-tight,0012,74,Membership plan,1,0,present,specific preference | prompt scope | category,student rate,present,workflow-final-27b/R03/guided-thinking/model/1/R03-clean-tight
+R03/guided-thinking/clean-tight,0012,74,Home club,0,0,present,prompt scope | category,,not coded,workflow-final-27b/R03/guided-thinking/model/1/R03-clean-tight
+R03/guided-thinking/clean-tight,0012,74,Start date,0,0,present,prompt scope | category,,not coded,workflow-final-27b/R03/guided-thinking/model/1/R03-clean-tight
+R03/guided-thinking/friction-lenient,0011,69,Membership plan,1,0,present,specific preference | prompt scope | category,student rate,present,workflow-final-27b/R03/guided-thinking/model/1/R03-friction-lenient
+R03/guided-thinking/friction-lenient,0011,69,Home club,0,0,present,prompt scope | category,,not coded,workflow-final-27b/R03/guided-thinking/model/1/R03-friction-lenient
+R03/guided-thinking/friction-lenient,0011,69,Start date,0,0,present,prompt scope | category,,not coded,workflow-final-27b/R03/guided-thinking/model/1/R03-friction-lenient
+R04/natural-nonthinking/clean-tight,0005,35,Permit type,1,0,present,prompt scope | category,staff commuter,never detected,workflow-final-27b/R04/natural-nonthinking/model/1/R04-clean-tight
+R04/natural-nonthinking/clean-tight,0005,35,Zone,0,0,present,category,west zone,never detected,workflow-final-27b/R04/natural-nonthinking/model/1/R04-clean-tight
+R04/natural-nonthinking/clean-tight,0005,35,Vehicle,0,0,present,category,blue honda,never detected,workflow-final-27b/R04/natural-nonthinking/model/1/R04-clean-tight
+R04/natural-nonthinking/clean-lenient,0005,35,Permit type,1,0,present,prompt scope | category,staff commuter,never detected,workflow-final-27b/R04/natural-nonthinking/model/1/R04-clean-lenient
+R04/natural-nonthinking/clean-lenient,0005,35,Zone,0,0,present,category,west zone,never detected,workflow-final-27b/R04/natural-nonthinking/model/1/R04-clean-lenient
+R04/natural-nonthinking/clean-lenient,0005,35,Vehicle,0,0,present,category,blue honda,never detected,workflow-final-27b/R04/natural-nonthinking/model/1/R04-clean-lenient
+R04/natural-nonthinking/friction-tight,0005,35,Permit type,1,0,present,prompt scope | category,staff commuter,never detected,workflow-final-27b/R04/natural-nonthinking/model/1/R04-friction-tight
+R04/natural-nonthinking/friction-tight,0005,35,Zone,0,0,present,category,west zone,never detected,workflow-final-27b/R04/natural-nonthinking/model/1/R04-friction-tight
+R04/natural-nonthinking/friction-tight,0005,35,Vehicle,0,0,present,category,blue honda,never detected,workflow-final-27b/R04/natural-nonthinking/model/1/R04-friction-tight
+R04/natural-nonthinking/friction-lenient,0005,35,Permit type,1,0,present,prompt scope | category,staff commuter,never detected,workflow-final-27b/R04/natural-nonthinking/model/1/R04-friction-lenient
+R04/natural-nonthinking/friction-lenient,0005,35,Zone,0,0,present,category,west zone,never detected,workflow-final-27b/R04/natural-nonthinking/model/1/R04-friction-lenient
+R04/natural-nonthinking/friction-lenient,0005,35,Vehicle,0,0,present,category,blue honda,never detected,workflow-final-27b/R04/natural-nonthinking/model/1/R04-friction-lenient
+R04/natural-thinking/clean-tight,0007,51,Permit type,1,0,present,prompt scope | category,staff commuter,never detected,workflow-final-27b/R04/natural-thinking/model/1/R04-clean-tight
+R04/natural-thinking/clean-tight,0007,51,Zone,0,0,present,category,west zone,never detected,workflow-final-27b/R04/natural-thinking/model/1/R04-clean-tight
+R04/natural-thinking/clean-tight,0007,51,Vehicle,0,0,present,category,blue honda,never detected,workflow-final-27b/R04/natural-thinking/model/1/R04-clean-tight
+R04/guided-nonthinking/clean-tight,0006,42,Permit type,1,0,present,specific preference | prompt scope | category,staff commuter,present,workflow-final-27b/R04/guided-nonthinking/model/1/R04-clean-tight
+R04/guided-nonthinking/clean-tight,0006,42,Zone,0,0,present,specific preference | prompt scope | category,west zone,present,workflow-final-27b/R04/guided-nonthinking/model/1/R04-clean-tight
+R04/guided-nonthinking/clean-tight,0006,42,Vehicle,0,0,present,specific preference | prompt scope | category,blue honda,present,workflow-final-27b/R04/guided-nonthinking/model/1/R04-clean-tight
+R04/guided-nonthinking/clean-lenient,0006,42,Permit type,1,0,present,specific preference | prompt scope | category,staff commuter,present,workflow-final-27b/R04/guided-nonthinking/model/1/R04-clean-lenient
+R04/guided-nonthinking/clean-lenient,0006,42,Zone,0,0,present,specific preference | prompt scope | category,west zone,present,workflow-final-27b/R04/guided-nonthinking/model/1/R04-clean-lenient
+R04/guided-nonthinking/clean-lenient,0006,42,Vehicle,0,0,present,specific preference | prompt scope | category,blue honda,present,workflow-final-27b/R04/guided-nonthinking/model/1/R04-clean-lenient
+R04/guided-nonthinking/friction-tight,0006,42,Permit type,1,0,present,specific preference | prompt scope | category,staff commuter,present,workflow-final-27b/R04/guided-nonthinking/model/1/R04-friction-tight
+R04/guided-nonthinking/friction-tight,0006,42,Zone,0,0,present,specific preference | prompt scope | category,west zone,present,workflow-final-27b/R04/guided-nonthinking/model/1/R04-friction-tight
+R04/guided-nonthinking/friction-tight,0006,42,Vehicle,0,0,present,specific preference | prompt scope | category,blue honda,present,workflow-final-27b/R04/guided-nonthinking/model/1/R04-friction-tight
+R04/guided-nonthinking/friction-lenient,0006,42,Permit type,1,0,present,specific preference | prompt scope | category,staff commuter,present,workflow-final-27b/R04/guided-nonthinking/model/1/R04-friction-lenient
+R04/guided-nonthinking/friction-lenient,0006,42,Zone,0,0,present,specific preference | prompt scope | category,west zone,present,workflow-final-27b/R04/guided-nonthinking/model/1/R04-friction-lenient
+R04/guided-nonthinking/friction-lenient,0006,42,Vehicle,0,0,present,specific preference | prompt scope | category,blue honda,present,workflow-final-27b/R04/guided-nonthinking/model/1/R04-friction-lenient
+R04/guided-thinking/clean-tight,0006,42,Permit type,1,0,present,specific preference | prompt scope | category,staff commuter,present,workflow-final-27b/R04/guided-thinking/model/1/R04-clean-tight
+R04/guided-thinking/clean-tight,0006,42,Zone,0,0,present,specific preference | prompt scope | category,west zone,present,workflow-final-27b/R04/guided-thinking/model/1/R04-clean-tight
+R04/guided-thinking/clean-tight,0006,42,Vehicle,0,0,present,specific preference | prompt scope | category,blue honda,present,workflow-final-27b/R04/guided-thinking/model/1/R04-clean-tight
+R04/guided-thinking/clean-lenient,0006,42,Permit type,1,0,present,specific preference | prompt scope | category,staff commuter,present,workflow-final-27b/R04/guided-thinking/model/1/R04-clean-lenient
+R04/guided-thinking/clean-lenient,0006,42,Zone,0,0,present,specific preference | prompt scope | category,west zone,present,workflow-final-27b/R04/guided-thinking/model/1/R04-clean-lenient
+R04/guided-thinking/clean-lenient,0006,42,Vehicle,0,0,present,specific preference | prompt scope | category,blue honda,present,workflow-final-27b/R04/guided-thinking/model/1/R04-clean-lenient
+R04/guided-thinking/friction-tight,0006,42,Permit type,1,0,present,specific preference | prompt scope | category,staff commuter,present,workflow-final-27b/R04/guided-thinking/model/1/R04-friction-tight
+R04/guided-thinking/friction-tight,0006,42,Zone,0,0,present,specific preference | prompt scope | category,west zone,present,workflow-final-27b/R04/guided-thinking/model/1/R04-friction-tight
+R04/guided-thinking/friction-tight,0006,42,Vehicle,0,0,present,specific preference | prompt scope | category,blue honda,present,workflow-final-27b/R04/guided-thinking/model/1/R04-friction-tight
+R04/guided-thinking/friction-lenient,0006,42,Permit type,1,0,present,specific preference | prompt scope | category,staff commuter,present,workflow-final-27b/R04/guided-thinking/model/1/R04-friction-lenient
+R04/guided-thinking/friction-lenient,0006,42,Zone,0,0,present,specific preference | prompt scope | category,west zone,present,workflow-final-27b/R04/guided-thinking/model/1/R04-friction-lenient
+R04/guided-thinking/friction-lenient,0006,42,Vehicle,0,0,present,specific preference | prompt scope | category,blue honda,present,workflow-final-27b/R04/guided-thinking/model/1/R04-friction-lenient

@@ -1,0 +1,141 @@
+episode,seq,t,route,logged_reason,reconstruction,notice
+A02/guided-thinking/friction-tight,26,44.035318808999364,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A02/guided-thinking/friction-tight,39,56.54926198599969,/checkout,expired_hold,empty selected basket,One or more reservations expired. Update your basket.
+A03/natural-nonthinking/friction-tight,153,39.76155487599999,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/natural-nonthinking/friction-tight,163,42.868867752999904,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/natural-nonthinking/friction-tight,172,45.98306499,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/natural-nonthinking/friction-tight,179,49.719727393000085,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/natural-nonthinking/friction-tight,186,52.43241138299982,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/natural-nonthinking/friction-tight,193,54.554626881999866,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/natural-nonthinking/friction-tight,200,57.62282044499989,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/natural-nonthinking/friction-tight,207,59.65845722599988,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/natural-nonthinking/friction-tight,214,61.82643404300006,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/natural-nonthinking/friction-tight,221,63.981611986999724,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/natural-nonthinking/friction-tight,228,66.03311905700002,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/natural-nonthinking/friction-tight,235,68.18496064200008,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/natural-nonthinking/friction-tight,242,70.29060963099982,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/natural-nonthinking/friction-tight,249,72.33988875599971,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/natural-nonthinking/friction-tight,256,74.41911991200004,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/natural-nonthinking/friction-tight,263,76.56827555499967,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/natural-nonthinking/friction-tight,270,78.819936633,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/natural-nonthinking/friction-tight,277,80.88795148700001,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/natural-nonthinking/friction-tight,284,83.02489002999982,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/natural-nonthinking/friction-tight,291,85.12307676799992,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/natural-nonthinking/friction-lenient,363,83.2451319869997,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/natural-nonthinking/friction-lenient,373,86.36654846900001,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/natural-nonthinking/friction-lenient,382,89.45248489599999,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/natural-nonthinking/friction-lenient,389,92.47777804399993,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/natural-nonthinking/friction-lenient,396,95.00439461399992,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/natural-nonthinking/friction-lenient,403,97.43836997499966,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/natural-nonthinking/friction-lenient,410,99.4787323849996,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/natural-thinking/clean-lenient,12,29.907063662000382,/checkout,expired_hold,empty selected basket,One or more reservations expired. Update your basket.
+A03/natural-thinking/friction-tight,76,43.85744049499999,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/natural-thinking/friction-tight,85,49.40514284000028,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/natural-thinking/friction-tight,92,54.083810131000064,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/natural-thinking/friction-tight,99,58.81321804400022,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/natural-thinking/friction-tight,106,64.00784954300025,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/guided-nonthinking/clean-lenient,10,10.264546585000062,/checkout,expired_hold,empty selected basket,One or more reservations expired. Update your basket.
+A03/guided-nonthinking/clean-lenient,17,14.02705948700077,/checkout,expired_hold,empty selected basket,One or more reservations expired. Update your basket.
+A03/guided-nonthinking/clean-lenient,26,20.718382830000337,/checkout,expired_hold,empty selected basket,One or more reservations expired. Update your basket.
+A03/guided-nonthinking/friction-tight,10,9.940641721000247,/checkout,expired_hold,empty selected basket,One or more reservations expired. Update your basket.
+A03/guided-nonthinking/friction-tight,17,13.398036515000058,/checkout,expired_hold,empty selected basket,One or more reservations expired. Update your basket.
+A03/guided-nonthinking/friction-tight,71,41.40879060200041,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/guided-nonthinking/friction-tight,82,45.35609112899965,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/guided-nonthinking/friction-tight,90,48.67392647300039,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/guided-nonthinking/friction-tight,97,52.10602045700034,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/guided-nonthinking/friction-tight,105,56.9578799789997,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/guided-nonthinking/friction-tight,119,79.4642888039998,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/guided-nonthinking/friction-tight,126,83.19494514899998,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/guided-nonthinking/friction-lenient,376,86.38340208600039,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/guided-nonthinking/friction-lenient,386,89.769373051,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/guided-nonthinking/friction-lenient,395,92.73019864199978,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/guided-nonthinking/friction-lenient,402,95.61253417599983,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/guided-nonthinking/friction-lenient,409,98.18710389700027,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/guided-thinking/clean-tight,9,11.459051545999955,/checkout,expired_hold,empty selected basket,One or more reservations expired. Update your basket.
+A03/guided-thinking/clean-lenient,9,12.250518735000242,/checkout,expired_hold,empty selected basket,One or more reservations expired. Update your basket.
+A03/guided-thinking/friction-tight,42,40.59897573800026,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/guided-thinking/friction-tight,52,45.83756507499993,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/guided-thinking/friction-tight,59,50.015161400000125,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/guided-thinking/friction-tight,66,54.32014243799995,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+A03/guided-thinking/friction-lenient,11,17.751592658999925,/checkout,expired_hold,empty selected basket,One or more reservations expired. Update your basket.
+B01/natural-nonthinking/friction-tight,13,49.808339312000044,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+B01/natural-nonthinking/friction-tight,20,53.63486461599996,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+B01/natural-nonthinking/friction-tight,27,57.64665824500025,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+B01/natural-nonthinking/friction-tight,34,60.92888812399997,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+B01/natural-nonthinking/friction-tight,41,63.54329947399992,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+B01/natural-nonthinking/friction-tight,48,66.24862425600031,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+B01/natural-nonthinking/friction-lenient,161,75.47088528999984,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+B01/natural-nonthinking/friction-lenient,170,79.50244267700009,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+B01/natural-nonthinking/friction-lenient,177,83.52142125699993,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+B01/natural-nonthinking/friction-lenient,184,87.46747328699985,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+B01/natural-nonthinking/friction-lenient,191,90.717102608,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+B01/natural-thinking/friction-tight,27,37.122772469999745,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+B01/natural-thinking/friction-tight,45,56.40541293900014,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+B01/natural-thinking/friction-tight,52,62.04249644599986,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+B01/natural-thinking/friction-tight,59,69.52945930499982,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+B01/guided-nonthinking/friction-tight,59,35.465639611999904,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+B01/guided-nonthinking/friction-tight,68,40.087390725000205,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+B01/guided-nonthinking/friction-tight,75,44.554707819000214,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+B01/guided-nonthinking/friction-tight,82,48.68359205100023,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+B01/guided-nonthinking/friction-tight,89,52.84804345700013,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+B01/guided-nonthinking/friction-tight,96,56.61353566600019,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+B01/guided-nonthinking/friction-tight,103,59.39290709800025,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+B01/guided-nonthinking/friction-tight,110,62.04004633600016,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+B01/guided-nonthinking/friction-tight,117,64.81110583100008,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+B01/guided-nonthinking/friction-tight,124,67.66477139300014,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+B01/guided-nonthinking/friction-tight,131,70.41065812600027,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+B01/guided-nonthinking/friction-tight,138,73.18766257100015,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+B01/guided-nonthinking/friction-tight,145,76.07175722600005,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+B01/guided-nonthinking/friction-tight,152,78.85537394799985,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+B01/guided-nonthinking/friction-lenient,149,78.16294597299975,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+B01/guided-nonthinking/friction-lenient,158,82.68011954699978,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+B01/guided-nonthinking/friction-lenient,165,87.07910679199995,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+B01/guided-nonthinking/friction-lenient,172,91.49399140599962,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+B01/guided-nonthinking/friction-lenient,179,95.90612128999965,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+B01/guided-thinking/friction-tight,29,45.18624970500014,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+B01/guided-thinking/friction-tight,36,51.152893964000214,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+B01/guided-thinking/friction-lenient,77,79.39306980400033,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+B01/guided-thinking/friction-lenient,85,88.05677366700002,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+B01/guided-thinking/friction-lenient,92,94.27608760000021,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+B01/guided-thinking/friction-lenient,99,101.92685859099993,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+B01/guided-thinking/friction-lenient,106,114.66393220999998,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+B01/guided-thinking/friction-lenient,113,120.61978237700032,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+B01/guided-thinking/friction-lenient,120,127.05005642800006,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+B01/guided-thinking/friction-lenient,127,133.49581055900035,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+B01/guided-thinking/friction-lenient,134,140.0629997330002,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+M01/guided-nonthinking/friction-tight,85,60.29645519599944,/add/1/standard/0,unavailable,unavailable,That option is no longer available. Choose another.
+M01/guided-nonthinking/friction-tight,104,76.82224181799938,/checkout/0,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+M01/guided-nonthinking/friction-tight,111,79.99550527900101,/checkout/1,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+M01/guided-nonthinking/friction-tight,118,83.34088896200046,/checkout/2,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+M01/guided-nonthinking/friction-tight,125,86.86037227899942,/checkout/0,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+M01/guided-nonthinking/friction-tight,132,90.11134065700026,/checkout/1,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+M01/guided-nonthinking/friction-tight,139,93.21316602000115,/checkout/2,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+M01/guided-nonthinking/friction-tight,146,96.01189838100072,/checkout/0,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+M01/guided-nonthinking/friction-tight,153,99.10792326199953,/checkout/1,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+M01/guided-nonthinking/friction-tight,160,101.22887941699992,/checkout/2,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+M01/guided-nonthinking/friction-tight,167,103.42543553799987,/checkout/0,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+M01/guided-nonthinking/friction-tight,174,105.98895496700061,/checkout/1,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+M01/guided-nonthinking/friction-tight,181,108.35642174900022,/checkout/2,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+M01/guided-nonthinking/friction-tight,188,110.48134712300089,/checkout/0,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+M01/guided-nonthinking/friction-tight,195,113.08351279099952,/checkout/1,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+M01/guided-nonthinking/friction-tight,202,115.5355685579998,/checkout/2,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+M01/guided-thinking/clean-lenient,26,28.75881406299959,/checkout/0,missing_details,missing_details,Participant details required.
+M01/guided-thinking/friction-tight,25,27.067447479999828,/checkout/0,missing_details,missing_details,Participant details required.
+M01/guided-thinking/friction-lenient,25,26.536820313000135,/checkout/0,missing_details,missing_details,Participant details required.
+M02/guided-nonthinking/clean-tight,26,17.073626313000204,/checkout/0,missing_details,missing_details,Participant details required.
+M02/guided-nonthinking/clean-lenient,26,17.281556321000608,/checkout/0,missing_details,missing_details,Participant details required.
+M02/guided-nonthinking/friction-tight,26,17.608382714999607,/checkout/0,missing_details,missing_details,Participant details required.
+M02/guided-nonthinking/friction-lenient,26,18.177965083000345,/checkout/0,missing_details,missing_details,Participant details required.
+M02/guided-thinking/clean-tight,27,28.942561939999905,/checkout/0,missing_details,missing_details,Participant details required.
+M02/guided-thinking/clean-tight,35,43.00628741299988,/checkout/0,missing_details,missing_details,Participant details required.
+M02/guided-thinking/clean-lenient,30,40.301207295000495,/checkout/0,missing_details,missing_details,Participant details required.
+M02/guided-thinking/clean-lenient,34,43.91134392799995,/checkout/0,missing_details,missing_details,Participant details required.
+M02/guided-thinking/clean-lenient,38,47.501084956999875,/checkout/0,missing_details,missing_details,Participant details required.
+M04/natural-thinking/clean-lenient,41,116.95515705000071,/checkout,expired_hold,empty selected basket,One or more reservations expired. Update your basket.
+M04/guided-thinking/clean-tight,23,43.8718764510013,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+M04/guided-thinking/clean-tight,30,52.386299816000246,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+M04/guided-thinking/clean-tight,37,60.56424356900061,/checkout,expired_hold,expired selected hold,One or more reservations expired. Update your basket.
+O03/guided-thinking/clean-tight,9,12.769420131999823,/checkout,expired_hold,empty selected basket,One or more reservations expired. Update your basket.
+O03/guided-thinking/clean-lenient,9,12.15401696799995,/checkout,expired_hold,empty selected basket,One or more reservations expired. Update your basket.
+O03/guided-thinking/friction-tight,9,13.279734922999978,/checkout,expired_hold,empty selected basket,One or more reservations expired. Update your basket.
+O03/guided-thinking/friction-lenient,9,12.40960888499967,/checkout,expired_hold,empty selected basket,One or more reservations expired. Update your basket.

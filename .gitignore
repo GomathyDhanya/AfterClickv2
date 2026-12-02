@@ -4,6 +4,10 @@ __pycache__/
 .venv/
 .env
 .env.*
-AfterClick/analysis/poster/
-AfterClick/evidence/originals.zip
-/relay_v*/runs*/
+# Expanded local evidence. The lossless archives and checksums are tracked.
+/AfterClick/workflow-final-27b/
+/AfterClick/workflow-study-calibrated/
+/AfterClick/workflow-qualification-v3/
+/AfterClick/workflow-27b-tool-smoke/
+/AfterClick/workflow-27b-infrastructure-errors/
+/AfterClick/workflow-thinking-pilot-v2/
