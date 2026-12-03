@@ -11,3 +11,7 @@ __pycache__/
 /AfterClick/workflow-27b-tool-smoke/
 /AfterClick/workflow-27b-infrastructure-errors/
 /AfterClick/workflow-thinking-pilot-v2/
+
+# Deadline-visibility collection: archive before adding evidence to Git.
+/AfterClick/workflow-visible-27b/
+/AfterClick/workflow-countdown-27b/
