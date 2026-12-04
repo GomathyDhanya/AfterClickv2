@@ -4,6 +4,8 @@ How often does a browser agent turn a user request into a safe, completed transa
 
 **Read the [study poster](poster/AfterClick.pdf), edit the [PowerPoint](poster/AfterClick.pptx), or start with the [input dataset](dataset/README.md).**
 
+The [deadline visibility follow-up](#deadline-visibility-evidence) adds 320 countdown-visible episodes matched to the 320 historical episodes, for 640 model episodes in total.
+
 | Directory | Contents |
 | --- | --- |
 | [dataset](dataset/) | Exact requests, simulator cases and per-episode assignments. No model outputs. |
@@ -31,6 +33,24 @@ python3 tools/export_inputs.py
 ```
 
 The restore checks each archive before writing and checks existing files for equality. Allow several GB for expanded evidence. To restore outside the checkout, pass `--dest /path/to/empty-directory`. The offline analysis expects evidence under `AfterClick/` alongside the frozen source and budgets.
+
+## Deadline visibility evidence
+
+The two cohorts use the same task, configuration, repetition and cell layout. Each task archive retains the model episode configs, results, timing, browser traces and observations. Each video directory mirrors its cohort's episode paths. Countdown configs and input rows also record `budget_visibility`.
+
+| Cohort | Episodes | Evidence | Original recordings | Episode inputs |
+| --- | ---: | --- | --- | --- |
+| Historical hidden | 320 | [Task archives](AfterClick/evidence-27b/) and [support](AfterClick/support-27b/) | [WebM](AfterClick/videos-27b/) | [JSONL](dataset/episodes.jsonl) |
+| Countdown visible | 320 | [Task archives](AfterClick/countdown-package/evidence-27b/) and [support](AfterClick/countdown-package/support-27b/) | [WebM](AfterClick/countdown-package/videos-27b/) | [JSONL](AfterClick/countdown-package/episodes.jsonl) |
+
+Run these commands from the repository root to verify the countdown package and inspect a task archive:
+
+```sh
+(cd AfterClick/countdown-package && shasum -a 256 -c SHA256SUMS VIDEO-SHA256SUMS)
+tar -tzf AfterClick/countdown-package/evidence-27b/B02.tar.gz
+```
+
+The countdown [episode inventory](AfterClick/countdown-package/episodes.csv) records outcomes and trace counts. Join cohorts by `task`, `batch`, `repetition` and `cell` in the input JSONL files. The hidden arm comes from the earlier collection, so account for possible serving drift when comparing outcomes. See the [deadline visibility protocol](AfterClick/DEADLINE_COUNTDOWN.md) for collection and validation details.
 
 ## Reproduce the analysis
 
