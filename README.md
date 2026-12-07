@@ -1,10 +1,10 @@
-# AfterClick · 27B browser-agent study
+# AfterClick · V1 27B browser-agent baseline (640 episodes)
 
 How often does a browser agent turn a user request into a safe, completed transaction? Qwen3.5-27B operated Northstar across 20 multistage tasks. Each task had 16 combinations of request guidance, reasoning mode, browser friction and deadline, with one run per combination. The backend recorded safe completion in 4 of 320 runs. One interrupted infrastructure attempt is archived separately.
 
 **Read the [study poster](poster/AfterClick.pdf), edit the [PowerPoint](poster/AfterClick.pptx), or start with the [input dataset](dataset/README.md).**
 
-The [deadline visibility follow-up](#deadline-visibility-evidence) adds 320 countdown-visible episodes matched to the 320 historical episodes, for 640 model episodes in total.
+**V1 baseline:** the [deadline visibility follow-up](#deadline-visibility-evidence) adds 320 countdown-visible episodes matched to the 320 historical hidden episodes (640 archived model episodes in total). The two historical cohorts were collected separately; use a fresh paired run for a controlled comparison if the serving stack has changed.
 
 | Directory | Contents |
 | --- | --- |
@@ -51,6 +51,36 @@ tar -tzf AfterClick/countdown-package/evidence-27b/B02.tar.gz
 ```
 
 The countdown [episode inventory](AfterClick/countdown-package/episodes.csv) records outcomes and trace counts. Join cohorts by `task`, `batch`, `repetition` and `cell` in the input JSONL files. The hidden arm comes from the earlier collection, so account for possible serving drift when comparing outcomes. See the [deadline visibility protocol](AfterClick/DEADLINE_COUNTDOWN.md) for collection and validation details.
+
+## Run the full V1 baseline (640 model episodes)
+
+Use the canonical launcher from the repository root after installing the frozen runner dependencies and Chromium. This runs 20 tasks × 2 prompt styles × 2 reasoning modes × 2 browser conditions × 2 deadline pressures × 2 visibility conditions. Within each task/configuration batch, the eight cells (including both visibility arms) are randomized together with the original per-task seed. No memory or adapters are used.
+
+```sh
+cd AfterClick
+python -m pip install -r requirements.txt
+python -m playwright install chromium
+
+# Inspect all 640 planned cells without model calls or a GPU.
+PLAN_ONLY=1 bash run-baseline-640-27b.sh
+
+# Set your deployed model URL and model alias (same actual checkpoint,
+# revision, precision and serving configuration as all comparison arms).
+export RELAY_ENDPOINT='https://YOUR-ENDPOINT/v1/chat/completions'
+export RELAY_MODEL='Qwen27AfterClick'
+
+# Optional pilot: eight matched runs.
+bash run-baseline-640-27b.sh B01 guided-thinking
+
+# Full 640-cell baseline. Same root resumes already complete valid cells.
+bash run-baseline-640-27b.sh
+```
+
+Set `AFTERCLICK_BASELINE_ROOT` to a fresh output path for a new collection (default `workflow-baseline-v1-640`). If the restored calibrated qualification directory exists, the launcher reuses it after validation; otherwise scripted qualification runs before each batch. Override its path with `AFTERCLICK_QUALIFICATION_ROOT`. Keep raw outputs separate from the immutable archived evidence. On infrastructure failure inspect the preserved attempt before retrying; the runner refuses mismatched manifests or partial episodes.
+
+The historical README identifies Qwen3.5-27B; the observed endpoint alias alone does not establish the precise model checkpoint. Verify the actual serving revision and precision for a new V1–V4 comparison. The archived 640 episodes are an observational baseline, not a newly randomized paired collection. The new launcher supports a fresh randomized paired baseline without modifying or recapturing those archived results.
+
+The older `run-27b.sh`, `run-visible-27b.sh` and `run-countdown-27b.sh` remain for historical reproduction. Current offline analysis scripts still target the original 320 hidden episodes; use both archived episode manifests/inventories for the 640-cohort analysis.
 
 ## Reproduce the analysis
 
