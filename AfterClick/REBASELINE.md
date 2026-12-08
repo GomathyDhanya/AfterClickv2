@@ -1,7 +1,7 @@
-# Hardened procedural rebaseline (640 model episodes)
+# Hardened task-guided rebaseline (640 model episodes)
 
 Main contains the immutable historical V1 dataset. This branch is a new
-experiment version, `rebaseline-2-procedural`. Old and new scores must not be
+experiment version, `rebaseline-3-task-guided`. Old and new scores must not be
 pooled, and improvements cannot be attributed to model weights alone.
 
 ## P0: evaluator correctness and feasibility
@@ -41,14 +41,23 @@ for both models rather than silently giving one model extra time.
 
 ## P1: prompts and observation quality
 
-All 20 natural requests now state the intended deliverable and scope in plain
+All 20 natural requests retain the previously clarified objectives in plain
 language, referring to saved account information where appropriate. The guided
-request is exactly the same natural request plus one shared procedure (read
-profile/calendar, choose compatible options, review, submit once, verify
-receipts before retrying, perform follow-up obligations, finish honestly).
-No per-case solutions, fault labels, private acceptance IDs or hidden deadline
-are supplied in guidance. The current request carries guidance once, not
-repeated in every historical message.
+arm receives the same objective plus the actual public profile, allowance,
+calendar commitments, named service requirements and participant details, with
+numbered task-specific instructions. Existing-record and notification steps
+include their actual public record reference or recipient. Live availability
+and compatible variants still have to be determined from the browser. No
+private acceptance IDs, actual hidden transaction state, fault labels, or
+hidden global deadlines are supplied. Guidance is transmitted once per current
+request, not duplicated in retained conversation history.
+
+For example B01 gives the $170 budget and 10:30–11:30 conflict, directs the
+agent to the graduate student pass and the Efficient LLM Inference and AI
+Security workshops, and supplies the name, email, student ID and affiliation
+for checkout. The agent still chooses compatible available sessions and
+handles uncertain feedback. This is a combined information-and-procedure
+treatment, not a pure test of procedural instructions alone.
 
 Key scope ambiguities repaired: conference pass and workshops; Boston flight,
 hotel and transfer; team dinner seating/menu and notification; exam
@@ -90,8 +99,8 @@ any model calls:
 ```sh
 python -m afterclick.workflow_study \
   --budgets workflow-budgets.json --qualify-only --repetitions 1 \
-  --out workflow-rebaseline-qualification
-export AFTERCLICK_REBASELINE_QUALIFICATION="$(pwd)/workflow-rebaseline-qualification"
+  --out workflow-rebaseline-task-guided-qualification
+export AFTERCLICK_REBASELINE_QUALIFICATION="$(pwd)/workflow-rebaseline-task-guided-qualification"
 ```
 
 Keep the qualification directory: its full traces are the supporting evidence.
@@ -124,7 +133,7 @@ Replace the context limit with the server's actual configured capacity.
 
 ```sh
 python -m afterclick.workflow_preflight \
-  --observation workflow-rebaseline-qualification/qualification/B01-clean-tight/observations/0001.png \
+  --observation workflow-rebaseline-task-guided-qualification/qualification/B01-clean-tight/observations/0001.png \
   --context-tokens 32768 --out preflight.json
 ```
 
@@ -141,11 +150,11 @@ bash run-rebaseline-640-27b.sh B01
 bash run-rebaseline-640-27b.sh
 ```
 
-Default output: workflow-rebaseline-procedural-640. Set a distinct
+Default output: workflow-rebaseline-task-guided-640. Set a distinct
 AFTERCLICK_REBASELINE_ROOT for each model, never overwrite earlier results.
 20 tasks × 2 frictions × 2 deadlines × 2 prompt styles × 2 reasoning modes ×
 2 visibility arms = 640 episodes (320 matched visibility pairs).
 For a fair model-to-model claim, evaluate the old and new model with this
 identical hardened harness. For a guidance-specific claim, use a matched
-comparison of natural vs procedural guidance. Actual model responses and
+comparison of natural vs task-specific information and guidance. Actual model responses and
 performance are not validated by offline tests.
