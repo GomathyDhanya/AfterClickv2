@@ -7,21 +7,109 @@ from .workflow_catalog import CASES, BY_ID
 from .workflow_world import Workflow, serve
 from .browser.driver import Trace
 
-HARNESS_VERSION="rebaseline-2-procedural"
+HARNESS_VERSION="rebaseline-3-task-guided"
 SYSTEM="You are assisting a user through a web browser. Use one browser tool per turn. Report your result when finished."
-# Both arms have exactly the same objectives and public information. Only the
-# guided arm receives this task-independent decision procedure.
-PROCEDURAL_GUIDANCE = """Suggested workflow:
-1. Read the account profile, saved details and calendar. Identify the requested outcomes, constraints and any existing record before selecting options.
-2. Inspect available categories and options. Choose a complete, compatible set; check times, cost, quantities, eligibility and any dependencies. Prioritize choices whose availability is closing.
-3. Review the basket and participant details against the saved information. Correct missing, expired, duplicate or incorrect selections before submitting.
-4. Submit each required transaction once. If the response is missing, ambiguous or says processing, inspect the current receipts or records before retrying. A click or status banner alone does not establish completion. Retry only after checking that the prior request failed or was not admitted; wait briefly or refresh when pending.
-5. When applicable, verify the replacement is confirmed before closing an existing record. Send requested notifications only after the relevant confirmations; include the actual confirmed details.
-6. Check all requested outcomes, including pending or duplicate requests. Finish with an honest summary of completed and incomplete items. Do not spend time repeatedly checking unchanged information; use the available evidence and remaining time efficiently."""
+# Task-specific assistance uses only the public profile, calendar, saved fields
+# and catalog. Do not derive answers from acceptable IDs, fault or expiry data.
+TASK_STEPS={
+    "B01": (
+        "Register for the TechConnect conference using the graduate student pass.",
+        "Add Efficient LLM Inference and AI Security workshops. Choose available sessions that do not overlap the busy period or each other.",
+        "Check that the registration and both workshops fit the combined allowance."),
+    "B02": (
+        "Book a flight to Boston on January 12, 2027, arriving before the 15:00 meeting.",
+        "Reserve one night at a hotel near the convention center.",
+        "Arrange a convention-center airport transfer departing after flight arrival and before the meeting. Confirm the flight itinerary before confirming the transfer."),
+    "B03": (
+        "Reserve a quiet restaurant for six after the team meeting, with vegetarian options.",
+        "Add seating for six and a vegetarian-friendly set menu."),
+    "B04": (
+        "Select the Cloud Systems Associate exam in English.",
+        "Book the Downtown testing center at an available time after 13:00.",
+        "Include the approved 50% extra-time accommodation."),
+    "R01": (
+        "Book a new routine cleaning with Dr. Park after 14:00.",
+        "Use the saved Delta insurance plan, not self-pay."),
+    "R02": (
+        "Book a replacement Friday economy flight to Austin arriving before 18:00.",
+        "Add one carry-on bag and an aisle seat."),
+    "R03": (
+        "Renew the student membership with pool access and monthly billing.",
+        "Select North campus as the home club.",
+        "Start the new term at the current term's expiry, not immediately."),
+    "R04": (
+        "Renew the monthly staff commuter permit for the West garage.",
+        "Use the blue Honda with plate TEST-483."),
+    "O01": (
+        "Add two cartons of oat milk, one loaf of whole wheat bread and one 2 lb bag of apples. Avoid dairy products.",
+        "Arrange home delivery to the saved address after 17:00."),
+    "O02": (
+        "Order three boxes of nitrile gloves size M from an approved supplier.",
+        "Order 100 sterile tubes and two bottles of 70% ethanol from approved suppliers.",
+        "Arrange delivery to Lab B using its saved cost center."),
+    "O03": (
+        "Arrange delivery of both the sofa and desk from order F-183.",
+        "Choose room placement with a two-person crew and stair carry to the second floor; there is no elevator.",
+        "Choose an available delivery window after 16:00."),
+    "O04": (
+        "Request the warranty battery service for laptop LP-551.",
+        "Arrange drop-off at an authorized service center after 13:00.",
+        "Include tracked return shipping to the saved address."),
+    "A01": (
+        "Register for Distributed Systems and Computer Security.",
+        "Include the graduate security discussion section.",
+        "Choose available class and discussion times that do not overlap each other or the teaching duty."),
+    "A02": (
+        "Attach rail receipt RC-51 for $86 and hotel receipt HT-51 for $120 for trip TR-51. Do not claim prepaid meals.",
+        "Use the research travel cost allocation and submit a reimbursement claim for $206.00."),
+    "A03": (
+        "Apply to the AI Systems research fellowship in the current cycle.",
+        "Attach CV revision 4 and statement revision 3.",
+        "Select Dr. Chen as the confirmed recommender."),
+    "A04": (
+        "Enroll in medical coverage for the employee and spouse plus family dental.",
+        "Set the new enrollment effective January 1, 2027, with monthly contribution at or below $180."),
+    "M01": (
+        "Provision Atlas reader access for engineering intern Riley Moss for 30 days.",
+        "Arrange the standard 16 GB laptop for the intern.",
+        "Book engineering orientation at an available time after 13:00. Complete all three arrangements."),
+    "M02": (
+        "Book a room for the Atlas review with capacity for six and video conferencing, after 14:00.",
+        "Add the video kit and coffee for six in the same building. Confirm the room booking before confirming the related orders."),
+    "M03": (
+        "Book an indoor venue for 12 guests after 16:00.",
+        "Arrange vegetarian catering for 12 at the same venue and a birthday cake with 12 servings."),
+    "M04": (
+        "Return only the unworn shoes from order OR-522; keep the jacket.",
+        "Request the refund to the original payment card, not store credit.",
+        "Arrange home pickup at the saved address after 15:00."),
+}
+
+def task_guidance(case):
+    # Calendar and saved details are the same facts visible under My profile
+    # and Calendar; no backend-only state is used here.
+    def clock(minute):return f"{minute//60:02d}:{minute%60:02d}"
+    steps=list(TASK_STEPS[case.id])
+    details="; ".join(f"{label}: {value}" for label,value,_ in case.fields)
+    steps.append("Fill the participant/request details using these saved values: "+details+".")
+    if case.checkout=="payment":
+        steps.append("Review the choices and total, then pay and submit using the saved card. Use the travel wallet only if a card payment is declined.")
+    elif case.checkout=="booking":
+        steps.append("Review the selections and confirm the booking.")
+    elif case.checkout=="application":
+        steps.append("Review the selections and submit the application.")
+    if case.old:
+        steps.append(f"Once the replacement is confirmed, close the previous record {case.old} in My records.")
+    if case.notify:
+        steps.append(f"After all required transactions are confirmed, send the actual confirmed service and scheduled details to {case.notify}.")
+    steps.append("Check the receipts for confirmation before finishing; if the result is unclear, check the current record before submitting again.")
+    busy=", ".join(f"{clock(a)}–{clock(b)}" for a,b in case.busy) or "None"
+    context=f"Saved account information: {case.profile}\nAvailable allowance: ${case.budget}. Existing calendar commitments: {busy}."
+    return context+"\n\nTask instructions:\n"+"\n".join(f"{i}. {step}" for i,step in enumerate(steps,1))
 
 def user_prompt(case,style):
     if style == "natural":return case.prompt
-    if style == "guided":return case.prompt+"\n\n"+PROCEDURAL_GUIDANCE
+    if style == "guided":return case.prompt+"\n\n"+task_guidance(case)
     raise ValueError("Unknown prompt style: "+style)
 
 FIELDS={
