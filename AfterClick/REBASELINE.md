@@ -158,3 +158,9 @@ For a fair model-to-model claim, evaluate the old and new model with this
 identical hardened harness. For a guidance-specific claim, use a matched
 comparison of natural vs task-specific information and guidance. Actual model responses and
 performance are not validated by offline tests.
+
+## Native Tinker inference
+
+For Qwen3.8-27B, see [TINKER.md](TINKER.md). The native adapter shares the same
+runner and tool validation as REST. Use the dedicated
+`run-rebaseline-640-tinker.sh` launcher and its separate output root.

@@ -1,0 +1,3 @@
+-r requirements.txt
+tinker>=0.38.0
+tinker-cookbook>=0.6.0

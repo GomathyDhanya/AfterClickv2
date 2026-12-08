@@ -23,7 +23,9 @@ extra=()
 if [[ "${PLAN_ONLY:-0}" == 1 ]]; then
   extra+=(--plan)
 else
-  : "${RELAY_ENDPOINT:?Set RELAY_ENDPOINT to the model chat completions URL}"
+  if [[ "${RELAY_BACKEND:-rest}" != tinker ]]; then
+    : "${RELAY_ENDPOINT:?Set RELAY_ENDPOINT to the model chat completions URL}"
+  fi
   : "${RELAY_MODEL:?Set RELAY_MODEL to the deployed model name}"
   if [[ -n "${AFTERCLICK_REBASELINE_QUALIFICATION:-}" ]]; then
     extra+=(--reuse-qualification "$AFTERCLICK_REBASELINE_QUALIFICATION")

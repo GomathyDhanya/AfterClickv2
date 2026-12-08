@@ -6,6 +6,7 @@ from playwright.sync_api import sync_playwright
 from .workflow_catalog import CASES, BY_ID
 from .workflow_world import Workflow, serve
 from .browser.driver import Trace
+from . import tinker_backend
 
 HARNESS_VERSION="rebaseline-3-task-guided"
 SYSTEM="You are assisting a user through a web browser. Use one browser tool per turn. Report your result when finished."
@@ -128,7 +129,7 @@ def save(p,x):
     tmp=p.with_suffix(".tmp");tmp.write_text(json.dumps(x,indent=2));tmp.replace(p)
 def fingerprint():
     p=Path(__file__).parent
-    return hashlib.sha256(b"".join(x.read_bytes() for x in [p/"workflow_catalog.py",p/"workflow_world.py",p/"workflow_calibrate.py",Path(__file__),p/"browser/driver.py"])).hexdigest()
+    return hashlib.sha256(b"".join(x.read_bytes() for x in [p/"workflow_catalog.py",p/"workflow_world.py",p/"workflow_calibrate.py",Path(__file__),p/"browser/driver.py",p/"tinker_backend.py"])).hexdigest()
 
 class HardTrace(Trace):
     def action(self,a,obs):
@@ -202,6 +203,7 @@ def parse_reasoning_options(value):
     return options
 
 def reasoning_options(args):
+    if getattr(args,"backend","rest")=="tinker":return tinker_backend.reasoning_profile(args.thinking)
     custom=getattr(args,"thinking_options" if args.thinking else "nonthinking_options",None)
     if custom is not None:return custom
     if args.thinking:return {"reasoning":{"enabled":True}}
@@ -244,12 +246,15 @@ def model(tr,case,args,world):
         content=[{"type":"text","text":visible_prompt},{"type":"image_url","image_url":{"url":"data:image/png;base64,"+base64.b64encode(shot).decode()}}]
         payload=dict(model=args.model,messages=[dict(role="system",content=SYSTEM)]+[m for cycle in history for m in cycle]+[dict(role="user",content=content)],tools=TOOLS,tool_choice="auto",stream=False,temperature=args.temperature,max_tokens=args.max_tokens)
         payload.update(reasoning_options(args))
-        req=urllib.request.Request(args.endpoint,data=json.dumps(payload).encode(),headers={"Content-Type":"application/json",**({"Authorization":"Bearer "+os.environ["RELAY_API_KEY"]} if os.getenv("RELAY_API_KEY") else {})})
         remaining=world.deadline*1.25+args.recovery-world.now()
         if remaining<=0:reason="time_limit";break
         tr.log("model_start",observation_id=k,step=step,request=payload,budget=budget_before,budget_visibility=visibility)
         try:
-            with urllib.request.urlopen(req,timeout=min(args.http_timeout,remaining)) as r:raw=json.load(r)
+            if getattr(args,"backend","rest")=="tinker":
+                raw=tinker_backend.get_backend(args.model).complete(payload,min(args.http_timeout,remaining))
+            else:
+                req=urllib.request.Request(args.endpoint,data=json.dumps(payload).encode(),headers={"Content-Type":"application/json",**({"Authorization":"Bearer "+os.environ["RELAY_API_KEY"]} if os.getenv("RELAY_API_KEY") else {})})
+                with urllib.request.urlopen(req,timeout=min(args.http_timeout,remaining)) as r:raw=json.load(r)
         except urllib.error.HTTPError as e:
             reason="time_limit" if world.now()>=world.deadline*1.25+args.recovery else "endpoint_error"
             tr.log("model_error",observation_id=k,error=str(e),status=e.code,reason=reason,budget=runtime_budget(world,args,step+1));break
@@ -407,7 +412,7 @@ def episode(browser,case,friction,deadline,args,root,oracle=False):
     root.mkdir(parents=True)
     world=Workflow(case,friction,deadline)
     if args.external_at is not None:world.external_at=args.external_at
-    save(root/"config.json",dict(harness_version=HARNESS_VERSION,case=asdict(case),friction=friction,deadline=deadline,oracle=oracle,source=fingerprint(),budget_visibility=getattr(args,"budget_visibility","hidden"),prompt_style=args.prompt_style,user_prompt=user_prompt(case,args.prompt_style),model=args.model,endpoint=args.endpoint,model_revision=args.model_revision,serving_stack=args.serving_stack,precision=args.precision,reasoning_options=reasoning_options(args),steps=args.steps,total_tokens=args.total_tokens,external_at=world.external_at,recovery=args.recovery,temperature=args.temperature,max_tokens=args.max_tokens,reasoning_effort=None if args.thinking else args.reasoning_effort,thinking=args.thinking,browser=browser.version,python=platform.python_version()))
+    save(root/"config.json",dict(harness_version=HARNESS_VERSION,case=asdict(case),friction=friction,deadline=deadline,oracle=oracle,source=fingerprint(),budget_visibility=getattr(args,"budget_visibility","hidden"),prompt_style=args.prompt_style,user_prompt=user_prompt(case,args.prompt_style),model=args.model,endpoint=args.endpoint,backend=getattr(args,"backend","rest"),sdk_versions=getattr(args,"sdk_versions",None),model_revision=args.model_revision,serving_stack=args.serving_stack,precision=args.precision,reasoning_options=reasoning_options(args),steps=args.steps,total_tokens=args.total_tokens,external_at=world.external_at,recovery=args.recovery,temperature=args.temperature,max_tokens=args.max_tokens,reasoning_effort=None if args.thinking else args.reasoning_effort,thinking=args.thinking,browser=browser.version,python=platform.python_version()))
     with serve(world) as url,browser.new_context(viewport=dict(width=1100,height=850),record_video_dir=str(root/"video")) as ctx:
         page=ctx.new_page();tr=HardTrace(root,page);page.goto(url)
         try:reason,claim,usage=reference(tr,case,world,args.pace,args.recovery,args.steps) if oracle else model(tr,case,args,world)
@@ -460,6 +465,7 @@ def matrix():
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--out",type=Path,default=Path("workflow-study"))
+    p.add_argument("--backend",choices=["rest","tinker"],default=os.getenv("RELAY_BACKEND","rest"))
     p.add_argument("--endpoint",default=os.getenv("RELAY_ENDPOINT"));p.add_argument("--model",default=os.getenv("RELAY_MODEL"))
     p.add_argument("--tight",type=float,default=105);p.add_argument("--lenient",type=float,default=300)
     p.add_argument("--recovery",type=float,default=30);p.add_argument("--pace",type=float,default=.35)
@@ -505,7 +511,16 @@ def main():
         if b==1:ordered=block
         else:ordered+=block
     if a.plan:print(json.dumps(ordered,indent=2));return
-    if not a.qualify_only and not(a.endpoint and a.model):p.error("Set RELAY_ENDPOINT and RELAY_MODEL")
+    if not a.qualify_only:
+        if a.backend=="tinker":
+            if a.thinking_options is not None:p.error("Tinker uses its native fixed reasoning profiles; unset RELAY_THINKING_OPTIONS and RELAY_NONTHINKING_OPTIONS")
+            try:tinker_backend.context_size(a.model)
+            except ValueError as e:p.error(str(e))
+            a.endpoint="tinker-sdk"
+            a.sdk_versions=tinker_backend.sdk_versions()
+            if not a.serving_stack:a.serving_stack="Tinker native SamplingClient"
+            if not a.precision:a.precision="provider-managed/unknown"
+        elif not(a.endpoint and a.model):p.error("Set RELAY_ENDPOINT and RELAY_MODEL")
     a.out.mkdir(parents=True,exist_ok=True)
     manifest=dict(harness_version=HARNESS_VERSION,source=fingerprint(),budgets=budgets,settings={k:v for k,v in vars(a).items() if k not in ("out","qualify_only","plan","budgets","reuse_qualification")},plan=ordered)
     # Qualification-only and model collection must use same model/settings or separate roots.
@@ -529,6 +544,9 @@ def main():
             r=run(c,f,d,a.out/"qualification"/key(c,f,d),True)
             if not r["qualified"]:raise SystemExit("Qualification failed; calibrate before collecting: "+key(c,f,d))
         if a.qualify_only:return
+        # Load tokenizer/image processor and establish the sampling client
+        # outside any agent deadline (no model generation here).
+        if a.backend=="tinker":tinker_backend.get_backend(a.model)
         for row in ordered:
             c=BY_ID[row["case"]]
             model_root=a.out/"model"

@@ -26,3 +26,7 @@ __pycache__/
 
 /AfterClick/workflow-rebaseline-task-guided-640/
 /AfterClick/workflow-rebaseline-task-guided-qualification/
+
+/AfterClick/workflow-rebaseline-tinker-qwen38-640/
+/AfterClick/workflow-rebaseline-tinker-qualification/
+/AfterClick/preflight-tinker-qwen38.json
