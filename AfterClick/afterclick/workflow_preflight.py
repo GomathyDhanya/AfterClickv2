@@ -12,7 +12,9 @@ import time
 import urllib.request
 from pathlib import Path
 from types import SimpleNamespace
-from .workflow_study import SYSTEM, TOOLS, TOOL_NAMES, PROCEDURAL_GUIDANCE, parse, parse_reasoning_options, reasoning_options
+from .workflow_study import SYSTEM, TOOLS, TOOL_NAMES, user_prompt, parse, parse_reasoning_options, reasoning_options
+
+from .workflow_catalog import CASES
 
 def payload(model_name,options,shot,aria,link,history_length,max_tokens):
     task=f"Compatibility check only. Call the browser link tool exactly once with the visible link name {link!r}. Do not finish yet."
@@ -21,7 +23,8 @@ def payload(model_name,options,shot,aria,link,history_length,max_tokens):
     for i in range(history_length):
         call=dict(id=f"probe-{i}",type="function",function=dict(name=TOOL_NAMES["refresh"],arguments="{}"))
         messages.extend([dict(role="user",content=text),dict(role="assistant",content=None,tool_calls=[call]),dict(role="tool",tool_call_id=call["id"],content='{"result":"ok"}')])
-    text="User request: "+task+"\n\n"+PROCEDURAL_GUIDANCE+"\nCurrent browser accessibility tree:\n"+aria
+    sample=max((user_prompt(c,"guided") for c in CASES),key=len)
+    text="Context-size sample only (do not carry out this example):\n"+sample+"\n\nActual user request: "+task+"\nCurrent browser accessibility tree:\n"+aria
     messages.append(dict(role="user",content=[dict(type="text",text=text),dict(type="image_url",image_url=dict(url="data:image/png;base64,"+base64.b64encode(shot).decode()))]))
     return dict(model=model_name,messages=messages,tools=TOOLS,tool_choice="auto",stream=False,temperature=0,max_tokens=max_tokens,**options)
 
