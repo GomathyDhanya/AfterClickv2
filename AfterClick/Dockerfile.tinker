@@ -5,11 +5,18 @@ ENV PYTHONUNBUFFERED=1 \
     PLAYWRIGHT_BROWSERS_PATH=/ms-playwright
 WORKDIR /opt/afterclick
 COPY requirements.txt requirements-tinker.txt ./
-# Preinstall the CPU wheel to avoid pulling a CUDA runtime.
-RUN python -m pip install --no-cache-dir --upgrade pip \
- && python -m pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cpu "torch>=2.10" \
- && python -m pip install --no-cache-dir -r requirements-tinker.txt \
- && python -m pip check \
- && python -m playwright install --with-deps chromium
+# Separate layers retain successful installs if browser installation fails.
+RUN python -m pip install --no-cache-dir --upgrade pip
+RUN python -m pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cpu "torch>=2.10"
+RUN python -m pip install --no-cache-dir -r requirements-tinker.txt \
+ && python -m pip check
+# Playwright >=1.65 bundles Node 26, which needs this library even before
+# the --with-deps command can start on slim Debian.
+RUN apt-get update \
+ && apt-get install -y --no-install-recommends libatomic1 \
+ && rm -rf /var/lib/apt/lists/*
+RUN python -m playwright install --with-deps chromium
+# Verify that Chromium can actually start; installation alone is insufficient.
+RUN python -c 'from playwright.sync_api import sync_playwright; p = sync_playwright().start(); b = p.chromium.launch(headless=True); print("Chromium:", b.version); b.close(); p.stop()'
 WORKDIR /work
 CMD ["bash"]
