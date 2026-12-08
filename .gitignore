@@ -18,3 +18,8 @@ __pycache__/
 
 # Fresh hardened baseline output (archive separately).
 /AfterClick/workflow-rebaseline-640/
+
+/AfterClick/workflow-rebaseline-procedural-640/
+/AfterClick/workflow-rebaseline-qualification/
+/AfterClick/preflight.json
+/AfterClick/audit-2s.json
