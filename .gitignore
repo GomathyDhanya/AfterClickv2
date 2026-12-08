@@ -15,3 +15,6 @@ __pycache__/
 # Deadline-visibility collection: archive before adding evidence to Git.
 /AfterClick/workflow-visible-27b/
 /AfterClick/workflow-countdown-27b/
+
+# Fresh hardened baseline output (archive separately).
+/AfterClick/workflow-rebaseline-640/
