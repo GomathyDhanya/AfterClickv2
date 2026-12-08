@@ -9,7 +9,7 @@ tasks=(O03 B01 A01 A03 M02 B02 B03 B04
        R01 R02 R03 R04 O01 O02 O04
        A02 A04 M01 M03 M04)
 configs=(natural-nonthinking natural-thinking guided-nonthinking guided-thinking)
-root="${AFTERCLICK_REBASELINE_ROOT:-workflow-rebaseline-640}"
+root="${AFTERCLICK_REBASELINE_ROOT:-workflow-rebaseline-procedural-640}"
 if [[ $# -gt 2 ]]; then
   echo "Usage: bash run-rebaseline-640-27b.sh [task] [configuration]" >&2; exit 2
 fi
@@ -25,11 +25,16 @@ if [[ "${PLAN_ONLY:-0}" == 1 ]]; then
 else
   : "${RELAY_ENDPOINT:?Set RELAY_ENDPOINT to the model chat completions URL}"
   : "${RELAY_MODEL:?Set RELAY_MODEL to the deployed model name}"
-  echo "Fresh qualification required for the hardened simulator; old certificates are not reused."
+  if [[ -n "${AFTERCLICK_REBASELINE_QUALIFICATION:-}" ]]; then
+    extra+=(--reuse-qualification "$AFTERCLICK_REBASELINE_QUALIFICATION")
+    echo "Using qualification from the same hardened source; historical certificates are rejected."
+  else
+    echo "Fresh qualification required for the hardened simulator; old certificates are not reused."
+  fi
 fi
 # Do not write into any published evidence or historical run directory.
 python - "$root" <<'PY'
-import sys
+import os,sys
 from pathlib import Path
 root = Path(sys.argv[1]).resolve()
 base = Path.cwd().resolve()
@@ -37,10 +42,17 @@ protected = [base / p for p in (
     "evidence-27b", "videos-27b", "support-27b", "countdown-package",
     "workflow-final-27b", "workflow-visible-27b", "workflow-countdown-27b",
     "workflow-study-calibrated", "workflow-baseline-v1-640",
+    "workflow-rebaseline-640", "workflow-rebaseline-qualification",
 )]
+if os.getenv("AFTERCLICK_REBASELINE_QUALIFICATION"):
+    protected.append(Path(os.environ["AFTERCLICK_REBASELINE_QUALIFICATION"]).resolve())
 if any(root == p or p in root.parents or root in p.parents for p in protected):
     raise SystemExit(f"Refusing to write into historical evidence: {root}")
 PY
+
+if [[ "${PLAN_ONLY:-0}" != 1 ]]; then
+  python -m afterclick.workflow_audit --turn-seconds 1.15
+fi
 
 for i in "${!tasks[@]}"; do
   task="${tasks[$i]}"
