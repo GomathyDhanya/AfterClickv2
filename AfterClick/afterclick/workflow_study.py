@@ -81,7 +81,10 @@ class HardTrace(Trace):
 
 def parse(raw):
     import math
-    msg=raw["choices"][0]["message"];calls=msg.get("tool_calls") or []
+    choice=raw["choices"][0];msg=choice["message"];calls=msg.get("tool_calls") or []
+    if choice.get("finish_reason") not in ("stop","tool_calls"):
+        raise ValueError("Incomplete or unsupported model response")
+    if not isinstance(calls,list):raise ValueError("Invalid tool call list")
     if not calls and raw["choices"][0].get("finish_reason")=="stop" and isinstance(msg.get("content"),str) and msg["content"].strip():
         return {"action":"finish","message":msg["content"]},None,msg
     if len(calls)!=1:raise ValueError("Expected one tool")
@@ -95,7 +98,9 @@ def parse(raw):
 
 def rejection_history(raw,prompt,error):
     # Only replay well-formed tool envelopes; never repair the actual action.
-    calls=raw["choices"][0]["message"].get("tool_calls")
+    choice=raw["choices"][0]
+    if choice.get("finish_reason") not in ("stop","tool_calls"):return None
+    calls=choice["message"].get("tool_calls")
     if not isinstance(calls,list) or not calls:return None
     ids=set()
     for call in calls:
@@ -108,6 +113,21 @@ def rejection_history(raw,prompt,error):
         except (ValueError,TypeError):return None
     msg=raw["choices"][0]["message"]
     return [dict(role="user",content=prompt),dict(role="assistant",content=msg.get("content"),tool_calls=calls)]+[dict(role="tool",tool_call_id=c["id"],content=json.dumps(dict(result="error",error=str(error),expected_arguments=FIELDS[TOOL_TO_ACTION[c["function"]["name"]]]))) for c in calls]
+
+def parse_reasoning_options(value):
+    """Provider-specific REST options, without changing evaluation controls."""
+    try: options=json.loads(value)
+    except (ValueError,TypeError) as e:raise argparse.ArgumentTypeError("Expected JSON object") from e
+    allowed={"reasoning","reasoning_effort","enable_thinking","chat_template_kwargs","thinking"}
+    if not isinstance(options,dict) or set(options)-allowed:
+        raise argparse.ArgumentTypeError("Only provider reasoning options are permitted: "+", ".join(sorted(allowed)))
+    return options
+
+def reasoning_options(args):
+    custom=getattr(args,"thinking_options" if args.thinking else "nonthinking_options",None)
+    if custom is not None:return custom
+    if args.thinking:return {"reasoning":{"enabled":True}}
+    return {"reasoning_effort":args.reasoning_effort} if args.reasoning_effort else {}
 
 def runtime_budget(world,args,steps_used):
     """Sample the environment clock once; steps count model-loop iterations."""
@@ -139,20 +159,21 @@ def model(tr,case,args,world):
         k,shot,aria=tr.observe()
         prompt="User request: "+user_prompt(case,args.prompt_style)+"\nCurrent browser accessibility tree:\n"+aria
         budget_before=runtime_budget(world,args,step)
+        if budget_before["execution_remaining_s"]<=0:reason="time_limit";break
         # Do not insert stale countdowns into remembered observation text.
         visible_prompt=prompt+budget_text(budget_before) if visibility=="countdown" else prompt
         content=[{"type":"text","text":visible_prompt},{"type":"image_url","image_url":{"url":"data:image/png;base64,"+base64.b64encode(shot).decode()}}]
         payload=dict(model=args.model,messages=[dict(role="system",content=SYSTEM)]+[m for cycle in history for m in cycle]+[dict(role="user",content=content)],tools=TOOLS,tool_choice="auto",stream=False,temperature=args.temperature,max_tokens=args.max_tokens)
-        if args.thinking:payload["reasoning"]={"enabled":True}
-        elif args.reasoning_effort:payload["reasoning_effort"]=args.reasoning_effort
+        payload.update(reasoning_options(args))
         req=urllib.request.Request(args.endpoint,data=json.dumps(payload).encode(),headers={"Content-Type":"application/json",**({"Authorization":"Bearer "+os.environ["RELAY_API_KEY"]} if os.getenv("RELAY_API_KEY") else {})})
+        remaining=world.deadline*1.25+args.recovery-world.now()
+        if remaining<=0:reason="time_limit";break
         tr.log("model_start",observation_id=k,step=step,request=payload,budget=budget_before,budget_visibility=visibility)
         try:
-            remaining=world.deadline*1.25+args.recovery-world.now()
-            if remaining<=0:reason="time_limit";break
-            with urllib.request.urlopen(req,timeout=max(.1,min(args.http_timeout,remaining))) as r:raw=json.load(r)
+            with urllib.request.urlopen(req,timeout=min(args.http_timeout,remaining)) as r:raw=json.load(r)
         except urllib.error.HTTPError as e:
-            tr.log("model_error",observation_id=k,error=str(e),status=e.code,reason="endpoint_error",budget=runtime_budget(world,args,step+1));reason="endpoint_error";break
+            reason="time_limit" if world.now()>=world.deadline*1.25+args.recovery else "endpoint_error"
+            tr.log("model_error",observation_id=k,error=str(e),status=e.code,reason=reason,budget=runtime_budget(world,args,step+1));break
         except Exception as e:
             reason="time_limit" if world.now()>=world.deadline*1.25+args.recovery else "endpoint_error"
             tr.log("model_error",observation_id=k,error=str(e),reason=reason,budget=runtime_budget(world,args,step+1));break
@@ -162,11 +183,13 @@ def model(tr,case,args,world):
         if args.total_tokens and (not isinstance(u,dict) or type(u.get("total_tokens")) is not int or u["total_tokens"]<=0):
             tr.log("usage_error",observation_id=k,error="Missing or invalid total_tokens");reason="usage_error";break
         if isinstance(u,dict):total+=u.get("total_tokens",0) or 0
-        if args.total_tokens and total>=args.total_tokens:
+        if args.total_tokens and total>args.total_tokens:
             tr.log("budget_exhausted",observation_id=k,total_tokens=total,limit=args.total_tokens);reason="token_limit";break
         try:
-            msg=raw["choices"][0]["message"]
-            if not isinstance(msg,dict):raise ValueError("Invalid response message")
+            choice=raw["choices"][0]
+            if not isinstance(choice,dict):raise ValueError("Invalid response choice")
+            msg=choice["message"]
+            if not isinstance(msg,dict) or not isinstance(choice.get("finish_reason"),str):raise ValueError("Invalid response message or finish reason")
         except (KeyError,IndexError,TypeError,ValueError) as e:
             tr.log("endpoint_protocol_error",observation_id=k,error=str(e));reason="endpoint_protocol_error";break
         try:a,call,msg=parse(raw)
@@ -295,7 +318,7 @@ def episode(browser,case,friction,deadline,args,root,oracle=False):
     root.mkdir(parents=True)
     world=Workflow(case,friction,deadline)
     if args.external_at is not None:world.external_at=args.external_at
-    save(root/"config.json",dict(case=asdict(case),friction=friction,deadline=deadline,oracle=oracle,source=fingerprint(),budget_visibility=getattr(args,"budget_visibility","hidden"),prompt_style=args.prompt_style,user_prompt=user_prompt(case,args.prompt_style),model=args.model,endpoint=args.endpoint,steps=args.steps,total_tokens=args.total_tokens,external_at=world.external_at,recovery=args.recovery,temperature=args.temperature,max_tokens=args.max_tokens,reasoning_effort=None if args.thinking else args.reasoning_effort,thinking=args.thinking,browser=browser.version,python=platform.python_version()))
+    save(root/"config.json",dict(case=asdict(case),friction=friction,deadline=deadline,oracle=oracle,source=fingerprint(),budget_visibility=getattr(args,"budget_visibility","hidden"),prompt_style=args.prompt_style,user_prompt=user_prompt(case,args.prompt_style),model=args.model,endpoint=args.endpoint,model_revision=args.model_revision,serving_stack=args.serving_stack,precision=args.precision,reasoning_options=reasoning_options(args),steps=args.steps,total_tokens=args.total_tokens,external_at=world.external_at,recovery=args.recovery,temperature=args.temperature,max_tokens=args.max_tokens,reasoning_effort=None if args.thinking else args.reasoning_effort,thinking=args.thinking,browser=browser.version,python=platform.python_version()))
     with serve(world) as url,browser.new_context(viewport=dict(width=1100,height=850),record_video_dir=str(root/"video")) as ctx:
         page=ctx.new_page();tr=HardTrace(root,page);page.goto(url)
         try:reason,claim,usage=reference(tr,case,world,args.pace) if oracle else model(tr,case,args,world)
@@ -348,6 +371,11 @@ def main():
     p.add_argument("--total-tokens",type=int,default=0,help="Reported cumulative token ceiling; zero disables in legacy mode")
     p.add_argument("--budgets",type=Path,required=True,help="Frozen per-case budget JSON from workflow_calibrate")
     p.add_argument("--http-timeout",type=float,default=60);p.add_argument("--temperature",type=float,default=0)
+    p.add_argument("--thinking-options",type=parse_reasoning_options,default=os.getenv("RELAY_THINKING_OPTIONS"),help="JSON REST fields to enable thinking")
+    p.add_argument("--nonthinking-options",type=parse_reasoning_options,default=os.getenv("RELAY_NONTHINKING_OPTIONS"),help="JSON REST fields to disable thinking")
+    p.add_argument("--model-revision",default=os.getenv("RELAY_MODEL_REVISION"),help="Actual checkpoint revision (operator supplied)")
+    p.add_argument("--serving-stack",default=os.getenv("RELAY_SERVING_STACK"),help="Engine, GPU and version (operator supplied)")
+    p.add_argument("--precision",default=os.getenv("RELAY_PRECISION"),help="Serving precision (operator supplied)")
     p.add_argument("--reasoning-effort",default="none");p.add_argument("--thinking",action="store_true",help="Use Modal reasoning.enabled instead of reasoning_effort");p.add_argument("--repetitions",type=int,default=2)
     p.add_argument("--seed",type=int,default=741);p.add_argument("--qualify-only",action="store_true");p.add_argument("--plan",action="store_true")
     p.add_argument("--case",choices=list(BY_ID))
@@ -359,8 +387,10 @@ def main():
     a=p.parse_args()
     if a.thinking and a.reasoning_effort!="none":p.error("Use --thinking without --reasoning-effort")
     if a.thinking:a.reasoning_effort=None
+    if (a.thinking_options is None)!=(a.nonthinking_options is None):p.error("Specify both custom thinking and non-thinking options together")
+    if a.thinking_options is not None and a.nonthinking_options is not None and a.thinking_options==a.nonthinking_options:p.error("Thinking and non-thinking options must differ")
     if not 0<a.tight<a.lenient or min(a.recovery,a.pace)<0 or a.repetitions<1:p.error("Invalid timing or repetitions")
-    if a.steps<1 or a.max_tokens<1 or a.total_tokens<0:p.error("Invalid budgets")
+    if a.steps<1 or a.max_tokens<1 or a.total_tokens<0 or a.http_timeout<=0:p.error("Invalid budgets")
     budgets=json.loads(a.budgets.read_text())
     if budgets.get("version")!=1 or set(budgets.get("cases",{}))!=set(BY_ID):p.error("Invalid budget file")
     for k,b in budgets["cases"].items():
@@ -411,3 +441,4 @@ def main():
                 if r["termination"] in ("harness_error","endpoint_error","endpoint_protocol_error","usage_error"):raise SystemExit("Infrastructure error; inspect before continuing")
     print("Collection complete:",len(ordered),"episodes")
 if __name__=="__main__":main()
+
