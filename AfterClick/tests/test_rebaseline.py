@@ -3,9 +3,11 @@ import argparse
 import json
 import unittest
 import urllib.request
+import tempfile
+from pathlib import Path
 from io import BytesIO
 from unittest.mock import patch
-from afterclick.workflow_study import model, parse, parse_reasoning_options, reasoning_options, TOOL_NAMES
+from afterclick.workflow_study import model, parse, parse_reasoning_options, reasoning_options, TOOL_NAMES, timing
 from afterclick.workflow_catalog import BY_ID
 from afterclick.workflow_world import serve
 from test_budget_visibility import Trace, World, settings
@@ -47,6 +49,45 @@ class RebaselineTests(unittest.TestCase):
         self.assertEqual(reason,"time_limit")
         endpoint.assert_not_called()
         self.assertFalse(any(k=="model_start" for k,e in tr.events))
+    def test_deadline_error_is_not_infrastructure_failure(self):
+        w=World();tr=Trace(w);a=settings("hidden");w.elapsed=75
+        def reply(*args,**kwargs):
+            w.elapsed=80
+            raise TimeoutError("deadline")
+        with patch("afterclick.workflow_study.urllib.request.urlopen",side_effect=reply):
+            self.assertEqual(model(tr,BY_ID["B01"],a,w)[0],"time_limit")
+    def test_late_http_error_is_infrastructure_failure(self):
+        w=World();tr=Trace(w);a=settings("hidden");w.elapsed=75
+        def reply(*args,**kwargs):
+            w.elapsed=81
+            raise urllib.error.HTTPError("http://example.test",503,"Unavailable",None,None)
+        with patch("afterclick.workflow_study.urllib.request.urlopen",side_effect=reply):
+            self.assertEqual(model(tr,BY_ID["B01"],a,w)[0],"endpoint_error")
+    def test_late_non_timeout_error_is_infrastructure_failure(self):
+        w=World();tr=Trace(w);a=settings("hidden");w.elapsed=75
+        def reply(*args,**kwargs):
+            w.elapsed=81
+            raise RuntimeError("SDK failure")
+        with patch("afterclick.workflow_study.urllib.request.urlopen",side_effect=reply):
+            self.assertEqual(model(tr,BY_ID["B01"],a,w)[0],"endpoint_error")
+    def test_action_crossing_cutoff_cannot_report_voluntary(self):
+        w=World();tr=Trace(w);a=settings("hidden");w.elapsed=79.5
+        done=dict(choices=[dict(message=dict(content="Done"),finish_reason="stop")],usage=dict(total_tokens=1))
+        with patch("afterclick.workflow_study.urllib.request.urlopen",return_value=BytesIO(json.dumps(done).encode())):
+            self.assertEqual(model(tr,BY_ID["B01"],a,w)[0],"time_limit")
+    def test_timing_excludes_post_agent_observation(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            p=Path(tmp)
+            events=[
+                dict(kind="observation",observation_id="1",capture_started_ns=0,monotonic_ns=10),
+                dict(kind="model_start",observation_id="1",monotonic_ns=20),
+                dict(kind="model_end",observation_id="1",monotonic_ns=100),
+                dict(kind="observation",observation_id="2",capture_started_ns=110,monotonic_ns=150),
+            ]
+            (p/"browser_events.jsonl").write_text("\n".join(json.dumps(e) for e in events))
+            result=timing(p,None,agent_stop_ns=105)
+            self.assertEqual(result["physical_seconds"]["observation"],10/1e9)
+            self.assertEqual(result["model_turns"],1)
     def test_reasoning_profile(self):
         a=settings("hidden")
         a.nonthinking_options=parse_reasoning_options('{"chat_template_kwargs":{"enable_thinking":false}}')

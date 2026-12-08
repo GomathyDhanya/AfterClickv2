@@ -1,7 +1,7 @@
 # Hardened task-guided rebaseline (640 model episodes)
 
 Main contains the immutable historical V1 dataset. This branch is a new
-experiment version, `rebaseline-5-mechanistic-latency`. Old and new scores must not be
+experiment version, `rebaseline-6-mechanistic-corrected`. Old and new scores must not be
 pooled, and improvements cannot be attributed to model weights alone.
 
 ## P0: evaluator correctness and feasibility
@@ -16,8 +16,8 @@ pooled, and improvements cannot be attributed to model weights alone.
   locations, admitted job details, restoration debt and historical violations
   against recorded transactions/events. The audit still relies on the simulator
   for admission reasons and notification validity at sending time; it is not a
-  fully independent semantics oracle. Notification text grading requires the
-  actual primary service and scheduled start times, not exact generated prose.
+  fully independent semantics oracle. Notification grading now uses the explicit public confirmation format for
+  all receipt titles and option labels; see [CORRECTNESS.md](CORRECTNESS.md).
 - Offline public HTML audit executes the actual scripted reference using named
   rendered links, labels and buttons plus a virtual clock. It does not test
   browser layout, JavaScript, screenshot rendering or model decision quality.
@@ -99,8 +99,8 @@ any model calls:
 ```sh
 python -m afterclick.workflow_study \
   --budgets workflow-budgets.json --qualify-only --repetitions 1 \
-  --out workflow-mechanistic-calibrated-qualification
-export AFTERCLICK_REBASELINE_QUALIFICATION="$(pwd)/workflow-mechanistic-calibrated-qualification"
+  --out workflow-mechanistic-corrected-qualification
+export AFTERCLICK_REBASELINE_QUALIFICATION="$(pwd)/workflow-mechanistic-corrected-qualification"
 ```
 
 Keep the qualification directory: its full traces are the supporting evidence.
@@ -133,7 +133,7 @@ Replace the context limit with the server's actual configured capacity.
 
 ```sh
 python -m afterclick.workflow_preflight \
-  --observation workflow-mechanistic-calibrated-qualification/qualification/B01-clean-tight/observations/0001.png \
+  --observation workflow-mechanistic-corrected-qualification/qualification/B01-clean-tight/observations/0001.png \
   --context-tokens 32768 --out preflight.json
 ```
 

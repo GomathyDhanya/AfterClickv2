@@ -41,7 +41,7 @@ def main():
     count = 0
     with a.out.open("w") as f:
         for _, r in read_jsonl(a.decisions):
-            if r["budget"] is None or r["action"] is None:
+            if r.get("episode_valid") is not True or r["budget"] is None or r["action"] is None:
                 continue
             # Validate request is available without duplicating its image bytes.
             request_for(a.root, r)

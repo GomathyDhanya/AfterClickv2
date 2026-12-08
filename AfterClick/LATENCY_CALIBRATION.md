@@ -68,21 +68,24 @@ needed, freeze a new version and report the pilot separately.
 
 Use [README.md](README.md) for Docker and API setup. On your Mac, stop the old
 experiment before pulling. Do not delete its output or qualification files.
-Use the new qualification root and unset any v4 output overrides:
+The v6 harness retains these v5 budgets but changes evaluator checks. See
+[CORRECTNESS.md](CORRECTNESS.md). Use the newest qualification root and unset
+any old output overrides:
 
 ```sh
 unset AFTERCLICK_REBASELINE_ROOT AFTERCLICK_REBASELINE_QUALIFICATION
 python -m unittest discover -s tests
 python -m afterclick.workflow_audit --turn-seconds 5.5
 python -m afterclick.workflow_study --budgets workflow-budgets.json \
-  --qualify-only --repetitions 1 --out workflow-mechanistic-calibrated-qualification
-export AFTERCLICK_REBASELINE_QUALIFICATION="$PWD/workflow-mechanistic-calibrated-qualification"
+  --qualify-only --repetitions 1 --out workflow-mechanistic-corrected-qualification
+export AFTERCLICK_REBASELINE_QUALIFICATION="$PWD/workflow-mechanistic-corrected-qualification"
 bash run-rebaseline-640-tinker.sh O03
 # Inspect the pilot before committing to full collection.
 bash run-rebaseline-640-tinker.sh
 ```
 
-New default output: `workflow-mechanistic-calibrated-tinker-qwen38-640/`.
-Earlier evidence stays in `workflow-mechanistic-tinker-qwen38-640/`.
-Do not pool v4 and v5 results. Budget increases can increase runtime and
+New default output: `workflow-mechanistic-corrected-tinker-qwen38-640/`.
+Earlier evidence stays in `workflow-mechanistic-tinker-qwen38-640/` (v4)
+and `workflow-mechanistic-calibrated-tinker-qwen38-640/` (v5).
+Do not pool v4, v5, and v6 results. Budget increases can increase runtime and
 actual billed tokens; action and token ceilings are unchanged.

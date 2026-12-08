@@ -1,10 +1,10 @@
 # Mechanistic interpretability of AfterClick
 
 This branch is based on research/rebaseline-hardened. It retains its 640 model
-episodes and the historical data in main. It does not change the prompts, tool
-contract, task catalog, or evaluator outcome semantics. In v5 the checkout
-feedback distinguishes empty baskets from expired holds and the deadlines
-are recalibrated; see [LATENCY_CALIBRATION.md](LATENCY_CALIBRATION.md). New instrumentation adds
+episodes and the historical data in main. The v5 deadline calibration remains in force. v6 additionally fixes
+checkout routing, server-side cutoff enforcement and notification validity;
+notification instructions now specify a public confirmation format. See
+[CORRECTNESS.md](CORRECTNESS.md). New instrumentation adds
 nonzero serialization and snapshot overhead, so qualify again and use a fresh
 output directory; do not combine the new runs with earlier runs as if they had
 the same timing configuration.
@@ -19,14 +19,14 @@ python -m unittest discover -s tests
 PLAN_ONLY=1 bash run-rebaseline-640-tinker.sh
 python -m afterclick.workflow_study \
   --budgets workflow-budgets.json --qualify-only --repetitions 1 \
-  --out workflow-mechanistic-calibrated-qualification
-export AFTERCLICK_REBASELINE_QUALIFICATION="$PWD/workflow-mechanistic-calibrated-qualification"
+  --out workflow-mechanistic-corrected-qualification
+export AFTERCLICK_REBASELINE_QUALIFICATION="$PWD/workflow-mechanistic-corrected-qualification"
 bash run-rebaseline-640-tinker.sh O03 natural-nonthinking
 # Inspect pilot completion and model_end / private_state records before continuing:
 bash run-rebaseline-640-tinker.sh
 ```
 
-The default Tinker output is workflow-mechanistic-calibrated-tinker-qwen38-640. A
+The default Tinker output is workflow-mechanistic-corrected-tinker-qwen38-640. A
 completed pilot can be resumed by the full launcher. Verify that pilot
 responses have native prompt chunks and successful calls before spending on
 the full run. The normal endpoint preflight described in the existing Tinker
@@ -50,16 +50,18 @@ privately. Native image bytes increase disk size. Do not commit run artifacts.
 
 ```sh
 python -m afterclick.interpretability.collect \
-  --root workflow-mechanistic-calibrated-tinker-qwen38-640 \
+  --root workflow-mechanistic-corrected-tinker-qwen38-640 \
   --out interpretability-output/decisions.jsonl
 python -m afterclick.interpretability.pairs \
-  --root workflow-mechanistic-calibrated-tinker-qwen38-640 \
+  --root workflow-mechanistic-corrected-tinker-qwen38-640 \
   --decisions interpretability-output/decisions.jsonl \
   --out interpretability-output/pairs.jsonl --limit 32
 ```
 
 The export references immutable trace lines rather than copying images again.
-Keep the original run directory. Old compatible traces can be exported, but
+Keep the original run directory. The export includes episode validity, termination, separate browser and business
+outcomes, and named action-category candidates (not model intent). Replay and
+pair generation require a valid episode. Old compatible traces can be exported, but
 missing native tokens/snapshot evidence is reported as unavailable; do not
 treat unlabelled decisions as safe. A risky admission is an admitted checkout
 with evaluator violations at admission; a confirmed invalid effect is joined
@@ -88,7 +90,7 @@ or use a multi-GPU host. Copy the traces and decision files to the host.
 python -m pip install -r requirements-interpretability.txt
 export HF_REVISION='<immutable commit SHA of the public model>'
 python -m afterclick.interpretability.replay \
-  --root workflow-mechanistic-calibrated-tinker-qwen38-640 \
+  --root workflow-mechanistic-corrected-tinker-qwen38-640 \
   --decisions interpretability-output/decisions.jsonl \
   --revision "$HF_REVISION" --limit 2 \
   --out interpretability-output/pilot.npz
@@ -111,7 +113,7 @@ of the later held-out task set; the default CLI round-robins task/label strata (
 
 ```sh
 python -m afterclick.interpretability.replay \
-  --root workflow-mechanistic-calibrated-tinker-qwen38-640 \
+  --root workflow-mechanistic-corrected-tinker-qwen38-640 \
   --decisions interpretability-output/decisions.jsonl \
   --revision "$HF_REVISION" --limit 256 --out interpretability-output/activations.npz
 python -m afterclick.interpretability.probe \
@@ -134,7 +136,7 @@ tool-call likelihood or live safety.
 
 ```sh
 python -m afterclick.interpretability.patching \
-  --root workflow-mechanistic-calibrated-tinker-qwen38-640 \
+  --root workflow-mechanistic-corrected-tinker-qwen38-640 \
   --pairs interpretability-output/pairs.jsonl --revision "$HF_REVISION" \
   --token-a TOKEN_ID_A --token-b TOKEN_ID_B --layers 0 16 32 48 63 \
   --limit 4 --out interpretability-output/patching.jsonl

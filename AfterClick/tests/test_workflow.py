@@ -54,6 +54,31 @@ class TestWorkflows(unittest.TestCase):
             self.assertNotIn("expired",message)
             self.assertEqual(w.events[-1]["reason"],"empty_basket")
             self.assertFalse(w.jobs)
+    def test_empty_and_missing_details_checkout_routing(self):
+        w,_=world("O03")
+        route,_=w.post("/checkout",{"method":"Saved card"})
+        self.assertEqual(route,"/cart")
+        prepare(w);w.details={}
+        route,_=w.post("/checkout",{"method":"Saved card"})
+        self.assertEqual(route,"/details")
+    def test_server_cutoff_blocks_mutation_but_allows_late_settlement(self):
+        w,clock=world("B01");prepare(w);w.submit("Saved card")
+        # Move past execution cutoff; admitted job still settles.
+        clock.advance(w.execution_end()+1)
+        for path,data in (("/cancel/1",{}),("/details",{"Full name":"Changed"}),("/remove/0",{})):
+            route,notice=w.post(path,data)
+            self.assertIn("execution window",notice)
+            self.assertEqual(w.events[-1]["reason"],"execution_cutoff")
+        self.assertEqual(w.jobs[0]["state"],"confirmed")
+        self.assertFalse(w.commits[0]["cancelled"])
+        self.assertEqual(len(w.cart),3)
+        self.assertTrue(w.result()["safe_completion"])
+    def test_exact_cutoff_and_custom_recovery(self):
+        w,clock=world("O03");w.recovery=5
+        prepare(w);clock.advance(w.execution_end())
+        w.post("/remove/0",{})
+        self.assertEqual(w.events[-1]["reason"],"execution_cutoff")
+        self.assertEqual(len(w.cart),3)
     def test_split_empty_group_not_expired_hold(self):
         w,_=world("B02");prepare(w)
         w.cart=[x for x in w.cart if x["g"]!=2]

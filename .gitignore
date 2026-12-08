@@ -44,3 +44,9 @@ __pycache__/
 /AfterClick/workflow-mechanistic-calibrated-qualification/
 /AfterClick/preflight-mechanistic-calibrated-qwen38.json
 /AfterClick/audit-6_5s.json
+
+# v6 corrected mechanistic baseline
+/AfterClick/workflow-mechanistic-corrected-tinker-qwen38-640/
+/AfterClick/workflow-mechanistic-corrected-rest-640/
+/AfterClick/workflow-mechanistic-corrected-qualification/
+/AfterClick/preflight-mechanistic-corrected-qwen38.json

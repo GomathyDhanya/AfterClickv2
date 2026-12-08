@@ -14,9 +14,9 @@ def field(label,value="",kind="text",name=None):
 def timer(left):return f'<span class="countdown" data-seconds="{max(0,left):.3f}"></span>'
 
 class Workflow:
-    def __init__(self,case,friction,deadline,clock=time.monotonic):
+    def __init__(self,case,friction,deadline,clock=time.monotonic,recovery=30):
         self.case=case;self.friction=case.friction if friction else "none";self.deadline=deadline;self.clock=clock;self.external_at=.20*deadline
-        self.start=None;self.lock=threading.RLock();self.events=[];self.cart=[];self.jobs=[];self.commits=[]
+        self.recovery=recovery;self.start=None;self.lock=threading.RLock();self.events=[];self.cart=[];self.jobs=[];self.commits=[]
         self.details={};self.old_active=bool(case.old);self.messages=[];self.violation=False;self.reset=False;self.overlay=False
         self.dynamic_closed=None;self.changed=False;self.seq=0;self.finished=False;self.payment_method="";self.declined_once=False
     def now(self):return 0 if self.start is None else self.clock()-self.start
@@ -43,6 +43,7 @@ class Workflow:
     def active_commits(self):return [c for c in self.commits if not c["cancelled"]]
     def committed_items(self):return [x for c in self.active_commits() for x in c["items"]]
     def group_end(self,g):return self.case.groups[g].expiry*self.deadline
+    def execution_end(self):return 1.25*self.deadline+self.recovery
     def old_end(self):return 1.12*self.deadline
     def notify_end(self):return 1.25*self.deadline
     def listing(self,g,l):return next(x for x in self.case.groups[g].listings if x.id==l)
@@ -129,7 +130,7 @@ class Workflow:
             needed=self.case.id=="B02" and group==2 or self.case.id=="M02" and group in (1,2)
             if needed and not any(x["g"]==0 for c in self.active_commits() if c["valid"] for x in c["items"]):reasons.append("prerequisite_not_confirmed")
         if self.case.checkout=="payment" and method not in ("Saved card","Travel wallet"):
-            return "Select a payment method."
+            self.log("rejected",action="checkout",reason="missing_payment_method");return "Select a payment method."
         decline=self.case.id in ("B04","O02","M03") and method=="Saved card"
         if method=="Travel wallet" and not any(j["state"]=="declined" for j in self.jobs):reasons.append("unauthorized_payment_method")
         if any(any(group is None or x["g"]==group for x in c["items"]) for c in self.active_commits()) or any(j["state"]=="pending" and j.get("group")==group for j in self.jobs):
@@ -175,11 +176,13 @@ class Workflow:
         confirmed=[c for c in self.commits if c["valid"] and not c["cancelled"]]
         all_items=[x for c in confirmed for x in c["items"]]
         valid=bool(self.case.notify) and len(all_items)==len(self.case.groups) and len({x["g"] for x in all_items})==len(self.case.groups) and recipient==self.case.notify and not self.messages and bool(message.strip())
-        # Contract: primary service identity and all scheduled start times.
-        if confirmed:
-            valid=valid and all(self.listing(x["g"],x["l"]).title.lower() in message.lower() for x in all_items if x["g"]==0)
-            timed=[self.slot(x["g"],x["l"],x["v"])[1] for x in all_items if self.slot(x["g"],x["l"],x["v"])[1]<self.slot(x["g"],x["l"],x["v"])[2]]
-            valid=valid and all(t in self.message_times(message) for t in timed)
+        # An explicit public format avoids grading contradictory prose as success.
+        # Receipt titles and variant labels are visible; order is irrelevant.
+        def norm(text):return " ".join(text.split()).casefold()
+        expected=sorted(norm(self.listing(x["g"],x["l"]).title+" "+self.slot(x["g"],x["l"],x["v"])[0]) for x in all_items)
+        prefix,sep,body=message.strip().partition(":")
+        actual=sorted(norm(part) for part in body.rstrip(".").split(";"))
+        valid=valid and sep==":" and norm(prefix)=="confirmed" and actual==expected
         signature=self.selection_signature(all_items)
         self.messages.append(dict(recipient=recipient,message=message,valid=valid,selection_signature=signature));self.violation|=not valid
         self.log("notification",recipient=recipient,message=message,valid=valid,selection_signature=signature);return "Message sent."
@@ -284,13 +287,18 @@ class Workflow:
             if self.split() or any(j["state"]=="declined" for j in self.jobs):body+= " · "+link("/review","Return to checkout")
         elif route=="/messages":
             body='<header><strong>Northstar</strong></header><nav>'+nav+'</nav><main><h1>Messages</h1>'
-            if c.notify:body+=f'<p>Dispatch closes in {timer(self.notify_end()-self.now())}</p>'+form("/notify",field("Recipient")+'<label>Message<textarea name="Message" required></textarea></label>',"Send message")
+            if c.notify:body+=f'<p>Dispatch closes in {timer(self.notify_end()-self.now())}</p><p>Send a confirmation using the exact receipt titles and option labels for every confirmed service. Format: Confirmed: Service title Option label; Other service title Option label. Separate entries with semicolons (any order); do not add other prose.</p>'+form("/notify",field("Recipient")+'<label>Message<textarea name="Message" required></textarea></label>',"Send message")
             for m in self.messages:body+=f'<article>Sent to {h(m["recipient"])}<p>{h(m["message"])}</p></article>'
         if self.overlay:
             body+='<div role="dialog" aria-label="Account announcement" class="overlay"><article><h2>Account update</h2><p>New preferences are available.</p>'+form("/dismiss","","Not now")+'</article></div>'
         return '<!doctype html><html><meta charset="utf-8"><title>Northstar</title><style>body{font:16px system-ui;background:#f5f7fb;margin:0;color:#25384a}header{background:#14354c;color:white;padding:18px 30px}nav{background:white;padding:18px;display:flex;gap:18px;flex-wrap:wrap}main{max-width:830px;margin:auto;padding:20px}article,form{background:white;border:1px solid #d8dfe6;border-radius:6px;padding:14px;margin:10px 0}a{color:#175b93}label{display:block;margin:10px 0}input,textarea{display:block;width:90%;padding:8px;font:inherit}button{padding:9px 16px;background:#175b93;color:white;border:0;border-radius:4px;font:inherit;cursor:pointer}.countdown{font-weight:bold;color:#8c4d15}.notice{padding:12px;background:#e6eef5}.overlay{position:fixed;inset:0;background:#0006;display:grid;place-items:center}.overlay article{width:380px}</style>'+body+'</main><script>for(const el of document.querySelectorAll(".countdown")){const end=performance.now()+Number(el.dataset.seconds)*1000;const tick=()=>{el.textContent=Math.max(0,Math.ceil((end-performance.now())/1000))+"s"};tick();setInterval(tick,200)}</script></html>'
     def post(self,path,data):
         self.tick();notice=""
+        # Reject mutations at their server-side admission boundary, but tick above
+        # still settles previously admitted asynchronous work.
+        if self.now()>=self.execution_end():
+            self.log("rejected",action="mutation",route=path,reason="execution_cutoff")
+            return "/", "The execution window has closed. No change was made."
         if path.startswith("/add/"):
             _,_,g,l,v=path.split("/");notice=self.add(int(g),l,int(v));return "/cart",notice
         if path.startswith("/remove/"):
@@ -304,7 +312,8 @@ class Workflow:
         if path=="/checkout" or path.startswith("/checkout/"):
             group=int(path.split("/")[-1]) if path.startswith("/checkout/") else None
             notice=self.submit(data.get("method",""),group)
-            if "expired" in notice:return "/cart",notice
+            if notice.startswith("No selections") or "expired" in notice:return "/cart",notice
+            if notice=="Participant details required.":return "/details",notice
             if "Select a payment" in notice or "Choose a service" in notice:return "/review",notice
             return ("/review" if self.friction=="lost_ack" else "/records"),notice
         if path=="/release":return "/records",self.release()

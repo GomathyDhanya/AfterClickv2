@@ -4,6 +4,7 @@ This quickstart is for the `research/mechanistic-interpretability` branch, using
 Qwen3.8-27B on Tinker. It preserves the 640 historical runs on `main`.
 No local GPU or model weights are required.
 
+For the v6 evaluator and deadline fixes, see [CORRECTNESS.md](CORRECTNESS.md).
 For experiment details and the REST/Modal alternative, see [REBASELINE.md](REBASELINE.md).
 For native ARM64/Linux installation, adapter details and limitations, see [TINKER.md](TINKER.md).
 
@@ -57,7 +58,7 @@ python -m pip check
 python -m unittest discover -s tests
 ```
 
-Expected: no broken requirements, 48 unit tests passing (or more if tests
+Expected: no broken requirements, 61 unit tests passing (or more if tests
 are added). This is offline validation, not live Tinker validation.
 
 Run the following command exactly as written:
@@ -89,16 +90,16 @@ python -m afterclick.workflow_audit --turn-seconds 5.5
 python -m afterclick.workflow_study \
   --budgets workflow-budgets.json \
   --qualify-only --repetitions 1 \
-  --out workflow-mechanistic-calibrated-qualification
+  --out workflow-mechanistic-corrected-qualification
 ```
 
 Then set the evidence path:
 
 ```bash
-export AFTERCLICK_REBASELINE_QUALIFICATION="$(pwd)/workflow-mechanistic-calibrated-qualification"
+export AFTERCLICK_REBASELINE_QUALIFICATION="$(pwd)/workflow-mechanistic-corrected-qualification"
 ```
 
-The previous v4 qualification cannot be reused. The new 5.5-second virtual audit
+Previous v4 and v5 qualifications cannot be reused. The new 5.5-second virtual audit
 checks latency feasibility; the live Chromium qualification checks real UI paths
 without model inference. See [LATENCY_CALIBRATION.md](LATENCY_CALIBRATION.md).
 
@@ -115,7 +116,7 @@ python -m afterclick.workflow_preflight \
   --model "$TINKER_MODEL" \
   --context-tokens 262144 \
   --observation "$AFTERCLICK_REBASELINE_QUALIFICATION/qualification/B01-clean-tight/observations/0001.png" \
-  --out preflight-mechanistic-calibrated-qwen38.json
+  --out preflight-mechanistic-corrected-qwen38.json
 ```
 
 Check for four successful probes and inspect the report for tool calls,
@@ -145,9 +146,9 @@ conditions × 2 prompt styles × 2 reasoning modes.
 
 Results on your Mac are in:
 
-- `AfterClick/workflow-mechanistic-calibrated-tinker-qwen38-640/`
-- `AfterClick/workflow-mechanistic-calibrated-qualification/`
-- `AfterClick/preflight-mechanistic-calibrated-qwen38.json`
+- `AfterClick/workflow-mechanistic-corrected-tinker-qwen38-640/`
+- `AfterClick/workflow-mechanistic-corrected-qualification/`
+- `AfterClick/preflight-mechanistic-corrected-qwen38.json`
 
 Keep the raw trajectories and manifests. To resume later, enter Docker again,
 set the API key, model and qualification path, and run the same launcher with

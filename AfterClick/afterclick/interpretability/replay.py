@@ -107,7 +107,7 @@ def select_rows(rows, label, limit):
     from collections import defaultdict, deque
     strata = defaultdict(deque)
     for r in rows:
-        if r.get(label) is not None:
+        if r.get("episode_valid") is True and r.get(label) is not None:
             strata[(r["task"], int(r[label]))].append(r)
     selected = []
     while len(selected) < limit and any(strata.values()):
