@@ -6,7 +6,7 @@ from dataclasses import asdict
 
 from afterclick.workflow_catalog import CASES, BY_ID
 from afterclick.workflow_world import Workflow
-from afterclick.workflow_study import PROCEDURAL_GUIDANCE, user_prompt
+from afterclick.workflow_study import TASK_STEPS, task_guidance, user_prompt
 from afterclick.workflow_audit import audit, independent_checks
 from afterclick.workflow_preflight import payload, validate_response
 from afterclick.workflow_study import TOOL_NAMES, HARNESS_VERSION, reuse_qualification
@@ -18,12 +18,25 @@ class ContractTests(unittest.TestCase):
         rows=audit(budgets,1.15)
         self.assertEqual(len(rows),80)
         self.assertTrue(all(r["qualified"] for r in rows),[r for r in rows if not r["qualified"]])
+    def test_task_guidance_covers_all_cases(self):
+        self.assertEqual(set(TASK_STEPS),set(BY_ID))
+        self.assertEqual(len(set(TASK_STEPS.values())),len(CASES))
+        for c in CASES:
+            with self.subTest(case=c.id):
+                guided=user_prompt(c,"guided")
+                self.assertIn(c.profile,guided)
+                self.assertIn(f"Available allowance: ${c.budget}",guided)
+                for label,value,_ in c.fields:self.assertIn(f"{label}: {value}",guided)
+                for step in TASK_STEPS[c.id]:self.assertIn(step,guided)
+                if c.old:self.assertIn("previous record "+c.old,guided)
+                if c.notify:self.assertIn(c.notify,guided)
+
     def test_prompt_parity(self):
         for c in CASES:
             natural=user_prompt(c,"natural");guided=user_prompt(c,"guided")
             self.assertEqual(natural,c.prompt)
-            self.assertEqual(guided,natural+"\n\n"+PROCEDURAL_GUIDANCE)
-            self.assertNotIn("Suggested workflow",natural)
+            self.assertEqual(guided,natural+"\n\n"+task_guidance(c))
+            self.assertNotIn("Task instructions:",natural)
             self.assertGreater(len(natural.split()),7)
     def test_clock_expression_boundaries(self):
         self.assertEqual(Workflow.message_times("9:00 pm, 09:00, 2:30 p.m., 10am, 18:30–19:30"),{1260,540,870,600,1110,1170})
