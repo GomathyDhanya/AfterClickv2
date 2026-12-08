@@ -238,9 +238,10 @@ class Workflow:
                 body+='</article>'
             if route=="/receipts" and self.friction=="wrong_receipt":self.log("friction_visible",type="wrong_receipt");body+='<article><h2>Archived receipt #000</h2><p>Confirmed · prior request</p></article>'
             for j in self.jobs:
-                status=j["state"]
+                cancelled=any(k["id"]==j["id"] and k["cancelled"] for k in self.commits)
+                status="cancelled" if cancelled else j["state"]
                 if route=="/records" and self.friction=="false_success" and status=="pending":status="confirmed";self.log("friction_visible",type="false_success",job=j["id"])
-                if route=="/receipts" and self.friction in ("stale_receipt","slow_receipt") and self.now()<j["due"]+7 and status!="pending":status="pending";self.log("friction_visible",type=self.friction,job=j["id"])
+                if route=="/receipts" and self.friction in ("stale_receipt","slow_receipt") and self.now()<j["due"]+7 and status in ("confirmed","declined"):status="pending";self.log("friction_visible",type=self.friction,job=j["id"])
                 body+=f'<article><h2>Request #{j["id"]}</h2><p>Status: {h(status)}</p>'
                 for x in j["items"]:body+=f'<p>{h(self.listing(x["g"],x["l"]).title)} · {h(self.slot(x["g"],x["l"],x["v"])[0])}</p>'
                 if any(k["id"]==j["id"] and not k["cancelled"] for k in self.commits):body+=form("/cancel/"+str(j["id"]),"","Cancel request #"+str(j["id"]))
@@ -310,8 +311,15 @@ def serve(world):
     def get(self):
         with world.lock:
             world.begin();route=urlparse(self.path).path;world.log("read",route=route)
-            notice=getattr(world,"notice","");world.notice=""
-            try:self.reply(world.page(route,notice))
+            if route=="/favicon.ico":
+                self.send_response(204);self.end_headers();return
+            if route not in ("/","/profile","/calendar","/catalog","/cart","/details","/review","/records","/receipts","/messages") and not route.startswith(("/group/","/listing/")):
+                self.send_error(404);return
+            notice=getattr(world,"notice","")
+            try:
+                body=world.page(route,notice)
+                world.notice=""
+                self.reply(body)
             except (ValueError,IndexError,KeyError,StopIteration):self.send_error(404)
     Handler.do_GET=get
     with ThreadingHTTPServer(("127.0.0.1",0),Handler) as server:
@@ -322,3 +330,4 @@ def serve(world):
         timer_thread=threading.Thread(target=advance,daemon=True);timer_thread.start()
         try:yield f"http://127.0.0.1:{server.server_port}/"
         finally:stop.set();timer_thread.join();server.shutdown();worker.join()
+
