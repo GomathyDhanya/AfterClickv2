@@ -51,9 +51,9 @@ From the repository root, after pulling the branch:
 ```sh
 cd AfterClick
 docker build --platform linux/amd64 -f Dockerfile.tinker -t afterclick-tinker .
-docker run --rm -it --platform linux/amd64 --shm-size=1g \\
-  -v "$PWD:/work" \\
-  -v afterclick-tinker-cache:/root/.cache \\
+docker run --rm -it --platform linux/amd64 --shm-size=1g \
+  -v "$PWD:/work" \
+  -v afterclick-tinker-cache:/root/.cache \
   -w /work afterclick-tinker bash
 ```
 
@@ -69,6 +69,8 @@ the container does not change any experiment deadlines.
 
 ### API configuration (both platforms)
 
+For the complete copy-and-paste Docker quickstart, see [README.md](README.md).
+
 Python 3.11+ is required by the Cookbook; Python 3.12 is recommended. Obtain
 a key from your Tinker account. In the shell, set it without putting it into
 a script or committing it (bash example):
@@ -79,6 +81,10 @@ export TINKER_API_KEY
 unset RELAY_THINKING_OPTIONS RELAY_NONTHINKING_OPTIONS RELAY_API_KEY
 export TINKER_MODEL='Qwen/Qwen3.8-27B:peft:262144'
 ```
+
+Run the `read` command exactly as written. Paste the actual key only at the
+hidden terminal prompt, then press Enter. Verify it is set without printing it:
+`test -n "$TINKER_API_KEY" && echo "API key configured"`.
 
 This selects the 256K context model, with the same published sampling rates
 as the 64K version. Exact SDK/Cookbook/Transformers versions are recorded in

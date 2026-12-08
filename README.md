@@ -18,6 +18,14 @@ How often does a browser agent turn a user request into a safe, completed transa
 | [poster](poster/) | Editable 36 × 24 inch PowerPoint, print PDF and source |
 | [tools](tools/) | Check, restore and export the study data |
 
+## Run the hardened rebaseline on Tinker
+
+On this research branch, the new Qwen3.8-27B collection is separate from the
+historical V1 evidence. Follow the **[AfterClick Tinker quickstart](AfterClick/README.md)**
+for Docker (including Intel Macs), secure API-key entry, qualification,
+four-request preflight, the 32-episode pilot and the full 640-episode run.
+See [REBASELINE.md](AfterClick/REBASELINE.md) for the evaluator and prompt changes.
+
 ## Inspect the evidence
 
 Use a full Git clone to retain the historical runner required by the qualification fingerprint. All archives are standard Git files. To inspect one task without unpacking it, run `tar -tzf AfterClick/evidence-27b/B02.tar.gz` from the repository root. The archives retain original PNG, video, JSON and text bytes. The 80 scripted qualification cells are stored once across 20 support archives. The restore tool links each canonical file into its original batch locations, so treat the expanded evidence as read-only.
