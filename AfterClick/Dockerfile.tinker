@@ -1,0 +1,15 @@
+# CPU-only Linux environment for native Tinker inference; no model weights.
+FROM python:3.12-slim-bookworm
+ENV PYTHONUNBUFFERED=1 \
+    PIP_DISABLE_PIP_VERSION_CHECK=1 \
+    PLAYWRIGHT_BROWSERS_PATH=/ms-playwright
+WORKDIR /opt/afterclick
+COPY requirements.txt requirements-tinker.txt ./
+# Preinstall the CPU wheel to avoid pulling a CUDA runtime.
+RUN python -m pip install --no-cache-dir --upgrade pip \
+ && python -m pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cpu "torch>=2.10" \
+ && python -m pip install --no-cache-dir -r requirements-tinker.txt \
+ && python -m pip check \
+ && python -m playwright install --with-deps chromium
+WORKDIR /work
+CMD ["bash"]

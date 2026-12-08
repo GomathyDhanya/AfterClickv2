@@ -9,6 +9,26 @@ one-tool-per-turn evaluator are not changed.
 
 ## 1. Install and configure
 
+### Platform check (especially Intel Macs)
+
+The native SDK is available for macOS x86-64, but the Cookbook's required
+`tml-renderers` package currently has Linux x86-64, Linux ARM64 and macOS
+ARM64 wheels, not macOS x86-64. Changing Python versions or loosening the
+Cookbook bound does not fix this. On macOS, check the actual hardware and
+Python architecture:
+
+```sh
+uname -m
+sysctl -n hw.optional.arm64 2>/dev/null || true
+python -c 'import platform; print(platform.machine())'
+```
+
+If the hardware is Apple Silicon but Python reports x86_64, use a native
+ARM64 Python 3.12 environment (not a Rosetta terminal). If the Mac is Intel,
+use the Linux container below; do not force-install missing dependencies.
+
+### Native installation (supported platforms)
+
 From the repository root:
 
 ```sh
@@ -22,6 +42,32 @@ python -m pip install -r requirements-tinker.txt
 python -m playwright install chromium
 python -m unittest discover -s tests
 ```
+
+### Intel macOS: Linux CPU container
+
+Install and start Docker Desktop (or a compatible Linux Docker engine).
+From the repository root, after pulling the branch:
+
+```sh
+cd AfterClick
+docker build --platform linux/amd64 -f Dockerfile.tinker -t afterclick-tinker .
+docker run --rm -it --platform linux/amd64 --shm-size=1g \\
+  -v "$PWD:/work" \\
+  -v afterclick-tinker-cache:/root/.cache \\
+  -w /work afterclick-tinker bash
+```
+
+Run all the remaining commands in the container shell, including browser
+qualification, preflight, pilot and full collection. The host-mounted project
+keeps results on your Mac when the container exits. The named cache volume
+retains downloaded tokenizer and processor assets. The image contains CPU
+PyTorch, not CUDA or local model weights. Use the same container for
+qualification and model runs: the Chromium version and host platform affect
+timing, so do not reuse certificates from a different browser environment.
+Container build/download and SDK preflight must be validated locally;
+the container does not change any experiment deadlines.
+
+### API configuration (both platforms)
 
 Python 3.11+ is required by the Cookbook; Python 3.12 is recommended. Obtain
 a key from your Tinker account. In the shell, set it without putting it into

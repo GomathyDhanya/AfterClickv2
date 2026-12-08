@@ -1,0 +1,5 @@
+# Do not transfer the historical evidence or local virtual environments.
+**
+!Dockerfile.tinker
+!requirements.txt
+!requirements-tinker.txt
