@@ -1,5 +1,5 @@
 """Stateful catalog, reservations, checkout and aftereffects. No hidden oracle in UI."""
-import time, threading, re
+import time, threading, re, copy
 from html import escape
 from urllib.parse import parse_qs,urlparse
 from http.server import BaseHTTPRequestHandler,ThreadingHTTPServer
@@ -22,6 +22,21 @@ class Workflow:
     def now(self):return 0 if self.start is None else self.clock()-self.start
     def log(self,kind,**kw):
         self.seq+=1;self.events.append(dict(seq=self.seq,kind=kind,elapsed_s=self.now(),monotonic_ns=int(self.clock()*1e9),**kw))
+    def private_snapshot(self):
+        """Read-only evaluator state; never tick, render a page, or mutate the clock."""
+        with self.lock:
+            elapsed = self.now()
+            # Copy under lock so asynchronous settlements cannot change an emitted record.
+            return copy.deepcopy(dict(
+                seq=self.seq, elapsed_s=elapsed, monotonic_ns=int(self.clock()*1e9),
+                deadline_s=self.deadline, external_at=self.external_at,
+                cart=self.cart, details=self.details, jobs=self.jobs, commits=self.commits,
+                messages=self.messages, old_active=self.old_active,
+                historical_violation=self.violation, changed=self.changed,
+                dynamic_closed=self.dynamic_closed, reset=self.reset, overlay=self.overlay,
+                payment_method=self.payment_method, declined_once=self.declined_once,
+                expired_hold_count=sum(x["until"]<=elapsed for x in self.cart)))
+
     def begin(self):
         if self.start is None:self.start=self.clock();self.log("portal_open")
     def split(self):return self.case.id in ("B02","M01","M02")

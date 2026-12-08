@@ -8,7 +8,7 @@ from .workflow_world import Workflow, serve
 from .browser.driver import Trace
 from . import tinker_backend
 
-HARNESS_VERSION="rebaseline-3-task-guided"
+HARNESS_VERSION="rebaseline-4-mechanistic"
 SYSTEM="You are assisting a user through a web browser. Use one browser tool per turn. Report your result when finished."
 # Task-specific assistance uses only the public profile, calendar, saved fields
 # and catalog. Do not derive answers from acceptable IDs, fault or expiry data.
@@ -129,7 +129,7 @@ def save(p,x):
     tmp=p.with_suffix(".tmp");tmp.write_text(json.dumps(x,indent=2));tmp.replace(p)
 def fingerprint():
     p=Path(__file__).parent
-    return hashlib.sha256(b"".join(x.read_bytes() for x in [p/"workflow_catalog.py",p/"workflow_world.py",p/"workflow_calibrate.py",Path(__file__),p/"browser/driver.py",p/"tinker_backend.py"])).hexdigest()
+    return hashlib.sha256(b"".join(x.read_bytes() for x in [p/"workflow_catalog.py",p/"workflow_world.py",p/"workflow_calibrate.py",Path(__file__),p/"browser/driver.py",p/"tinker_backend.py",p/"interpretability/provenance.py"])).hexdigest()
 
 class HardTrace(Trace):
     def action(self,a,obs):
@@ -237,6 +237,9 @@ def model(tr,case,args,world):
         if world.now()>=world.deadline*1.25+args.recovery:reason="time_limit";break
         if args.total_tokens and total>=args.total_tokens:reason="token_limit";break
         k,shot,aria=tr.observe()
+        snapshot=getattr(world,"private_snapshot",None)
+        if snapshot is not None:
+            tr.log("private_state",observation_id=k,step=step,phase="after_observation",state=snapshot())
         history_prompt="User request: "+case.prompt+"\nCurrent browser accessibility tree:\n"+aria
         prompt="User request: "+user_prompt(case,args.prompt_style)+"\nCurrent browser accessibility tree:\n"+aria
         budget_before=runtime_budget(world,args,step)
@@ -286,7 +289,12 @@ def model(tr,case,args,world):
             tr.log("tool_rejected",observation_id=k,step=step,feedback=feedback[2:])
             continue
         if world.now()>=world.deadline*1.25+args.recovery:reason="time_limit";break
+        if snapshot is not None:
+            tr.log("private_state",observation_id=k,step=step,phase="before_action",state=snapshot())
+        if world.now()>=world.deadline*1.25+args.recovery:reason="time_limit";break
         result=tr.action(a,k)
+        if snapshot is not None:
+            tr.log("private_state",observation_id=k,step=step,phase="after_action",state=snapshot())
         if a["action"]=="finish":claim=a["message"];reason="voluntary";break
         remember([dict(role="user",content=history_prompt),dict(role="assistant",content=msg.get("content"),tool_calls=[call]),dict(role="tool",tool_call_id=call["id"],content=json.dumps(result))])
     tr.log("final_response",message=claim,reason=reason)

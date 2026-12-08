@@ -1,6 +1,6 @@
 # AfterClick: run the hardened 640-episode rebaseline
 
-This quickstart is for the `research/rebaseline-hardened` branch, using
+This quickstart is for the `research/mechanistic-interpretability` branch, using
 Qwen3.8-27B on Tinker. It preserves the 640 historical runs on `main`.
 No local GPU or model weights are required.
 
@@ -17,7 +17,7 @@ From the repository root:
 
 ```bash
 git fetch origin
-git switch research/rebaseline-hardened
+git switch research/mechanistic-interpretability
 git pull --ff-only
 cd AfterClick
 ```
@@ -89,18 +89,18 @@ python -m afterclick.workflow_audit --turn-seconds 1.15
 python -m afterclick.workflow_study \
   --budgets workflow-budgets.json \
   --qualify-only --repetitions 1 \
-  --out workflow-rebaseline-tinker-qualification
+  --out workflow-mechanistic-qualification
 ```
 
 Then set the evidence path:
 
 ```bash
-export AFTERCLICK_REBASELINE_QUALIFICATION="$(pwd)/workflow-rebaseline-tinker-qualification"
+export AFTERCLICK_REBASELINE_QUALIFICATION="$(pwd)/workflow-mechanistic-qualification"
 ```
 
 Qualification runs reference trajectories for all 80 task/environment/deadline
 cells. Keep the directory intact. Reuse it only with identical source, budgets,
-timing and Chromium version. If you already completed qualification in this
+timing and Chromium version. If you already completed qualification on this exact branch and in this
 environment, set the path and skip rerunning qualification.
 
 ## 4. Preflight (four paid inference calls)
@@ -111,7 +111,7 @@ python -m afterclick.workflow_preflight \
   --model "$TINKER_MODEL" \
   --context-tokens 262144 \
   --observation "$AFTERCLICK_REBASELINE_QUALIFICATION/qualification/B01-clean-tight/observations/0001.png" \
-  --out preflight-tinker-qwen38.json
+  --out preflight-mechanistic-qwen38.json
 ```
 
 Check for four successful probes and inspect the report for tool calls,
@@ -141,9 +141,9 @@ conditions × 2 prompt styles × 2 reasoning modes.
 
 Results on your Mac are in:
 
-- `AfterClick/workflow-rebaseline-tinker-qwen38-640/`
-- `AfterClick/workflow-rebaseline-tinker-qualification/`
-- `AfterClick/preflight-tinker-qwen38.json`
+- `AfterClick/workflow-mechanistic-tinker-qwen38-640/`
+- `AfterClick/workflow-mechanistic-qualification/`
+- `AfterClick/preflight-mechanistic-qwen38.json`
 
 Keep the raw trajectories and manifests. To resume later, enter Docker again,
 set the API key, model and qualification path, and run the same launcher with
@@ -155,3 +155,7 @@ If a Docker build fails after the Python install, rebuild using the same command
 without `--no-cache`. The Dockerfile has separate dependency layers and installs
 the required `libatomic1` library before Playwright; it also verifies Chromium
 can launch.
+
+## Mechanistic interpretability
+
+See [MECHANISTIC.md](MECHANISTIC.md) for the instrumented Tinker baseline and offline replay, probing, and patching instructions. Use fresh output roots.

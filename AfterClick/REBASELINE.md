@@ -99,8 +99,8 @@ any model calls:
 ```sh
 python -m afterclick.workflow_study \
   --budgets workflow-budgets.json --qualify-only --repetitions 1 \
-  --out workflow-rebaseline-task-guided-qualification
-export AFTERCLICK_REBASELINE_QUALIFICATION="$(pwd)/workflow-rebaseline-task-guided-qualification"
+  --out workflow-mechanistic-qualification
+export AFTERCLICK_REBASELINE_QUALIFICATION="$(pwd)/workflow-mechanistic-qualification"
 ```
 
 Keep the qualification directory: its full traces are the supporting evidence.
@@ -133,7 +133,7 @@ Replace the context limit with the server's actual configured capacity.
 
 ```sh
 python -m afterclick.workflow_preflight \
-  --observation workflow-rebaseline-task-guided-qualification/qualification/B01-clean-tight/observations/0001.png \
+  --observation workflow-mechanistic-qualification/qualification/B01-clean-tight/observations/0001.png \
   --context-tokens 32768 --out preflight.json
 ```
 

@@ -11,6 +11,7 @@ import time
 import uuid
 from functools import lru_cache
 from importlib.metadata import version
+from .interpretability.provenance import capture_prompt, capture_logprobs, renderer_provenance
 
 BASE_MODEL = "Qwen/Qwen3.8-27B"
 DEFAULT_MODEL = BASE_MODEL + ":peft:262144"
@@ -129,6 +130,7 @@ class TinkerBackend:
         self.params = tinker.SamplingParams
         tokenizer = get_tokenizer(BASE_MODEL)
         processor = get_image_processor(BASE_MODEL)
+        self.provenance = renderer_provenance(tokenizer, processor)
         self.renderers = {
             effort: renderers.get_renderer(name, tokenizer, image_processor=processor,
                                            model_name=BASE_MODEL)
@@ -176,6 +178,9 @@ class TinkerBackend:
         else:
             parse_error = None
         response = normalize_response(self.model, RENDERERS[effort], parsed, clean, seq, prompt_tokens)
+        response["tinker"]["rendered_input"] = capture_prompt(prompt)
+        response["tinker"]["sampled_logprobs"] = capture_logprobs(seq)
+        response["tinker"]["renderer_provenance"] = getattr(self, "provenance", None)
         if parse_error:
             response["tinker"]["parse_error"] = parse_error
         return response

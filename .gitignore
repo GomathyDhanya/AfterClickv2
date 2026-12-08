@@ -30,3 +30,10 @@ __pycache__/
 /AfterClick/workflow-rebaseline-tinker-qwen38-640/
 /AfterClick/workflow-rebaseline-tinker-qualification/
 /AfterClick/preflight-tinker-qwen38.json
+
+# Mechanistic collection and offline activation artifacts
+/AfterClick/workflow-mechanistic-tinker-qwen38-640/
+/AfterClick/workflow-mechanistic-rest-640/
+/AfterClick/workflow-mechanistic-qualification/
+/AfterClick/interpretability-output/
+/AfterClick/preflight-mechanistic-qwen38.json

@@ -9,7 +9,7 @@ tasks=(O03 B01 A01 A03 M02 B02 B03 B04
        R01 R02 R03 R04 O01 O02 O04
        A02 A04 M01 M03 M04)
 configs=(natural-nonthinking natural-thinking guided-nonthinking guided-thinking)
-root="${AFTERCLICK_REBASELINE_ROOT:-workflow-rebaseline-task-guided-640}"
+root="${AFTERCLICK_REBASELINE_ROOT:-workflow-mechanistic-rest-640}"
 if [[ $# -gt 2 ]]; then
   echo "Usage: bash run-rebaseline-640-27b.sh [task] [configuration]" >&2; exit 2
 fi
@@ -45,7 +45,8 @@ protected = [base / p for p in (
     "workflow-final-27b", "workflow-visible-27b", "workflow-countdown-27b",
     "workflow-study-calibrated", "workflow-baseline-v1-640",
     "workflow-rebaseline-640", "workflow-rebaseline-qualification",
-    "workflow-rebaseline-procedural-640", "workflow-rebaseline-task-guided-qualification",
+    "workflow-rebaseline-task-guided-640", "workflow-rebaseline-tinker-qwen38-640",
+    "workflow-rebaseline-tinker-qualification", "workflow-rebaseline-procedural-640", "workflow-rebaseline-task-guided-qualification",
 )]
 if os.getenv("AFTERCLICK_REBASELINE_QUALIFICATION"):
     protected.append(Path(os.environ["AFTERCLICK_REBASELINE_QUALIFICATION"]).resolve())
