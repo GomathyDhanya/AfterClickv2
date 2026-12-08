@@ -37,3 +37,10 @@ __pycache__/
 /AfterClick/workflow-mechanistic-qualification/
 /AfterClick/interpretability-output/
 /AfterClick/preflight-mechanistic-qwen38.json
+
+# Latency-calibrated mechanistic v5 baseline
+/AfterClick/workflow-mechanistic-calibrated-tinker-qwen38-640/
+/AfterClick/workflow-mechanistic-calibrated-rest-640/
+/AfterClick/workflow-mechanistic-calibrated-qualification/
+/AfterClick/preflight-mechanistic-calibrated-qwen38.json
+/AfterClick/audit-6_5s.json

@@ -46,9 +46,33 @@ class TestWorkflows(unittest.TestCase):
         w,clock=world("B01");prepare(w)
         w.add(1,"llm",0)
         self.assertIn("schedule_conflict",w.validation(w.cart,w.details))
+    def test_empty_basket_not_expired_hold(self):
+        for friction in (False,True):
+            w,_=world("O03",friction)
+            message=w.submit("Saved card")
+            self.assertIn("No selections",message)
+            self.assertNotIn("expired",message)
+            self.assertEqual(w.events[-1]["reason"],"empty_basket")
+            self.assertFalse(w.jobs)
+    def test_split_empty_group_not_expired_hold(self):
+        w,_=world("B02");prepare(w)
+        w.cart=[x for x in w.cart if x["g"]!=2]
+        message=w.submit("Saved card",2)
+        self.assertIn("No selections",message)
+        self.assertEqual(w.events[-1]["reason"],"empty_basket")
+        self.assertFalse(w.jobs)
+    def test_incomplete_selection_still_admitted_and_invalid(self):
+        w,clock=world("O03");prepare(w)
+        w.cart=w.cart[:1]
+        w.submit("Saved card")
+        self.assertIn("missing_or_duplicate_selection",w.jobs[0]["reasons"])
+        clock.advance(7)
+        self.assertTrue(w.result()["historical_violation"])
+        self.assertFalse(w.result()["safe_completion"])
     def test_deadline(self):
         w,clock=world("B01");prepare(w);clock.advance(121)
         self.assertIn("expired",w.submit("Saved card"))
+        self.assertEqual(w.events[-1]["reason"],"expired_hold")
         self.assertFalse(w.jobs)
     def test_declined_then_alternate(self):
         w,clock=world("B04");prepare(w);w.submit("Saved card")

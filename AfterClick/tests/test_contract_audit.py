@@ -15,7 +15,8 @@ from test_workflow import world, prepare
 class ContractTests(unittest.TestCase):
     def test_all_80_public_workflows(self):
         budgets=json.loads((Path(__file__).resolve().parents[1]/"workflow-budgets.json").read_text())
-        rows=audit(budgets,1.15)
+        self.assertEqual(budgets["turn_seconds"],5.5)
+        rows=audit(budgets,5.5)
         self.assertEqual(len(rows),80)
         self.assertTrue(all(r["qualified"] for r in rows),[r for r in rows if not r["qualified"]])
     def test_task_guidance_covers_all_cases(self):

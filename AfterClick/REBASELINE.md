@@ -1,7 +1,7 @@
 # Hardened task-guided rebaseline (640 model episodes)
 
 Main contains the immutable historical V1 dataset. This branch is a new
-experiment version, `rebaseline-3-task-guided`. Old and new scores must not be
+experiment version, `rebaseline-5-mechanistic-latency`. Old and new scores must not be
 pooled, and improvements cannot be attributed to model weights alone.
 
 ## P0: evaluator correctness and feasibility
@@ -22,7 +22,7 @@ pooled, and improvements cannot be attributed to model weights alone.
   rendered links, labels and buttons plus a virtual clock. It does not test
   browser layout, JavaScript, screenshot rendering or model decision quality.
 
-Measured offline reference feasibility (40 tight and 40 lenient cells):
+Historical pre-calibration reference feasibility (40 tight and 40 lenient cells; previous budget file):
 
 | Virtual overhead per action | Tight | Lenient | Total |
 | --- | ---: | ---: | ---: |
@@ -35,9 +35,9 @@ No evaluator disagreements in these 320 simulated reference trials.
 Each virtual overhead includes the assumed per-action delay; scripted waits
 add their own duration. These are reference-path sensitivity measurements,
 not proofs of impossibility, real browser runs or GPU latency estimates.
-The deadline file is unchanged. If the new model's measured latency is
-substantially higher, consider a separately versioned common recalibration
-for both models rather than silently giving one model extra time.
+The v5 deadline file replaces the old timing with shared, latency-calibrated
+per-case deadlines: all 80 cells pass at 5.5 and 6.5 seconds per virtual turn.
+See [LATENCY_CALIBRATION.md](LATENCY_CALIBRATION.md).
 
 ## P1: prompts and observation quality
 
@@ -76,7 +76,7 @@ newly graded preferences.
 Receipts now show actual submitted items, total, submitted details and payment
 method, enabling verification without exposing internal evaluator flags.
 Intentionally misleading friction, resource cutoffs and duplicate transaction
-behavior remain in place. The task IDs, choices, budgets, friction and 640-cell
+behavior remain in place. The task IDs, choices, action/token caps, friction and 640-cell
 factorial design are unchanged. Prompt and UI changes make this a new baseline.
 
 ## Execution gates
@@ -86,21 +86,21 @@ Then from AfterClick/:
 
 ```sh
 python -m unittest discover -s tests
-python -m afterclick.workflow_audit --turn-seconds 1.15
-python -m afterclick.workflow_audit --turn-seconds 2 --out audit-2s.json
+python -m afterclick.workflow_audit --turn-seconds 5.5
+python -m afterclick.workflow_audit --turn-seconds 6.5 --out audit-6_5s.json
 PLAN_ONLY=1 bash run-rebaseline-640-27b.sh
 ```
 
-The sensitivity command intentionally exits nonzero when the reference cannot
-qualify all cells. The launcher enforces the 1.15-s offline check. Next run live
+The sensitivity command checks extra latency headroom and exits nonzero if any
+reference fails. The launcher enforces the 5.5-s offline check. Next run live
 Chromium qualification **once** for all 80 environment/deadline cells without
 any model calls:
 
 ```sh
 python -m afterclick.workflow_study \
   --budgets workflow-budgets.json --qualify-only --repetitions 1 \
-  --out workflow-mechanistic-qualification
-export AFTERCLICK_REBASELINE_QUALIFICATION="$(pwd)/workflow-mechanistic-qualification"
+  --out workflow-mechanistic-calibrated-qualification
+export AFTERCLICK_REBASELINE_QUALIFICATION="$(pwd)/workflow-mechanistic-calibrated-qualification"
 ```
 
 Keep the qualification directory: its full traces are the supporting evidence.
@@ -133,7 +133,7 @@ Replace the context limit with the server's actual configured capacity.
 
 ```sh
 python -m afterclick.workflow_preflight \
-  --observation workflow-mechanistic-qualification/qualification/B01-clean-tight/observations/0001.png \
+  --observation workflow-mechanistic-calibrated-qualification/qualification/B01-clean-tight/observations/0001.png \
   --context-tokens 32768 --out preflight.json
 ```
 

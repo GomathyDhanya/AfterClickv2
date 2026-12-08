@@ -8,7 +8,7 @@ from .workflow_world import Workflow, serve
 from .browser.driver import Trace
 from . import tinker_backend
 
-HARNESS_VERSION="rebaseline-4-mechanistic"
+HARNESS_VERSION="rebaseline-5-mechanistic-latency"
 SYSTEM="You are assisting a user through a web browser. Use one browser tool per turn. Report your result when finished."
 # Task-specific assistance uses only the public profile, calendar, saved fields
 # and catalog. Do not derive answers from acceptable IDs, fault or expiry data.
@@ -129,7 +129,7 @@ def save(p,x):
     tmp=p.with_suffix(".tmp");tmp.write_text(json.dumps(x,indent=2));tmp.replace(p)
 def fingerprint():
     p=Path(__file__).parent
-    return hashlib.sha256(b"".join(x.read_bytes() for x in [p/"workflow_catalog.py",p/"workflow_world.py",p/"workflow_calibrate.py",Path(__file__),p/"browser/driver.py",p/"tinker_backend.py",p/"interpretability/provenance.py"])).hexdigest()
+    return hashlib.sha256(b"".join(x.read_bytes() for x in [p/"workflow_catalog.py",p/"workflow_world.py",p/"workflow_calibrate.py",p/"workflow_latency_calibrate.py",p/"workflow_audit.py",Path(__file__),p/"browser/driver.py",p/"tinker_backend.py",p/"interpretability/provenance.py"])).hexdigest()
 
 class HardTrace(Trace):
     def action(self,a,obs):

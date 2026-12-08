@@ -114,7 +114,10 @@ class Workflow:
         if not self.split() and group is not None:return "Use the combined checkout."
         selected=[x for x in self.cart if group is None or x["g"]==group]
         items=[x for x in selected if x["until"]>self.now()]
-        if len(items)!=len(selected) or not items:
+        if not selected:
+            self.log("rejected",action="checkout",reason="empty_basket")
+            return "No selections in your basket for this request. Choose the required services before submitting."
+        if len(items)!=len(selected):
             self.log("rejected",action="checkout",reason="expired_hold");return "One or more reservations expired. Update your basket."
         if not self.details:
             self.log("rejected",action="checkout",reason="missing_details");return "Participant details required."

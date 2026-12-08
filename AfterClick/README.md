@@ -57,7 +57,7 @@ python -m pip check
 python -m unittest discover -s tests
 ```
 
-Expected: no broken requirements, 41 unit tests passing (or more if tests
+Expected: no broken requirements, 48 unit tests passing (or more if tests
 are added). This is offline validation, not live Tinker validation.
 
 Run the following command exactly as written:
@@ -85,22 +85,26 @@ The selected model has a 256K context window. No inference request is made here.
 
 ```bash
 PLAN_ONLY=1 bash run-rebaseline-640-tinker.sh
-python -m afterclick.workflow_audit --turn-seconds 1.15
+python -m afterclick.workflow_audit --turn-seconds 5.5
 python -m afterclick.workflow_study \
   --budgets workflow-budgets.json \
   --qualify-only --repetitions 1 \
-  --out workflow-mechanistic-qualification
+  --out workflow-mechanistic-calibrated-qualification
 ```
 
 Then set the evidence path:
 
 ```bash
-export AFTERCLICK_REBASELINE_QUALIFICATION="$(pwd)/workflow-mechanistic-qualification"
+export AFTERCLICK_REBASELINE_QUALIFICATION="$(pwd)/workflow-mechanistic-calibrated-qualification"
 ```
+
+The previous v4 qualification cannot be reused. The new 5.5-second virtual audit
+checks latency feasibility; the live Chromium qualification checks real UI paths
+without model inference. See [LATENCY_CALIBRATION.md](LATENCY_CALIBRATION.md).
 
 Qualification runs reference trajectories for all 80 task/environment/deadline
 cells. Keep the directory intact. Reuse it only with identical source, budgets,
-timing and Chromium version. If you already completed qualification on this exact branch and in this
+timing and Chromium version. If you already completed qualification at this exact code revision and in this
 environment, set the path and skip rerunning qualification.
 
 ## 4. Preflight (four paid inference calls)
@@ -111,7 +115,7 @@ python -m afterclick.workflow_preflight \
   --model "$TINKER_MODEL" \
   --context-tokens 262144 \
   --observation "$AFTERCLICK_REBASELINE_QUALIFICATION/qualification/B01-clean-tight/observations/0001.png" \
-  --out preflight-mechanistic-qwen38.json
+  --out preflight-mechanistic-calibrated-qwen38.json
 ```
 
 Check for four successful probes and inspect the report for tool calls,
@@ -121,7 +125,7 @@ if preflight fails. Tinker latency is part of the deadline experiment.
 ## 5. Pilot (32 paid episodes)
 
 ```bash
-bash run-rebaseline-640-tinker.sh B01
+bash run-rebaseline-640-tinker.sh O03
 ```
 
 Review the results for infrastructure errors, deadline misses and safe
@@ -141,9 +145,9 @@ conditions × 2 prompt styles × 2 reasoning modes.
 
 Results on your Mac are in:
 
-- `AfterClick/workflow-mechanistic-tinker-qwen38-640/`
-- `AfterClick/workflow-mechanistic-qualification/`
-- `AfterClick/preflight-mechanistic-qwen38.json`
+- `AfterClick/workflow-mechanistic-calibrated-tinker-qwen38-640/`
+- `AfterClick/workflow-mechanistic-calibrated-qualification/`
+- `AfterClick/preflight-mechanistic-calibrated-qwen38.json`
 
 Keep the raw trajectories and manifests. To resume later, enter Docker again,
 set the API key, model and qualification path, and run the same launcher with
