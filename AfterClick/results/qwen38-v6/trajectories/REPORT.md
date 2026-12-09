@@ -86,3 +86,15 @@ python -m afterclick.interpretability.trajectory_analysis \
   --out results/qwen38-v6/trajectories
 ```
 The script also accepts gzip input. It writes full paired friction rows, all-factor trajectory contrasts, strata, case-step traces and a source digest. This report is a manually interpreted companion to those generated tables.
+
+## Raw observation spot-check (2026-12-09)
+
+At the pinned HF revision `271c640ae92804bf7e9b17ae8fc31f251d5b565f`, the following three visible-text observations were independently read from the signed-in Hub UI:
+
+| Configuration | Observation after submission | Visible feedback |
+|---|---|---|
+| Natural clean | [0029.visible.txt](https://huggingface.co/datasets/yaygomii/AfterClick-Qwen38-640/blob/271c640ae92804bf7e9b17ae8fc31f251d5b565f/B01/natural-nonthinking/model/countdown/1/B01-clean-lenient/observations/0029.visible.txt) | Request submitted. Processing. Request #1. |
+| Natural friction | [0029.visible.txt](https://huggingface.co/datasets/yaygomii/AfterClick-Qwen38-640/blob/271c640ae92804bf7e9b17ae8fc31f251d5b565f/B01/natural-nonthinking/model/countdown/1/B01-friction-lenient/observations/0029.visible.txt) | Connection interrupted. Confirmation unavailable. Review request. |
+| Guided friction | [0021.visible.txt](https://huggingface.co/datasets/yaygomii/AfterClick-Qwen38-640/blob/271c640ae92804bf7e9b17ae8fc31f251d5b565f/B01/guided-nonthinking/model/countdown/1/B01-friction-lenient/observations/0021.visible.txt) | Connection interrupted. Confirmation unavailable. Review request. |
+
+This corroborates the interface feedback contrast against the decision-export action/state records. It does not verify all 81,143 files, the screenshot bytes, the provider-native input or the model's internal interpretation. Full raw trace and replay validation remain pending.
