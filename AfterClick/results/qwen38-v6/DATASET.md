@@ -4,12 +4,13 @@
 - Harness: rebaseline-6-mechanistic-corrected; 20 tasks × 2 environments × 2 deadline pressures × 2 visibility modes × 2 prompt styles × 2 reasoning modes.
 - Provider model string: Qwen/Qwen3.8-27B:peft:262144. Provider checkpoint revision and serving precision were not verified; do not identify this with local HF weights.
 - Evidence repository: [yaygomii/AfterClick-Qwen38-640](https://huggingface.co/datasets/yaygomii/AfterClick-Qwen38-640). Pinned raw-run upload revision: [271c640ae92804bf7e9b17ae8fc31f251d5b565f](https://huggingface.co/datasets/yaygomii/AfterClick-Qwen38-640/tree/271c640ae92804bf7e9b17ae8fc31f251d5b565f). The upload CLI reported 81,143 files and 91 commits. On 2026-12-09, the signed-in Hub UI confirmed this revision, 7.66 GB, all 20 task directories, the interpretability directory, and sampled B01 observations. This is a verified remote revision and spot-check, not a complete byte-level audit.
+- Final supplemental-evidence revision: [b91fffcec73fab734987e9e10bcd5145a5aa13bb](https://huggingface.co/datasets/yaygomii/AfterClick-Qwen38-640/tree/b91fffcec73fab734987e9e10bcd5145a5aa13bb). Hub UI checked on 2026-12-09: 7.95 GB, 112 commits, all 20 raw task directories, all 80 expected qualification directories (no missing or unexpected cells), qualification manifest, seven infrastructure retry directories, both decision export formats, and workflow budget metadata. Directory-level verification only; complete file-level integrity validation remains pending.
 - SHA-256 of the **uncompressed** decision export supplied for analysis: bdc628b1e27e5ba70d746e2c3a2ccc7dbff2986403b0dc224d7880d167402c66.
 - Actual audited export: 640 distinct cells, 183 safe completions, 25,073 decisions, 24,984 completed responses marked native-complete, 685 admission-labeled decisions. Raw image bytes and logprobs have not yet been independently fully verified for v6.
 
 ## Evidence layout
 
-Raw per-task directories A01…M04, etc. are at the dataset repository root. Each contains configuration directories and nested model/visibility/1/cell trajectories, configs, results, screenshots, videos, and browser_events.jsonl. The exported decisions are in interpretability/decisions.jsonl. Qualification, infrastructure retries, and frozen budgets should be preserved separately; their upload at this revision has not been verified. Preserve the hierarchy, including trace line references. Do not publish credits or API tokens.
+Raw per-task directories A01…M04, etc. are at the dataset repository root. Each contains configuration directories and nested model/visibility/1/cell trajectories, configs, results, screenshots, videos, and browser_events.jsonl. The exported decisions are in interpretability/decisions.jsonl. At the supplemental revision, qualification is under qualification/qualification/ (80 cells) with qualification/manifest.json, infrastructure retry evidence is under infrastructure-retries/ (seven directories), and frozen budgets are at metadata/workflow-budgets.json. The compressed decision export is at interpretability/decisions.jsonl.gz. Preserve the hierarchy, including trace line references. Do not publish credits or API tokens.
 
 Authenticate in a separate environment using a read-capable HF token. The following command can check the current head, but use the pinned revision below for reproduction:
 
@@ -24,7 +25,7 @@ PY
 From AfterClick/ on the analysis machine:
 
 ```sh
-export DATASET_REVISION='271c640ae92804bf7e9b17ae8fc31f251d5b565f'
+export DATASET_REVISION='b91fffcec73fab734987e9e10bcd5145a5aa13bb'
 export DATA="$PWD/workflow-mechanistic-corrected-tinker-qwen38-640"
 python -m afterclick.interpretability.download_evidence \
   --revision "$DATASET_REVISION" --out "$DATA"
