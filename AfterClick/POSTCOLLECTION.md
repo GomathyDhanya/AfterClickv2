@@ -8,6 +8,29 @@ See [results/qwen38-v6/DATASET.md](results/qwen38-v6/DATASET.md). If raw traces 
 
 The export contains 6,848 protocol rejections concentrated in A02, B03, M02 and M03. Actual errors and raw responses must be inspected before attributing them to the model. Forensics emits rejection category, finish reason, tool count/names, parse status, recoverability and original line references without copying prompt text. Do not silently fix protocol outputs or discard failed tasks. Review repeated errors and raw tool calls before proceeding.
 
+## Task-cluster uncertainty and figures (CPU)
+
+Install numpy and matplotlib in the CPU environment, not the GPU stack. The
+committed 640-episode CSV is sufficient; do not resample individual decisions
+or episodes as independent observations.
+
+```sh
+python -m pip install numpy matplotlib
+python -m afterclick.interpretability.statistics \
+  --episodes results/qwen38-v6/episode_results.csv \
+  --out interpretability-output/statistics
+```
+
+The script resamples the 20 task clusters with replacement (10,000 draws,
+seed 42), keeping all 32 factorial cells of each selected task together.
+It exports 95% percentile intervals for rates, balanced paired factor
+contrasts and friction-related harms per episode; it also saves PDF/PNG/SVG
+versions of two figures. These are exploratory task-heterogeneity intervals
+for this task collection, not independent-episode confidence intervals,
+proof of generalization to a random task population, or repeated-seed
+uncertainty. See [the committed table](results/qwen38-v6/statistics/task_cluster_intervals.csv).
+No multiple-comparison correction has been applied.
+
 ## GPU gate 1: validate faithful local replay
 
 Use a Linux CUDA machine, ideally ≥80 GB GPU memory for BF16 27B, or a suitable multi-GPU machine. The weights alone require ~54 GB in BF16. This path has NOT been executed against the model yet. Install the GPU requirements and authenticate for HF separately; do not modify the original Intel Docker environment.

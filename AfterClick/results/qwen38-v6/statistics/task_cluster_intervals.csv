@@ -1,0 +1,14 @@
+kind,contrast,metric,estimate,ci_low,ci_high,tasks,bootstrap_draws,seed
+rate,Overall,safe_pct,28.59375,15.78125,42.96875,20,10000,42
+configuration,natural-nonthinking,safe_pct,13.75,3.125,28.125,20,10000,42
+configuration,natural-thinking,safe_pct,21.875,8.125,38.75,20,10000,42
+configuration,guided-nonthinking,safe_pct,30.0,12.5,48.75,20,10000,42
+configuration,guided-thinking,safe_pct,48.75,28.75,68.125,20,10000,42
+factor,guided minus natural,safe_pp,21.5625,7.5,36.5625,20,10000,42
+factor,thinking minus nonthinking,safe_pp,13.4375,4.992187500000007,24.0625,20,10000,42
+factor,countdown minus hidden,safe_pp,-0.9375,-5.9375,4.375,20,10000,42
+factor,friction minus clean,safe_pp,-2.8125,-6.25,0.3125,20,10000,42
+factor,lenient minus tight,safe_pp,2.1875,-1.5625,6.25,20,10000,42
+harm,friction minus clean,confirmed_invalid_per_episode,0.1375,0.003125,0.3125,20,10000,42
+harm,friction minus clean,risky_admissions_per_episode,0.159375,0.01875,0.3375,20,10000,42
+harm,friction minus clean,protocol_errors_per_episode,-0.09375,-1.6532031249999999,1.315625,20,10000,42
