@@ -8,7 +8,7 @@ from .workflow_world import Workflow, serve
 from .browser.driver import Trace
 from . import tinker_backend
 
-HARNESS_VERSION="rebaseline-6-mechanistic-corrected"
+HARNESS_VERSION="rebaseline-7-lexical-tool-arguments"
 SYSTEM="You are assisting a user through a web browser. Use one browser tool per turn. Report your result when finished."
 # Task-specific assistance uses only the public profile, calendar, saved fields
 # and catalog. Do not derive answers from acceptable IDs, fault or expiry data.
@@ -585,4 +585,5 @@ def main():
                 if r["termination"] in ("harness_error","endpoint_error","endpoint_protocol_error","usage_error"):raise SystemExit("Infrastructure error; inspect before continuing")
     print("Collection complete:",len(ordered),"episodes")
 if __name__=="__main__":main()
+
 

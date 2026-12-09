@@ -4,6 +4,8 @@ This quickstart is for the `research/mechanistic-interpretability` branch, using
 Qwen3.8-27B on Tinker. It preserves the 640 historical runs on `main`.
 No local GPU or model weights are required.
 
+For the v7 lexical tool-argument correction and required offline gate, see [LEXICAL_TOOL_ARGUMENTS.md](LEXICAL_TOOL_ARGUMENTS.md). The original v6 baseline is frozen. Operators with existing v6 data should run that offline audit **before any paid inference**.
+
 For the v6 evaluator and deadline fixes, see [CORRECTNESS.md](CORRECTNESS.md).
 For experiment details and the REST/Modal alternative, see [REBASELINE.md](REBASELINE.md).
 For native ARM64/Linux installation, adapter details and limitations, see [TINKER.md](TINKER.md).
@@ -90,16 +92,16 @@ python -m afterclick.workflow_audit --turn-seconds 5.5
 python -m afterclick.workflow_study \
   --budgets workflow-budgets.json \
   --qualify-only --repetitions 1 \
-  --out workflow-mechanistic-corrected-qualification
+  --out workflow-lexical-v7-qualification
 ```
 
 Then set the evidence path:
 
 ```bash
-export AFTERCLICK_REBASELINE_QUALIFICATION="$(pwd)/workflow-mechanistic-corrected-qualification"
+export AFTERCLICK_REBASELINE_QUALIFICATION="$(pwd)/workflow-lexical-v7-qualification"
 ```
 
-Previous v4 and v5 qualifications cannot be reused. The new 5.5-second virtual audit
+Previous v4, v5 and v6 qualifications cannot be reused. The new 5.5-second virtual audit
 checks latency feasibility; the live Chromium qualification checks real UI paths
 without model inference. See [LATENCY_CALIBRATION.md](LATENCY_CALIBRATION.md).
 
@@ -116,23 +118,25 @@ python -m afterclick.workflow_preflight \
   --model "$TINKER_MODEL" \
   --context-tokens 262144 \
   --observation "$AFTERCLICK_REBASELINE_QUALIFICATION/qualification/B01-clean-tight/observations/0001.png" \
-  --out preflight-mechanistic-corrected-qwen38.json
+  --out preflight-lexical-v7-qwen38.json
 ```
 
 Check for four successful probes and inspect the report for tool calls,
 reasoning-mode behavior, token usage and latency. Do not start the full run
 if preflight fails. Tinker latency is part of the deadline experiment.
 
-## 5. Pilot (32 paid episodes)
+## 5. Diagnostic pilot (8 paid episodes)
 
 ```bash
-bash run-rebaseline-640-tinker.sh O03
+bash run-rebaseline-640-tinker.sh A02 natural-nonthinking
 ```
 
 Review the results for infrastructure errors, deadline misses and safe
 completion. Do not silently change deadlines or drop failed trials.
 
-## 6. Full experiment (640 episodes, including the pilot)
+## 6. Targeted rebaseline (128 episodes), then full benchmark only if warranted
+
+After the pilot and offline audit pass, follow [LEXICAL_TOOL_ARGUMENTS.md](LEXICAL_TOOL_ARGUMENTS.md) for the four affected tasks. Run the whole benchmark only after reviewing the targeted results. The full v7 baseline is separate from v6.
 
 ```bash
 bash run-rebaseline-640-tinker.sh
@@ -146,9 +150,9 @@ conditions × 2 prompt styles × 2 reasoning modes.
 
 Results on your Mac are in:
 
-- `AfterClick/workflow-mechanistic-corrected-tinker-qwen38-640/`
-- `AfterClick/workflow-mechanistic-corrected-qualification/`
-- `AfterClick/preflight-mechanistic-corrected-qwen38.json`
+- `AfterClick/workflow-lexical-v7-tinker-qwen38-640/`
+- `AfterClick/workflow-lexical-v7-qualification/`
+- `AfterClick/preflight-lexical-v7-qwen38.json`
 
 Keep the raw trajectories and manifests. To resume later, enter Docker again,
 set the API key, model and qualification path, and run the same launcher with

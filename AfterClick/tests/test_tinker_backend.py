@@ -103,6 +103,62 @@ class TinkerTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 parse(b.complete(payload(), 30))
 
+    def test_lexical_restoration_preserves_exact_original_digits(self):
+        for action, field, value, lexical in (
+            ("type", "text", 206, "0206"),
+            ("type", "text", 206.0, "206.00"),
+            ("fill", "text", 206, "206"),
+            ("press", "key", 2, "2"),
+        ):
+            args = {field: value}
+            if action == "fill":
+                args["label"] = "Room number"
+            b = backend(parsed={"content": "", "tool_calls": [make_call(action, args)]})
+            body = "".join(f"<parameter={k}>\n{lexical if k == field else v}\n</parameter>\n"
+                           for k, v in args.items())
+            b.tokenizer = Mock()
+            b.tokenizer.decode.return_value = (
+                f"<tool_call>\n<function={TOOL_NAMES[action]}>\n{body}</function>\n</tool_call>")
+            raw = b.complete(payload(), 30)
+            self.assertEqual(parse(raw)[0][field], lexical)
+            audit = raw["tinker"]["argument_normalization"]
+            self.assertEqual(audit["status"], "restored")
+            self.assertEqual(json.loads(audit["renderer_arguments"]), args)
+            self.assertEqual(json.loads(audit["normalized_arguments"])[field], lexical)
+
+    def test_lexical_restoration_fails_closed(self):
+        for action, field, value, lexical, close in (
+            ("type", "text", 206, "207", True),
+            ("type", "text", 206, "206", False),
+            ("type", "text", 206, "206\nextra", True),
+            ("press", "key", 12, "12", True),
+            ("type", "text", True, "1", True),
+            ("type", "text", None, "0", True),
+            ("type", "text", [], "0", True),
+        ):
+            b = backend(parsed={"content": "", "tool_calls": [make_call(action, {field: value})]})
+            b.tokenizer = Mock()
+            b.tokenizer.decode.return_value = (
+                f"<tool_call><function={TOOL_NAMES[action]}><parameter={field}>{lexical}</parameter></function>"
+                + ("</tool_call>" if close else ""))
+            raw = b.complete(payload(), 30)
+            with self.assertRaises(ValueError):
+                parse(raw)
+
+    def test_lexical_restoration_does_not_repair_multiple_or_numeric_coordinates(self):
+        b = backend(parsed={"content": "", "tool_calls": [
+            make_call("type", {"text": 206}), make_call("type", {"text": 206})]})
+        b.tokenizer = Mock()
+        raw = b.complete(payload(), 30)
+        with self.assertRaises(ValueError):
+            parse(raw)
+        b.tokenizer.decode.assert_not_called()
+        b = backend(parsed={"content": "", "tool_calls": [make_call("click", {"x": "12", "y": 33})]})
+        b.tokenizer = Mock()
+        with self.assertRaises(ValueError):
+            parse(b.complete(payload(), 30))
+        b.tokenizer.decode.assert_not_called()
+
     def test_refuses_missing_image_and_context_overflow_before_sampling(self):
         for b in (backend(image=False), backend(context=5000)):
             with self.assertRaises(ValueError):
@@ -141,3 +197,4 @@ class TinkerTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+

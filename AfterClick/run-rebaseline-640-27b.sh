@@ -9,7 +9,7 @@ tasks=(O03 B01 A01 A03 M02 B02 B03 B04
        R01 R02 R03 R04 O01 O02 O04
        A02 A04 M01 M03 M04)
 configs=(natural-nonthinking natural-thinking guided-nonthinking guided-thinking)
-root="${AFTERCLICK_REBASELINE_ROOT:-workflow-mechanistic-corrected-rest-640}"
+root="${AFTERCLICK_REBASELINE_ROOT:-workflow-lexical-v7-rest-640}"
 if [[ $# -gt 2 ]]; then
   echo "Usage: bash run-rebaseline-640-27b.sh [task] [configuration]" >&2; exit 2
 fi
@@ -47,6 +47,7 @@ protected = [base / p for p in (
     "workflow-rebaseline-640", "workflow-rebaseline-qualification",
     "workflow-rebaseline-task-guided-640", "workflow-rebaseline-tinker-qwen38-640",
     "workflow-rebaseline-tinker-qualification",
+    "workflow-mechanistic-corrected-tinker-qwen38-640", "workflow-mechanistic-corrected-rest-640", "workflow-mechanistic-corrected-qualification",
     "workflow-mechanistic-calibrated-tinker-qwen38-640", "workflow-mechanistic-calibrated-rest-640", "workflow-mechanistic-calibrated-qualification",
     "workflow-mechanistic-tinker-qwen38-640", "workflow-mechanistic-rest-640", "workflow-mechanistic-qualification", "workflow-rebaseline-procedural-640", "workflow-rebaseline-task-guided-qualification",
 )]
@@ -79,4 +80,5 @@ for i in "${!tasks[@]}"; do
       --out "$root/$task/$config" "${extra[@]}"
   done
 done
+
 

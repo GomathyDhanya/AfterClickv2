@@ -88,7 +88,8 @@ class LocalBackend:
         except ValueError:
             parsed,clean={"content":"","tool_calls":[]},False
         raw=normalize_response(self.model_id,RENDERERS[effort],parsed,clean,
-                    SimpleNamespace(tokens=tokens,stop_reason="stop" if stopped else "length"),n)
+                    SimpleNamespace(tokens=tokens,stop_reason="stop" if stopped else "length"),n,
+                    tools=payload["tools"],tokenizer=self.processor.tokenizer)
         # Keep the existing response schema, but do not label local output as Tinker.
         metadata=raw.pop("tinker")
         raw["local_steering"]={**metadata,"revision":self.revision,"alpha":self.alpha,

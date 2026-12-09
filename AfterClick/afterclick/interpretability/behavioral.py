@@ -76,7 +76,8 @@ def analyze(rows):
     expected = set(itertools.product(sorted(BY_ID), STYLES, MODES, VIS, FRICTION, DEADLINES))
     if set(episodes) != expected:
         raise ValueError(f"Factorial coverage mismatch: {len(expected-set(episodes))} missing, {len(set(episodes)-expected)} extra")
-    if versions != {"rebaseline-6-mechanistic-corrected"} or len(models) != 1:
+    if versions not in ({"rebaseline-6-mechanistic-corrected"},
+                        {"rebaseline-7-lexical-tool-arguments"}) or len(models) != 1:
         raise ValueError("Mixed or unexpected collection versions")
     episode_rows, admission_rows = [], []
     all_reasons, missing_counts, protocol_tasks = Counter(), Counter(), Counter()

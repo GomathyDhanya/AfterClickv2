@@ -9,7 +9,9 @@ nonzero serialization and snapshot overhead, so qualify again and use a fresh
 output directory; do not combine the new runs with earlier runs as if they had
 the same timing configuration.
 
-## 1. Collect the behavioral baseline (Tinker)
+## 1. Frozen v6 behavioral baseline (historical instructions)
+
+The commands in this section describe the v6 collection at commit `199680d227262eec1651a38953fe7494e7591a54`, not the current branch. The baseline is already complete. For any new inference use the separate v7 diagnostic workflow in [LEXICAL_TOOL_ARGUMENTS.md](LEXICAL_TOOL_ARGUMENTS.md). Do not recreate or overwrite v6.
 
 From AfterClick/ in your existing Linux Docker environment, with the Tinker key
 already exported. Do not paste the key into a command or commit it.

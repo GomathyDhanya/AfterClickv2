@@ -9,8 +9,9 @@ unset RELAY_THINKING_OPTIONS RELAY_NONTHINKING_OPTIONS RELAY_API_KEY
 export RELAY_SERVING_STACK="Tinker native SamplingClient"
 export RELAY_PRECISION="provider-managed/unknown"
 export RELAY_MODEL_REVISION="${TINKER_MODEL_REVISION:-provider-managed/unknown}"
-export AFTERCLICK_REBASELINE_ROOT="${AFTERCLICK_REBASELINE_ROOT:-workflow-mechanistic-corrected-tinker-qwen38-640}"
+export AFTERCLICK_REBASELINE_ROOT="${AFTERCLICK_REBASELINE_ROOT:-workflow-lexical-v7-tinker-qwen38-640}"
 if [[ "${PLAN_ONLY:-0}" != 1 ]]; then
   : "${TINKER_API_KEY:?Set TINKER_API_KEY in your environment}"
 fi
 exec bash run-rebaseline-640-27b.sh "$@"
+

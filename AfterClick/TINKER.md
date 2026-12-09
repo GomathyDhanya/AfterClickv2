@@ -5,6 +5,7 @@ OpenAI-compatible HTTP API, which does not accept Qwen screenshots). Install
 on a local CPU machine; the Chromium simulator still runs locally. Tinker
 hosts the weights; only tokenizer and image-processing assets are downloaded.
 The historical main branch and one-tool-per-turn evaluator are unchanged.
+See [LEXICAL_TOOL_ARGUMENTS.md](LEXICAL_TOOL_ARGUMENTS.md) for the v7 schema-aware lexical correction and prerequisite offline audit. v6 evidence remains frozen.
 The v6 mechanism branch retains the shared latency-calibrated budgets and
 corrects evaluator and cutoff errors; see [CORRECTNESS.md](CORRECTNESS.md).
 
@@ -99,8 +100,8 @@ PLAN_ONLY=1 bash run-rebaseline-640-tinker.sh
 python -m afterclick.workflow_audit --turn-seconds 5.5
 python -m afterclick.workflow_study \
   --budgets workflow-budgets.json --qualify-only --repetitions 1 \
-  --out workflow-mechanistic-corrected-qualification
-export AFTERCLICK_REBASELINE_QUALIFICATION="$(pwd)/workflow-mechanistic-corrected-qualification"
+  --out workflow-lexical-v7-qualification
+export AFTERCLICK_REBASELINE_QUALIFICATION="$(pwd)/workflow-lexical-v7-qualification"
 ```
 
 The plan enumerates 640 episodes. Qualification runs reference browser
@@ -115,7 +116,7 @@ native Tinker and REST modes from this source.
 python -m afterclick.workflow_preflight --backend tinker \
   --model "$TINKER_MODEL" --context-tokens 262144 \
   --observation "$AFTERCLICK_REBASELINE_QUALIFICATION/qualification/B01-clean-tight/observations/0001.png" \
-  --out preflight-mechanistic-corrected-qwen38.json
+  --out preflight-lexical-v7-qwen38.json
 ```
 
 The four calls probe both reasoning modes and zero/eight retained turns.
@@ -136,7 +137,7 @@ bash run-rebaseline-640-tinker.sh B01
 bash run-rebaseline-640-tinker.sh
 ```
 
-Default output: `workflow-mechanistic-corrected-tinker-qwen38-640`. The original REST
+Default output: `workflow-lexical-v7-tinker-qwen38-640`. The original REST
 launcher is still supported. Do not reuse a model-run root for a different
 model, SDK version, reasoning policy, or source. Invalid and partial episodes
 are preserved; inspect the error and use a separate root if necessary rather
