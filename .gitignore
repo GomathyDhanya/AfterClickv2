@@ -50,3 +50,17 @@ __pycache__/
 /AfterClick/workflow-mechanistic-corrected-rest-640/
 /AfterClick/workflow-mechanistic-corrected-qualification/
 /AfterClick/preflight-mechanistic-corrected-qwen38.json
+
+# Local experimental evidence and upload artifacts
+/AfterClick/infrastructure-retries/
+/AfterClick/afterclick-qwen38-analysis.zip
+
+# Local environments and archived experiments
+/AfterClick/.venv-tinker/
+/AfterClick/qualification-retries/
+/AfterClick/v2-audit.json
+/AfterClick/workflow-hidden-27b-v2/
+/AfterClick/workflow-visible-27b-v2/
+/CBD-27B-v0.3.tar.gz
+/CBD-27B-v0.3.zip
+/CBD-27B-v0.3/
