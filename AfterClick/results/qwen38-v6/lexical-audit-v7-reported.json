@@ -1,0 +1,78 @@
+{
+  "provenance": "Operator-reported terminal output, 2026-12-09; original v6 traces audited by v7 code at b3c64a1850d6aac5c00f04eb59f7f1d7e4dd2b90. Not independently rerun here.",
+  "tokenizer_sha256": "4d765ac5a92a75f240af39f9358a09a140216dce113e57754c91042ef8b9e4e8",
+  "counts": {
+    "tokenizer_verified": 6836,
+    "checked": 6836,
+    "strict_parser_accepts": 6836
+  },
+  "by_task": {
+    "A02": {
+      "strict_parser_accepts": 1331
+    },
+    "B03": {
+      "strict_parser_accepts": 1596
+    },
+    "M02": {
+      "strict_parser_accepts": 1459
+    },
+    "M03": {
+      "strict_parser_accepts": 2450
+    }
+  },
+  "unresolved_reasons": {},
+  "original_forensics": {
+    "requests": 25073,
+    "responses": 24984,
+    "verified_images": 24984,
+    "native_responses_without_issues": 24984,
+    "protocol_rejections": 6848,
+    "rejection_categories": {
+      "argument_type": 6836,
+      "incomplete_or_unsupported": 9,
+      "tool_schema": 1,
+      "tool_count": 2
+    }
+  },
+  "examples": [
+    {
+      "trace": "A02/guided-nonthinking/model/countdown/1/A02-clean-lenient/browser_events.jsonl",
+      "response_line": 167,
+      "tool": "browser_fill_field",
+      "renderer_arguments": {
+        "label": "Claim amount",
+        "text": 206
+      },
+      "lexical_value": "206.00",
+      "normalized_arguments": {
+        "label": "Claim amount",
+        "text": "206.00"
+      }
+    },
+    {
+      "trace": "A02/guided-nonthinking/model/countdown/1/A02-clean-lenient/browser_events.jsonl",
+      "response_line": 187,
+      "tool": "browser_type_text",
+      "renderer_arguments": {
+        "text": 206
+      },
+      "lexical_value": "206.00",
+      "normalized_arguments": {
+        "text": "206.00"
+      }
+    },
+    {
+      "trace": "A02/natural-thinking/model/countdown/1/A02-clean-lenient/browser_events.jsonl",
+      "response_line": 305,
+      "tool": "browser_press_key",
+      "renderer_arguments": {
+        "key": 2
+      },
+      "lexical_value": "2",
+      "normalized_arguments": {
+        "key": "2"
+      }
+    }
+  ],
+  "interpretation": "Offline parser acceptance only; not executed actions or counterfactual task success. The remaining 12 non-argument-type rejections were not addressed."
+}

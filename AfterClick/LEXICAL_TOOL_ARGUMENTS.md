@@ -51,6 +51,17 @@ and examples. If any representative format is unresolved, inspect original
 sampled tokens and fix the format support before starting paid trials.
 Acceptance is not proof that the alternate trajectory would finish safely.
 
+## Observed offline validation result (2026-12-09)
+
+The operator ran the audit against the archived v6 traces: all 6,836 type
+rejections were accepted by the strict parser after lexical restoration, with
+6,836 recorded tokenizer fingerprint matches and no unresolved reasons.
+See [reported summary and trace examples](results/qwen38-v6/lexical-audit-v7-reported.json).
+The output includes original `206.0` renderer arguments and recovered `206.00`
+text, directly demonstrating a schema/representation mismatch in those calls.
+This is not a rerun of the workflow or a measured improvement in safe completion.
+The twelve other protocol rejections are outside this correction.
+
 ## 2. Fresh qualification and targeted pilot
 
 After the offline audit is satisfactory, configure the Tinker API key as
