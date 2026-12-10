@@ -1,0 +1,6 @@
+factor,low,high,pairs,improved,worsened,both_safe,both_failed,change_pp
+guidance,natural,guided,320,113,9,73,125,32.5
+thinking,nonthinking,thinking,320,69,9,95,147,18.75
+countdown,hidden,countdown,320,19,31,109,161,-3.75
+friction,clean,friction,320,13,19,118,170,-1.875
+deadline,tight,lenient,320,24,12,116,168,3.75
