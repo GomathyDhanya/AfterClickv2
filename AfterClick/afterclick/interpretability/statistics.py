@@ -1,4 +1,4 @@
-"""Descriptive task-cluster bootstrap for the balanced v6 factorial experiment."""
+"""Descriptive task-cluster bootstrap for the balanced factorial experiment."""
 import argparse
 import csv
 import itertools
@@ -99,3 +99,4 @@ def main():
 
 if __name__=="__main__":
     main()
+
