@@ -29,6 +29,7 @@ MANIFEST="$DATA/metadata/baseline-manifest.json"
 python -m afterclick.interpretability.behavioral --decisions "$DECISIONS" --manifest "$MANIFEST" --out "$OUT"
 python -m afterclick.interpretability.statistics --episodes "$OUT/episode_results.csv" --out "$OUT/statistics"
 python -m afterclick.interpretability.trajectory_analysis --decisions "$DECISIONS" --manifest "$MANIFEST" --out "$OUT/trajectories"
+python -m afterclick.interpretability.feedback_figures --steps "$OUT/trajectories/selected_case_steps.csv" --out "$OUT/statistics"
 python -m afterclick.interpretability.feedback_contrasts --root "$DATA" --decisions "$DECISIONS" --manifest "$MANIFEST" --out "$OUT/feedback"
 python -m afterclick.interpretability.forensics --root "$DATA" --decisions "$DECISIONS" --out "$OUT/forensics"
 ```
