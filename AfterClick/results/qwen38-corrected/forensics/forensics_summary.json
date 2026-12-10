@@ -1,0 +1,29 @@
+{
+  "by_task": {
+    "A03": {
+      "incomplete_or_unsupported": 3
+    },
+    "O02": {
+      "tool_count": 1
+    },
+    "O03": {
+      "incomplete_or_unsupported": 4,
+      "tool_count": 1
+    },
+    "O04": {
+      "incomplete_or_unsupported": 1
+    }
+  },
+  "counts": {
+    "native_responses_without_issues": 16476,
+    "protocol_rejections": 10,
+    "requests": 16480,
+    "responses": 16476,
+    "verified_images": 16476
+  },
+  "native_issues": {},
+  "rejection_categories": {
+    "incomplete_or_unsupported": 8,
+    "tool_count": 2
+  }
+}
