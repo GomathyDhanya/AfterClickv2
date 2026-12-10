@@ -1,10 +1,10 @@
-"""Matched trajectory analysis for the frozen v6 decision export; no GPU required."""
+"""Matched trajectory analysis for the pinned decision export; no GPU required."""
 import argparse
 import json
 from collections import defaultdict
 from pathlib import Path
 from .behavioral import (analyze, cell_key, read_decisions, sha256, write_csv,
-                         FACTORS)
+                         FACTORS, load_manifest)
 from ..workflow_catalog import BY_ID
 
 # Illustrative, retrospectively selected cases; never used to estimate rates.
@@ -89,10 +89,10 @@ def steps(case, condition, rr):
                    settled_invalid=r["settled_invalid"],safe=r["episode_safe_completion"])
 
 
-def run(path,out):
+def run(path,out,manifest=None):
     rows=list(read_decisions(path))
     # Reuse established coverage, validity, duplicate-ID and version checks.
-    _,_,_,baseline=analyze(rows)
+    _,_,_,baseline=analyze(rows,manifest)
     ep=defaultdict(list)
     for r in rows:ep[cell_key(r)].append(r)
     for rr in ep.values():rr.sort(key=lambda r:r["step"])
@@ -143,9 +143,11 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--decisions",type=Path,required=True)
     p.add_argument("--out",type=Path,required=True)
+    p.add_argument("--manifest",type=Path)
     a=p.parse_args()
-    print(json.dumps(run(a.decisions,a.out),indent=2))
+    print(json.dumps(run(a.decisions,a.out,load_manifest(a.manifest,a.decisions)),indent=2))
 
 
 if __name__=="__main__":
     main()
+
