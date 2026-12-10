@@ -56,3 +56,17 @@ class CorrectedBaselineTests(unittest.TestCase):
             p=Path(tmp)/"sample.jsonl.gz"
             with gzip.open(p,"wt") as f: f.write(json.dumps(selected[0])+"\n")
             self.assertEqual(list(read_jsonl(p)),[(1,selected[0])])
+
+    def test_probe_covariates(self):
+        try:
+            import numpy as np
+            import sklearn
+        except ImportError:
+            self.skipTest("numpy/sklearn required for probe")
+        from afterclick.interpretability.probe import evaluate
+        rng=np.random.default_rng(42)
+        groups=np.repeat(["A","B","C","D","E"],8)
+        y=np.tile([0,1],20)
+        result=evaluate(rng.normal(size=(40,2,4)),y,groups,controls=rng.normal(size=(40,8)))
+        self.assertTrue(all(len(r["folds"])==5 for r in result))
+        self.assertTrue(all("nonneural_auroc" in f for r in result for f in r["folds"]))
