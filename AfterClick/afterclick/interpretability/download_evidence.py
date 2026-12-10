@@ -16,7 +16,7 @@ def main():
     mode=p.add_mutually_exclusive_group()
     mode.add_argument("--summary-only",action="store_true")
     mode.add_argument("--traces-only",action="store_true",help="All raw browser events and decision export; no loose screenshots")
-    mode.add_argument("--replay-sample",type=int,help="Only raw traces for the four-mode pilot plus this many admission-risk replay decisions")
+    mode.add_argument("--replay-sample",type=int,help="Only traces for the four-record pilot plus this many admission-risk replay decisions (0 = pilot only)")
     a=p.parse_args()
     if not re.fullmatch("[0-9a-f]{40}",a.revision):
         p.error("Specify a full dataset commit SHA")
@@ -35,8 +35,8 @@ def main():
         p.error(f"Dataset revision incomplete: {len(missing)} primary evidence files missing")
     if "interpretability/decisions.jsonl" not in files:
         p.error("Missing exported decisions.jsonl")
-    if a.replay_sample is not None and a.replay_sample < 1:
-        p.error("--replay-sample must be positive")
+    if a.replay_sample is not None and a.replay_sample < 0:
+        p.error("--replay-sample must be nonnegative")
     allow=["interpretability/decisions.jsonl"] if (a.summary_only or a.traces_only or a.replay_sample is not None) else None
     if a.revision == CORRECTED_REVISION:
         if "metadata/baseline-manifest.json" not in files:
