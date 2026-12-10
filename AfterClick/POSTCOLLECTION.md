@@ -1,5 +1,7 @@
 # Post-collection analysis and experimental steering
 
+**Current baseline:** use [the corrected dataset and analysis](results/qwen38-corrected/DATASET.md), [corrected findings](results/qwen38-corrected/REPORT.md), and [staged GPU instructions](CORRECTED_BASELINE_GPU.md). The v6 discussion below is preserved for historical provenance.
+
 The frozen v6 640-episode harness is unchanged. This extension adds only post-collection utilities and an experimental local inference adapter. No new Tinker requests were used. The original behavioral data are not model activations.
 
 ## CPU analysis and forensic gates
@@ -120,3 +122,4 @@ Stop the local server, restart with the same checkpoint and candidate direction 
 ## Validation status
 
 CPU behavioral tables computed from the actual exported dataset. New unit tests cover data integrity, rejection categorization, checkpoint metadata and disjoint steering training. Raw-forensics run on the complete archive, actual GPU activations, GPU replay equivalence and steering efficacy remain pending; no results are invented.
+
