@@ -1,0 +1,16 @@
+{
+  "train_task": "B01",
+  "heldout_task": "A03",
+  "layer": 32,
+  "alphas": [
+    -0.02,
+    -0.01,
+    0,
+    0.01,
+    0.02
+  ],
+  "scale": 51.21630096435547,
+  "model_revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+  "precision": "nf4",
+  "training_pairs": 28
+}

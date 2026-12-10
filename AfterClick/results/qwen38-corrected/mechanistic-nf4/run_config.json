@@ -1,0 +1,19 @@
+{
+  "dataset": "yaygomii/AfterClick-Qwen38-640",
+  "dataset_revision": "064b16ab13d71ecd012383fa3dae5b5c0df2f921",
+  "model": "Qwen/Qwen3.8-27B",
+  "model_revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+  "precision": "nf4",
+  "seed": 42,
+  "stage": "pilot",
+  "sample_size": 256,
+  "allow_local_layout_mismatch": false,
+  "versions": {
+    "torch": "2.11.0+cu130",
+    "transformers": "5.20.2",
+    "bitsandbytes": "0.50.2",
+    "accelerate": "1.15.0"
+  },
+  "gpu": "NVIDIA L4",
+  "replay_renderer": "recorded_native_chunks_v2"
+}

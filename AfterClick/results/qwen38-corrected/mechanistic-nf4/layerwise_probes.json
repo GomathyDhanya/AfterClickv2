@@ -1,0 +1,5122 @@
+[
+  {
+    "layer": 0,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7307692307692308,
+        "real_auroc": 0.7914201183431953,
+        "shuffled_balanced_accuracy": 0.3653846153846154,
+        "shuffled_auroc": 0.4644970414201184,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5576923076923077,
+        "real_auroc": 0.7026627218934911,
+        "shuffled_balanced_accuracy": 0.5961538461538461,
+        "shuffled_auroc": 0.6109467455621301,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.4652777777777778,
+        "real_auroc": 0.47222222222222227,
+        "shuffled_balanced_accuracy": 0.2951388888888889,
+        "shuffled_auroc": 0.3194444444444444,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6893039049235994,
+        "real_auroc": 0.8862478777589134,
+        "shuffled_balanced_accuracy": 0.3938879456706282,
+        "shuffled_auroc": 0.34295415959252973,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6239737274220033,
+        "real_auroc": 0.6338259441707718,
+        "shuffled_balanced_accuracy": 0.5788177339901477,
+        "shuffled_auroc": 0.6403940886699507,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 1,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.6730769230769231,
+        "real_auroc": 0.6834319526627218,
+        "shuffled_balanced_accuracy": 0.4807692307692307,
+        "shuffled_auroc": 0.5044378698224852,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5769230769230769,
+        "real_auroc": 0.6834319526627218,
+        "shuffled_balanced_accuracy": 0.6730769230769231,
+        "shuffled_auroc": 0.6715976331360947,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5520833333333333,
+        "real_auroc": 0.3993055555555556,
+        "shuffled_balanced_accuracy": 0.46875,
+        "shuffled_auroc": 0.5121527777777778,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.7453310696095077,
+        "real_auroc": 0.8115449915110357,
+        "shuffled_balanced_accuracy": 0.6774193548387097,
+        "shuffled_auroc": 0.8726655348047538,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6715927750410509,
+        "real_auroc": 0.7914614121510674,
+        "shuffled_balanced_accuracy": 0.4770114942528736,
+        "shuffled_auroc": 0.4778325123152709,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 2,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7115384615384615,
+        "real_auroc": 0.6775147928994083,
+        "shuffled_balanced_accuracy": 0.5,
+        "shuffled_auroc": 0.5857988165680473,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5384615384615385,
+        "real_auroc": 0.7189349112426037,
+        "shuffled_balanced_accuracy": 0.6923076923076923,
+        "shuffled_auroc": 0.6952662721893491,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.4201388888888889,
+        "real_auroc": 0.3732638888888889,
+        "shuffled_balanced_accuracy": 0.7743055555555556,
+        "shuffled_auroc": 0.6927083333333334,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.7071307300509337,
+        "real_auroc": 0.7113752122241087,
+        "shuffled_balanced_accuracy": 0.2563667232597623,
+        "shuffled_auroc": 0.21561969439728354,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.7906403940886699,
+        "real_auroc": 0.7701149425287357,
+        "shuffled_balanced_accuracy": 0.5788177339901477,
+        "shuffled_auroc": 0.6206896551724138,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 3,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7115384615384616,
+        "real_auroc": 0.6523668639053254,
+        "shuffled_balanced_accuracy": 0.5769230769230769,
+        "shuffled_auroc": 0.5665680473372782,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5769230769230769,
+        "real_auroc": 0.6908284023668639,
+        "shuffled_balanced_accuracy": 0.5961538461538461,
+        "shuffled_auroc": 0.5650887573964497,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.4965277777777778,
+        "real_auroc": 0.53125,
+        "shuffled_balanced_accuracy": 0.6493055555555556,
+        "shuffled_auroc": 0.6302083333333333,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6196943972835314,
+        "real_auroc": 0.6536502546689303,
+        "shuffled_balanced_accuracy": 0.6290322580645161,
+        "shuffled_auroc": 0.8709677419354838,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6609195402298851,
+        "real_auroc": 0.761904761904762,
+        "shuffled_balanced_accuracy": 0.5591133004926109,
+        "shuffled_auroc": 0.5632183908045978,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 4,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7115384615384616,
+        "real_auroc": 0.6627218934911242,
+        "shuffled_balanced_accuracy": 0.38461538461538464,
+        "shuffled_auroc": 0.41272189349112426,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.6153846153846154,
+        "real_auroc": 0.6849112426035503,
+        "shuffled_balanced_accuracy": 0.4807692307692308,
+        "shuffled_auroc": 0.39349112426035504,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.4965277777777778,
+        "real_auroc": 0.5329861111111112,
+        "shuffled_balanced_accuracy": 0.7048611111111112,
+        "shuffled_auroc": 0.6840277777777778,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.5509337860780985,
+        "real_auroc": 0.6112054329371817,
+        "shuffled_balanced_accuracy": 0.5764006791171477,
+        "shuffled_auroc": 0.7351443123938879,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6781609195402298,
+        "real_auroc": 0.7126436781609196,
+        "shuffled_balanced_accuracy": 0.47044334975369456,
+        "shuffled_auroc": 0.5172413793103449,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 5,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.75,
+        "real_auroc": 0.6745562130177515,
+        "shuffled_balanced_accuracy": 0.40384615384615385,
+        "shuffled_auroc": 0.29437869822485213,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.6346153846153846,
+        "real_auroc": 0.7218934911242604,
+        "shuffled_balanced_accuracy": 0.46153846153846156,
+        "shuffled_auroc": 0.43934911242603547,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5104166666666667,
+        "real_auroc": 0.5277777777777778,
+        "shuffled_balanced_accuracy": 0.6875,
+        "shuffled_auroc": 0.6822916666666667,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.5509337860780985,
+        "real_auroc": 0.5755517826825127,
+        "shuffled_balanced_accuracy": 0.5882852292020373,
+        "shuffled_auroc": 0.6926994906621392,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6371100164203612,
+        "real_auroc": 0.7668308702791462,
+        "shuffled_balanced_accuracy": 0.46387520525451564,
+        "shuffled_auroc": 0.46469622331691307,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 6,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7307692307692307,
+        "real_auroc": 0.6937869822485206,
+        "shuffled_balanced_accuracy": 0.4615384615384615,
+        "shuffled_auroc": 0.4644970414201184,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.6346153846153846,
+        "real_auroc": 0.7263313609467456,
+        "shuffled_balanced_accuracy": 0.3269230769230769,
+        "shuffled_auroc": 0.3254437869822485,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5381944444444444,
+        "real_auroc": 0.5434027777777778,
+        "shuffled_balanced_accuracy": 0.5347222222222222,
+        "shuffled_auroc": 0.6302083333333334,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.5772495755517827,
+        "real_auroc": 0.5500848896434635,
+        "shuffled_balanced_accuracy": 0.5925297113752123,
+        "shuffled_auroc": 0.7147707979626485,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6264367816091954,
+        "real_auroc": 0.7208538587848933,
+        "shuffled_balanced_accuracy": 0.45977011494252873,
+        "shuffled_auroc": 0.4926108374384237,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 7,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7884615384615385,
+        "real_auroc": 0.6893491124260356,
+        "shuffled_balanced_accuracy": 0.36538461538461536,
+        "shuffled_auroc": 0.3609467455621302,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5769230769230769,
+        "real_auroc": 0.7056213017751479,
+        "shuffled_balanced_accuracy": 0.3269230769230769,
+        "shuffled_auroc": 0.23076923076923075,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5520833333333333,
+        "real_auroc": 0.5347222222222223,
+        "shuffled_balanced_accuracy": 0.3923611111111111,
+        "shuffled_auroc": 0.45138888888888895,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6358234295415959,
+        "real_auroc": 0.7045840407470289,
+        "shuffled_balanced_accuracy": 0.5764006791171477,
+        "shuffled_auroc": 0.7317487266553481,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.7430213464696223,
+        "real_auroc": 0.8013136288998359,
+        "shuffled_balanced_accuracy": 0.5139573070607553,
+        "shuffled_auroc": 0.5336617405582923,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 8,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.8076923076923077,
+        "real_auroc": 0.6952662721893491,
+        "shuffled_balanced_accuracy": 0.4423076923076923,
+        "shuffled_auroc": 0.35502958579881655,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5769230769230769,
+        "real_auroc": 0.71301775147929,
+        "shuffled_balanced_accuracy": 0.3653846153846154,
+        "shuffled_auroc": 0.18934911242603553,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5381944444444444,
+        "real_auroc": 0.5347222222222222,
+        "shuffled_balanced_accuracy": 0.5034722222222222,
+        "shuffled_auroc": 0.4722222222222223,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.668081494057725,
+        "real_auroc": 0.7249575551782682,
+        "shuffled_balanced_accuracy": 0.533955857385399,
+        "shuffled_auroc": 0.6876061120543294,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6912972085385878,
+        "real_auroc": 0.80623973727422,
+        "shuffled_balanced_accuracy": 0.5180623973727422,
+        "shuffled_auroc": 0.4975369458128079,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 9,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7884615384615385,
+        "real_auroc": 0.7115384615384616,
+        "shuffled_balanced_accuracy": 0.4615384615384615,
+        "shuffled_auroc": 0.4600591715976331,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5769230769230769,
+        "real_auroc": 0.6893491124260355,
+        "shuffled_balanced_accuracy": 0.2692307692307693,
+        "shuffled_auroc": 0.1819526627218935,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5381944444444444,
+        "real_auroc": 0.48263888888888884,
+        "shuffled_balanced_accuracy": 0.4201388888888889,
+        "shuffled_auroc": 0.4965277777777778,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.7147707979626485,
+        "real_auroc": 0.8064516129032258,
+        "shuffled_balanced_accuracy": 0.5882852292020373,
+        "shuffled_auroc": 0.5772495755517827,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.7733990147783252,
+        "real_auroc": 0.8784893267651888,
+        "shuffled_balanced_accuracy": 0.4835796387520525,
+        "shuffled_auroc": 0.4285714285714286,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 10,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7692307692307693,
+        "real_auroc": 0.7352071005917159,
+        "shuffled_balanced_accuracy": 0.4807692307692308,
+        "shuffled_auroc": 0.47337278106508873,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.6153846153846154,
+        "real_auroc": 0.7159763313609467,
+        "shuffled_balanced_accuracy": 0.34615384615384615,
+        "shuffled_auroc": 0.2692307692307693,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5659722222222222,
+        "real_auroc": 0.5034722222222222,
+        "shuffled_balanced_accuracy": 0.42708333333333337,
+        "shuffled_auroc": 0.4982638888888889,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6621392190152802,
+        "real_auroc": 0.7707979626485568,
+        "shuffled_balanced_accuracy": 0.5441426146010186,
+        "shuffled_auroc": 0.533106960950764,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.7668308702791462,
+        "real_auroc": 0.8784893267651888,
+        "shuffled_balanced_accuracy": 0.3949096880131363,
+        "shuffled_auroc": 0.42692939244663386,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 11,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.75,
+        "real_auroc": 0.7248520710059172,
+        "shuffled_balanced_accuracy": 0.38461538461538464,
+        "shuffled_auroc": 0.3831360946745562,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5769230769230769,
+        "real_auroc": 0.7603550295857988,
+        "shuffled_balanced_accuracy": 0.3846153846153846,
+        "shuffled_auroc": 0.378698224852071,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5659722222222222,
+        "real_auroc": 0.49826388888888884,
+        "shuffled_balanced_accuracy": 0.2847222222222222,
+        "shuffled_auroc": 0.4253472222222222,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.7572156196943973,
+        "real_auroc": 0.797962648556876,
+        "shuffled_balanced_accuracy": 0.5967741935483871,
+        "shuffled_auroc": 0.6129032258064516,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.7561576354679802,
+        "real_auroc": 0.8850574712643677,
+        "shuffled_balanced_accuracy": 0.45977011494252873,
+        "shuffled_auroc": 0.43021346469622335,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 12,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7115384615384616,
+        "real_auroc": 0.7455621301775149,
+        "shuffled_balanced_accuracy": 0.4423076923076923,
+        "shuffled_auroc": 0.4245562130177515,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5769230769230769,
+        "real_auroc": 0.7071005917159763,
+        "shuffled_balanced_accuracy": 0.38461538461538464,
+        "shuffled_auroc": 0.34763313609467456,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5520833333333333,
+        "real_auroc": 0.5034722222222222,
+        "shuffled_balanced_accuracy": 0.3958333333333333,
+        "shuffled_auroc": 0.4201388888888889,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.8259762308998302,
+        "real_auroc": 0.8183361629881155,
+        "shuffled_balanced_accuracy": 0.6129032258064516,
+        "shuffled_auroc": 0.7045840407470289,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.7561576354679802,
+        "real_auroc": 0.8899835796387521,
+        "shuffled_balanced_accuracy": 0.5311986863711001,
+        "shuffled_auroc": 0.5517241379310345,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 13,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7307692307692308,
+        "real_auroc": 0.7529585798816568,
+        "shuffled_balanced_accuracy": 0.4230769230769231,
+        "shuffled_auroc": 0.41272189349112426,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5769230769230769,
+        "real_auroc": 0.7041420118343196,
+        "shuffled_balanced_accuracy": 0.42307692307692313,
+        "shuffled_auroc": 0.3831360946745562,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5243055555555556,
+        "real_auroc": 0.5329861111111112,
+        "shuffled_balanced_accuracy": 0.4930555555555556,
+        "shuffled_auroc": 0.4809027777777778,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.634125636672326,
+        "real_auroc": 0.6808149405772496,
+        "shuffled_balanced_accuracy": 0.5543293718166383,
+        "shuffled_auroc": 0.7419354838709677,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.7282430213464697,
+        "real_auroc": 0.8686371100164204,
+        "shuffled_balanced_accuracy": 0.5180623973727422,
+        "shuffled_auroc": 0.46469622331691296,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 14,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7307692307692308,
+        "real_auroc": 0.7603550295857989,
+        "shuffled_balanced_accuracy": 0.4423076923076923,
+        "shuffled_auroc": 0.3890532544378698,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.6153846153846154,
+        "real_auroc": 0.75,
+        "shuffled_balanced_accuracy": 0.5192307692307692,
+        "shuffled_auroc": 0.46597633136094674,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5972222222222222,
+        "real_auroc": 0.5746527777777778,
+        "shuffled_balanced_accuracy": 0.5,
+        "shuffled_auroc": 0.40625,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6239388794567062,
+        "real_auroc": 0.7453310696095076,
+        "shuffled_balanced_accuracy": 0.5806451612903226,
+        "shuffled_auroc": 0.7843803056027165,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.7799671592775042,
+        "real_auroc": 0.8866995073891626,
+        "shuffled_balanced_accuracy": 0.5246305418719212,
+        "shuffled_auroc": 0.4597701149425288,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 15,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7884615384615384,
+        "real_auroc": 0.7633136094674556,
+        "shuffled_balanced_accuracy": 0.4423076923076923,
+        "shuffled_auroc": 0.4644970414201184,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.6346153846153846,
+        "real_auroc": 0.7781065088757396,
+        "shuffled_balanced_accuracy": 0.3846153846153846,
+        "shuffled_auroc": 0.38905325443786976,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5381944444444444,
+        "real_auroc": 0.548611111111111,
+        "shuffled_balanced_accuracy": 0.5868055555555556,
+        "shuffled_auroc": 0.5555555555555556,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.7555178268251272,
+        "real_auroc": 0.7640067911714771,
+        "shuffled_balanced_accuracy": 0.5704584040747028,
+        "shuffled_auroc": 0.5636672325976231,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.7520525451559934,
+        "real_auroc": 0.8899835796387521,
+        "shuffled_balanced_accuracy": 0.4293924466338259,
+        "shuffled_auroc": 0.5172413793103449,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 16,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7884615384615385,
+        "real_auroc": 0.757396449704142,
+        "shuffled_balanced_accuracy": 0.4615384615384615,
+        "shuffled_auroc": 0.4718934911242604,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.6730769230769231,
+        "real_auroc": 0.7855029585798817,
+        "shuffled_balanced_accuracy": 0.40384615384615385,
+        "shuffled_auroc": 0.38757396449704146,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5972222222222222,
+        "real_auroc": 0.6006944444444445,
+        "shuffled_balanced_accuracy": 0.6597222222222222,
+        "shuffled_auroc": 0.6649305555555556,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.7190152801358234,
+        "real_auroc": 0.7928692699490661,
+        "shuffled_balanced_accuracy": 0.634974533106961,
+        "shuffled_auroc": 0.7113752122241087,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.8210180623973727,
+        "real_auroc": 0.896551724137931,
+        "shuffled_balanced_accuracy": 0.5155993431855501,
+        "shuffled_auroc": 0.46141215106732353,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 17,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7884615384615385,
+        "real_auroc": 0.8106508875739644,
+        "shuffled_balanced_accuracy": 0.5576923076923077,
+        "shuffled_auroc": 0.49260355029585795,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7692307692307692,
+        "real_auroc": 0.8387573964497042,
+        "shuffled_balanced_accuracy": 0.3846153846153846,
+        "shuffled_auroc": 0.36686390532544383,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.6145833333333333,
+        "real_auroc": 0.6857638888888888,
+        "shuffled_balanced_accuracy": 0.5208333333333334,
+        "shuffled_auroc": 0.515625,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.7775891341256367,
+        "real_auroc": 0.7640067911714771,
+        "shuffled_balanced_accuracy": 0.566213921901528,
+        "shuffled_auroc": 0.5534804753820034,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.7454844006568144,
+        "real_auroc": 0.8653530377668308,
+        "shuffled_balanced_accuracy": 0.5509031198686372,
+        "shuffled_auroc": 0.632183908045977,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 18,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7884615384615385,
+        "real_auroc": 0.7899408284023668,
+        "shuffled_balanced_accuracy": 0.5576923076923077,
+        "shuffled_auroc": 0.4600591715976331,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7884615384615385,
+        "real_auroc": 0.849112426035503,
+        "shuffled_balanced_accuracy": 0.40384615384615385,
+        "shuffled_auroc": 0.3550295857988166,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.6770833333333333,
+        "real_auroc": 0.7256944444444444,
+        "shuffled_balanced_accuracy": 0.4131944444444444,
+        "shuffled_auroc": 0.48437499999999994,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.7351443123938879,
+        "real_auroc": 0.7758913412563667,
+        "shuffled_balanced_accuracy": 0.5823429541595925,
+        "shuffled_auroc": 0.5466893039049237,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.8037766830870279,
+        "real_auroc": 0.8555008210180624,
+        "shuffled_balanced_accuracy": 0.5788177339901477,
+        "shuffled_auroc": 0.6272577996715928,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 19,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7115384615384616,
+        "real_auroc": 0.7884615384615384,
+        "shuffled_balanced_accuracy": 0.4230769230769231,
+        "shuffled_auroc": 0.41420118343195267,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.6730769230769231,
+        "real_auroc": 0.8106508875739645,
+        "shuffled_balanced_accuracy": 0.4807692307692308,
+        "shuffled_auroc": 0.4171597633136095,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5277777777777778,
+        "real_auroc": 0.5607638888888888,
+        "shuffled_balanced_accuracy": 0.46875,
+        "shuffled_auroc": 0.484375,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.7190152801358234,
+        "real_auroc": 0.7606112054329373,
+        "shuffled_balanced_accuracy": 0.47113752122241087,
+        "shuffled_auroc": 0.5297113752122241,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.7389162561576355,
+        "real_auroc": 0.7996715927750411,
+        "shuffled_balanced_accuracy": 0.41461412151067323,
+        "shuffled_auroc": 0.48275862068965525,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 20,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7307692307692308,
+        "real_auroc": 0.7973372781065089,
+        "shuffled_balanced_accuracy": 0.4807692307692308,
+        "shuffled_auroc": 0.44378698224852065,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7307692307692307,
+        "real_auroc": 0.8210059171597633,
+        "shuffled_balanced_accuracy": 0.4807692307692308,
+        "shuffled_auroc": 0.4334319526627219,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5138888888888888,
+        "real_auroc": 0.5868055555555556,
+        "shuffled_balanced_accuracy": 0.4652777777777778,
+        "shuffled_auroc": 0.4149305555555556,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.7190152801358234,
+        "real_auroc": 0.7487266553480475,
+        "shuffled_balanced_accuracy": 0.5237691001697793,
+        "shuffled_auroc": 0.4974533106960951,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.687192118226601,
+        "real_auroc": 0.7487684729064039,
+        "shuffled_balanced_accuracy": 0.5509031198686372,
+        "shuffled_auroc": 0.5648604269293924,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 21,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7692307692307693,
+        "real_auroc": 0.7988165680473374,
+        "shuffled_balanced_accuracy": 0.5192307692307693,
+        "shuffled_auroc": 0.4497041420118343,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7692307692307692,
+        "real_auroc": 0.8313609467455622,
+        "shuffled_balanced_accuracy": 0.4423076923076923,
+        "shuffled_auroc": 0.3801775147928994,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.4861111111111111,
+        "real_auroc": 0.5920138888888888,
+        "shuffled_balanced_accuracy": 0.4375,
+        "shuffled_auroc": 0.3975694444444444,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6969439728353142,
+        "real_auroc": 0.7419354838709677,
+        "shuffled_balanced_accuracy": 0.5135823429541596,
+        "shuffled_auroc": 0.5195246179966044,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.687192118226601,
+        "real_auroc": 0.7487684729064039,
+        "shuffled_balanced_accuracy": 0.5615763546798029,
+        "shuffled_auroc": 0.5714285714285715,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 22,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7884615384615385,
+        "real_auroc": 0.8047337278106509,
+        "shuffled_balanced_accuracy": 0.5192307692307692,
+        "shuffled_auroc": 0.5029585798816568,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.75,
+        "real_auroc": 0.8535502958579881,
+        "shuffled_balanced_accuracy": 0.46153846153846156,
+        "shuffled_auroc": 0.34763313609467456,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5138888888888888,
+        "real_auroc": 0.5989583333333334,
+        "shuffled_balanced_accuracy": 0.4652777777777778,
+        "shuffled_auroc": 0.3784722222222222,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.7130730050933787,
+        "real_auroc": 0.7623089983022071,
+        "shuffled_balanced_accuracy": 0.5619694397283531,
+        "shuffled_auroc": 0.5687606112054329,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.69376026272578,
+        "real_auroc": 0.812807881773399,
+        "shuffled_balanced_accuracy": 0.5960591133004927,
+        "shuffled_auroc": 0.6403940886699507,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 23,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.8076923076923077,
+        "real_auroc": 0.8121301775147929,
+        "shuffled_balanced_accuracy": 0.5576923076923077,
+        "shuffled_auroc": 0.581360946745562,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.75,
+        "real_auroc": 0.8476331360946745,
+        "shuffled_balanced_accuracy": 0.42307692307692313,
+        "shuffled_auroc": 0.3668639053254438,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.46875,
+        "real_auroc": 0.5850694444444445,
+        "shuffled_balanced_accuracy": 0.4201388888888889,
+        "shuffled_auroc": 0.4322916666666667,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6910016977928692,
+        "real_auroc": 0.7775891341256366,
+        "shuffled_balanced_accuracy": 0.634974533106961,
+        "shuffled_auroc": 0.7283531409168081,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.7044334975369457,
+        "real_auroc": 0.748768472906404,
+        "shuffled_balanced_accuracy": 0.5377668308702792,
+        "shuffled_auroc": 0.5467980295566502,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 24,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.6923076923076923,
+        "real_auroc": 0.7914201183431954,
+        "shuffled_balanced_accuracy": 0.5769230769230769,
+        "shuffled_auroc": 0.5355029585798816,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.75,
+        "real_auroc": 0.8579881656804733,
+        "shuffled_balanced_accuracy": 0.34615384615384615,
+        "shuffled_auroc": 0.28550295857988167,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5277777777777778,
+        "real_auroc": 0.6024305555555556,
+        "shuffled_balanced_accuracy": 0.5347222222222222,
+        "shuffled_auroc": 0.4409722222222222,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6910016977928692,
+        "real_auroc": 0.7724957555178268,
+        "shuffled_balanced_accuracy": 0.6027164685908319,
+        "shuffled_auroc": 0.7538200339558573,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.687192118226601,
+        "real_auroc": 0.7126436781609196,
+        "shuffled_balanced_accuracy": 0.5615763546798029,
+        "shuffled_auroc": 0.541871921182266,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 25,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7692307692307692,
+        "real_auroc": 0.819526627218935,
+        "shuffled_balanced_accuracy": 0.5,
+        "shuffled_auroc": 0.5458579881656804,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7115384615384615,
+        "real_auroc": 0.8357988165680473,
+        "shuffled_balanced_accuracy": 0.4230769230769231,
+        "shuffled_auroc": 0.32248520710059175,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5416666666666667,
+        "real_auroc": 0.638888888888889,
+        "shuffled_balanced_accuracy": 0.4930555555555556,
+        "shuffled_auroc": 0.4861111111111111,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.7071307300509337,
+        "real_auroc": 0.7945670628183361,
+        "shuffled_balanced_accuracy": 0.66723259762309,
+        "shuffled_auroc": 0.6825127334465195,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6633825944170773,
+        "real_auroc": 0.715927750410509,
+        "shuffled_balanced_accuracy": 0.5139573070607553,
+        "shuffled_auroc": 0.5172413793103449,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 26,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.8269230769230769,
+        "real_auroc": 0.8535502958579883,
+        "shuffled_balanced_accuracy": 0.5384615384615385,
+        "shuffled_auroc": 0.5636094674556213,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7692307692307692,
+        "real_auroc": 0.8269230769230769,
+        "shuffled_balanced_accuracy": 0.5192307692307692,
+        "shuffled_auroc": 0.4304733727810651,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.4965277777777778,
+        "real_auroc": 0.6232638888888888,
+        "shuffled_balanced_accuracy": 0.5069444444444444,
+        "shuffled_auroc": 0.4496527777777778,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.7071307300509337,
+        "real_auroc": 0.767402376910017,
+        "shuffled_balanced_accuracy": 0.6731748726655348,
+        "shuffled_auroc": 0.7945670628183361,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.69376026272578,
+        "real_auroc": 0.7307060755336617,
+        "shuffled_balanced_accuracy": 0.4688013136288999,
+        "shuffled_auroc": 0.44991789819376027,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 27,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7115384615384616,
+        "real_auroc": 0.7855029585798816,
+        "shuffled_balanced_accuracy": 0.5384615384615385,
+        "shuffled_auroc": 0.5636094674556212,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7307692307692308,
+        "real_auroc": 0.8328402366863905,
+        "shuffled_balanced_accuracy": 0.5192307692307692,
+        "shuffled_auroc": 0.43639053254437876,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5277777777777778,
+        "real_auroc": 0.6180555555555556,
+        "shuffled_balanced_accuracy": 0.5,
+        "shuffled_auroc": 0.4635416666666667,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6001697792869269,
+        "real_auroc": 0.7198641765704583,
+        "shuffled_balanced_accuracy": 0.66723259762309,
+        "shuffled_auroc": 0.6519524617996605,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6699507389162561,
+        "real_auroc": 0.6863711001642037,
+        "shuffled_balanced_accuracy": 0.4688013136288999,
+        "shuffled_auroc": 0.43349753694581283,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 28,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7307692307692308,
+        "real_auroc": 0.834319526627219,
+        "shuffled_balanced_accuracy": 0.5576923076923077,
+        "shuffled_auroc": 0.5798816568047338,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.75,
+        "real_auroc": 0.8964497041420119,
+        "shuffled_balanced_accuracy": 0.5,
+        "shuffled_auroc": 0.4230769230769231,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5729166666666667,
+        "real_auroc": 0.6510416666666667,
+        "shuffled_balanced_accuracy": 0.5381944444444444,
+        "shuffled_auroc": 0.4756944444444444,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6646859083191851,
+        "real_auroc": 0.7283531409168081,
+        "shuffled_balanced_accuracy": 0.6086587436332768,
+        "shuffled_auroc": 0.49066213921901525,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6527093596059113,
+        "real_auroc": 0.6699507389162562,
+        "shuffled_balanced_accuracy": 0.4277504105090312,
+        "shuffled_auroc": 0.4433497536945813,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 29,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7115384615384616,
+        "real_auroc": 0.7751479289940828,
+        "shuffled_balanced_accuracy": 0.5576923076923077,
+        "shuffled_auroc": 0.5710059171597632,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.6730769230769231,
+        "real_auroc": 0.831360946745562,
+        "shuffled_balanced_accuracy": 0.46153846153846156,
+        "shuffled_auroc": 0.46449704142011833,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5104166666666667,
+        "real_auroc": 0.5972222222222222,
+        "shuffled_balanced_accuracy": 0.4930555555555556,
+        "shuffled_auroc": 0.5104166666666666,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6485568760611206,
+        "real_auroc": 0.6672325976230901,
+        "shuffled_balanced_accuracy": 0.4592529711375212,
+        "shuffled_auroc": 0.3921901528013582,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6288998357963875,
+        "real_auroc": 0.651888341543514,
+        "shuffled_balanced_accuracy": 0.6050903119868637,
+        "shuffled_auroc": 0.5517241379310345,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 30,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.75,
+        "real_auroc": 0.804733727810651,
+        "shuffled_balanced_accuracy": 0.4423076923076923,
+        "shuffled_auroc": 0.5310650887573964,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7307692307692308,
+        "real_auroc": 0.8476331360946745,
+        "shuffled_balanced_accuracy": 0.46153846153846156,
+        "shuffled_auroc": 0.40976331360946744,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.4965277777777778,
+        "real_auroc": 0.6163194444444444,
+        "shuffled_balanced_accuracy": 0.4791666666666667,
+        "shuffled_auroc": 0.5104166666666667,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6646859083191851,
+        "real_auroc": 0.6638370118845501,
+        "shuffled_balanced_accuracy": 0.47538200339558573,
+        "shuffled_auroc": 0.41086587436332767,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6633825944170773,
+        "real_auroc": 0.6699507389162562,
+        "shuffled_balanced_accuracy": 0.5205254515599343,
+        "shuffled_auroc": 0.5779967159277505,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 31,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7115384615384615,
+        "real_auroc": 0.7751479289940828,
+        "shuffled_balanced_accuracy": 0.5576923076923077,
+        "shuffled_auroc": 0.5946745562130178,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7115384615384615,
+        "real_auroc": 0.8017751479289942,
+        "shuffled_balanced_accuracy": 0.46153846153846156,
+        "shuffled_auroc": 0.4171597633136095,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5416666666666667,
+        "real_auroc": 0.6354166666666666,
+        "shuffled_balanced_accuracy": 0.5381944444444444,
+        "shuffled_auroc": 0.5381944444444444,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6162988115449914,
+        "real_auroc": 0.6519524617996604,
+        "shuffled_balanced_accuracy": 0.4728353140916808,
+        "shuffled_auroc": 0.5517826825127334,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6461412151067324,
+        "real_auroc": 0.6305418719211823,
+        "shuffled_balanced_accuracy": 0.4926108374384236,
+        "shuffled_auroc": 0.5106732348111659,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 32,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.75,
+        "real_auroc": 0.7544378698224852,
+        "shuffled_balanced_accuracy": 0.5,
+        "shuffled_auroc": 0.5340236686390534,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7115384615384615,
+        "real_auroc": 0.7958579881656804,
+        "shuffled_balanced_accuracy": 0.4807692307692307,
+        "shuffled_auroc": 0.39792899408284016,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5138888888888888,
+        "real_auroc": 0.6267361111111112,
+        "shuffled_balanced_accuracy": 0.4826388888888889,
+        "shuffled_auroc": 0.4930555555555556,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6001697792869269,
+        "real_auroc": 0.6078098471986417,
+        "shuffled_balanced_accuracy": 0.566213921901528,
+        "shuffled_auroc": 0.5382003395585738,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6765188834154352,
+        "real_auroc": 0.6371100164203612,
+        "shuffled_balanced_accuracy": 0.4926108374384236,
+        "shuffled_auroc": 0.5599343185550083,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 33,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7307692307692308,
+        "real_auroc": 0.8091715976331362,
+        "shuffled_balanced_accuracy": 0.5,
+        "shuffled_auroc": 0.5576923076923077,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.6346153846153846,
+        "real_auroc": 0.7928994082840237,
+        "shuffled_balanced_accuracy": 0.5,
+        "shuffled_auroc": 0.5044378698224852,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.4409722222222222,
+        "real_auroc": 0.5694444444444444,
+        "shuffled_balanced_accuracy": 0.5868055555555556,
+        "shuffled_auroc": 0.5590277777777778,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.5840407470288624,
+        "real_auroc": 0.6417657045840408,
+        "shuffled_balanced_accuracy": 0.365874363327674,
+        "shuffled_auroc": 0.38539898132427847,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6633825944170773,
+        "real_auroc": 0.6995073891625616,
+        "shuffled_balanced_accuracy": 0.5681444991789819,
+        "shuffled_auroc": 0.574712643678161,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 34,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.6730769230769231,
+        "real_auroc": 0.7322485207100592,
+        "shuffled_balanced_accuracy": 0.4615384615384615,
+        "shuffled_auroc": 0.5281065088757396,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7307692307692308,
+        "real_auroc": 0.8150887573964497,
+        "shuffled_balanced_accuracy": 0.46153846153846156,
+        "shuffled_auroc": 0.47337278106508873,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5104166666666667,
+        "real_auroc": 0.576388888888889,
+        "shuffled_balanced_accuracy": 0.5555555555555556,
+        "shuffled_auroc": 0.5399305555555556,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6162988115449914,
+        "real_auroc": 0.6485568760611206,
+        "shuffled_balanced_accuracy": 0.5135823429541596,
+        "shuffled_auroc": 0.4023769100169779,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6330049261083743,
+        "real_auroc": 0.6830870279146142,
+        "shuffled_balanced_accuracy": 0.5205254515599343,
+        "shuffled_auroc": 0.555008210180624,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 35,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.6538461538461537,
+        "real_auroc": 0.7263313609467456,
+        "shuffled_balanced_accuracy": 0.46153846153846156,
+        "shuffled_auroc": 0.46893491124260356,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.75,
+        "real_auroc": 0.8298816568047337,
+        "shuffled_balanced_accuracy": 0.5,
+        "shuffled_auroc": 0.5059171597633136,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5104166666666667,
+        "real_auroc": 0.6076388888888888,
+        "shuffled_balanced_accuracy": 0.5868055555555556,
+        "shuffled_auroc": 0.546875,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.5797962648556876,
+        "real_auroc": 0.6740237691001698,
+        "shuffled_balanced_accuracy": 0.5925297113752123,
+        "shuffled_auroc": 0.6230899830220713,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6091954022988506,
+        "real_auroc": 0.6535303776683087,
+        "shuffled_balanced_accuracy": 0.40394088669950734,
+        "shuffled_auroc": 0.5008210180623974,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 36,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.6923076923076923,
+        "real_auroc": 0.7352071005917159,
+        "shuffled_balanced_accuracy": 0.4423076923076923,
+        "shuffled_auroc": 0.4275147928994083,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.75,
+        "real_auroc": 0.8372781065088758,
+        "shuffled_balanced_accuracy": 0.5576923076923077,
+        "shuffled_auroc": 0.5828402366863905,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5416666666666667,
+        "real_auroc": 0.6180555555555555,
+        "shuffled_balanced_accuracy": 0.4791666666666667,
+        "shuffled_auroc": 0.47916666666666674,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.5857385398981324,
+        "real_auroc": 0.66553480475382,
+        "shuffled_balanced_accuracy": 0.5135823429541596,
+        "shuffled_auroc": 0.5925297113752123,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6223316912972086,
+        "real_auroc": 0.6650246305418719,
+        "shuffled_balanced_accuracy": 0.40804597701149425,
+        "shuffled_auroc": 0.4597701149425288,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 37,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.6346153846153846,
+        "real_auroc": 0.7189349112426037,
+        "shuffled_balanced_accuracy": 0.46153846153846156,
+        "shuffled_auroc": 0.4423076923076923,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7884615384615385,
+        "real_auroc": 0.8624260355029586,
+        "shuffled_balanced_accuracy": 0.5576923076923077,
+        "shuffled_auroc": 0.5399408284023668,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5555555555555556,
+        "real_auroc": 0.5694444444444444,
+        "shuffled_balanced_accuracy": 0.5104166666666667,
+        "shuffled_auroc": 0.5190972222222222,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.5857385398981324,
+        "real_auroc": 0.6519524617996604,
+        "shuffled_balanced_accuracy": 0.5619694397283531,
+        "shuffled_auroc": 0.5789473684210527,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6330049261083743,
+        "real_auroc": 0.6863711001642037,
+        "shuffled_balanced_accuracy": 0.43842364532019706,
+        "shuffled_auroc": 0.4761904761904762,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 38,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.6538461538461539,
+        "real_auroc": 0.7085798816568047,
+        "shuffled_balanced_accuracy": 0.4230769230769231,
+        "shuffled_auroc": 0.42011834319526625,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7307692307692308,
+        "real_auroc": 0.8402366863905325,
+        "shuffled_balanced_accuracy": 0.5384615384615384,
+        "shuffled_auroc": 0.5428994082840237,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5416666666666667,
+        "real_auroc": 0.5954861111111112,
+        "shuffled_balanced_accuracy": 0.5381944444444444,
+        "shuffled_auroc": 0.5625,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6120543293718166,
+        "real_auroc": 0.6315789473684209,
+        "shuffled_balanced_accuracy": 0.5033955857385399,
+        "shuffled_auroc": 0.47368421052631576,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6978653530377668,
+        "real_auroc": 0.7077175697865353,
+        "shuffled_balanced_accuracy": 0.4318555008210181,
+        "shuffled_auroc": 0.4006568144499179,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 39,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.6538461538461539,
+        "real_auroc": 0.7307692307692307,
+        "shuffled_balanced_accuracy": 0.4807692307692307,
+        "shuffled_auroc": 0.5266272189349112,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7307692307692308,
+        "real_auroc": 0.8032544378698225,
+        "shuffled_balanced_accuracy": 0.5192307692307692,
+        "shuffled_auroc": 0.5177514792899408,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5,
+        "real_auroc": 0.5451388888888888,
+        "shuffled_balanced_accuracy": 0.5520833333333333,
+        "shuffled_auroc": 0.5833333333333333,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6061120543293719,
+        "real_auroc": 0.6519524617996604,
+        "shuffled_balanced_accuracy": 0.47113752122241087,
+        "shuffled_auroc": 0.47877758913412566,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6978653530377668,
+        "real_auroc": 0.7586206896551725,
+        "shuffled_balanced_accuracy": 0.4187192118226601,
+        "shuffled_auroc": 0.4958949096880132,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 40,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.6538461538461539,
+        "real_auroc": 0.7529585798816568,
+        "shuffled_balanced_accuracy": 0.46153846153846156,
+        "shuffled_auroc": 0.4689349112426036,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7307692307692308,
+        "real_auroc": 0.7988165680473372,
+        "shuffled_balanced_accuracy": 0.4807692307692307,
+        "shuffled_auroc": 0.49260355029585795,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5694444444444444,
+        "real_auroc": 0.5538194444444444,
+        "shuffled_balanced_accuracy": 0.5763888888888888,
+        "shuffled_auroc": 0.638888888888889,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.5797962648556876,
+        "real_auroc": 0.6468590831918506,
+        "shuffled_balanced_accuracy": 0.5076400679117148,
+        "shuffled_auroc": 0.4567062818336163,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6674876847290641,
+        "real_auroc": 0.7569786535303777,
+        "shuffled_balanced_accuracy": 0.4318555008210181,
+        "shuffled_auroc": 0.5369458128078819,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 41,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.6153846153846154,
+        "real_auroc": 0.7263313609467456,
+        "shuffled_balanced_accuracy": 0.5,
+        "shuffled_auroc": 0.4718934911242604,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7115384615384616,
+        "real_auroc": 0.7751479289940828,
+        "shuffled_balanced_accuracy": 0.4423076923076923,
+        "shuffled_auroc": 0.42751479289940825,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5520833333333333,
+        "real_auroc": 0.5381944444444444,
+        "shuffled_balanced_accuracy": 0.5902777777777778,
+        "shuffled_auroc": 0.6527777777777778,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.5899830220713073,
+        "real_auroc": 0.6706281833616299,
+        "shuffled_balanced_accuracy": 0.5721561969439728,
+        "shuffled_auroc": 0.5025466893039049,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6847290640394088,
+        "real_auroc": 0.742200328407225,
+        "shuffled_balanced_accuracy": 0.4967159277504105,
+        "shuffled_auroc": 0.5106732348111659,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 42,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.6346153846153846,
+        "real_auroc": 0.7396449704142012,
+        "shuffled_balanced_accuracy": 0.4230769230769231,
+        "shuffled_auroc": 0.4334319526627219,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7307692307692308,
+        "real_auroc": 0.7928994082840237,
+        "shuffled_balanced_accuracy": 0.46153846153846156,
+        "shuffled_auroc": 0.45710059171597633,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5381944444444444,
+        "real_auroc": 0.5486111111111112,
+        "shuffled_balanced_accuracy": 0.6666666666666667,
+        "shuffled_auroc": 0.7118055555555556,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.5899830220713073,
+        "real_auroc": 0.6910016977928692,
+        "shuffled_balanced_accuracy": 0.5297113752122241,
+        "shuffled_auroc": 0.45840407470288624,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.7602627257799671,
+        "real_auroc": 0.7733990147783252,
+        "shuffled_balanced_accuracy": 0.5788177339901477,
+        "shuffled_auroc": 0.5665024630541873,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 43,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.6538461538461539,
+        "real_auroc": 0.7588757396449705,
+        "shuffled_balanced_accuracy": 0.34615384615384615,
+        "shuffled_auroc": 0.39644970414201186,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7115384615384616,
+        "real_auroc": 0.7559171597633135,
+        "shuffled_balanced_accuracy": 0.4423076923076923,
+        "shuffled_auroc": 0.4556213017751478,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5104166666666667,
+        "real_auroc": 0.5694444444444445,
+        "shuffled_balanced_accuracy": 0.6215277777777778,
+        "shuffled_auroc": 0.6857638888888888,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6001697792869269,
+        "real_auroc": 0.6825127334465195,
+        "shuffled_balanced_accuracy": 0.48726655348047543,
+        "shuffled_auroc": 0.4855687606112054,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.7430213464696223,
+        "real_auroc": 0.7750410509031198,
+        "shuffled_balanced_accuracy": 0.46223316912972084,
+        "shuffled_auroc": 0.5287356321839081,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 44,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5961538461538461,
+        "real_auroc": 0.7411242603550295,
+        "shuffled_balanced_accuracy": 0.40384615384615385,
+        "shuffled_auroc": 0.4289940828402367,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7307692307692308,
+        "real_auroc": 0.7307692307692307,
+        "shuffled_balanced_accuracy": 0.40384615384615385,
+        "shuffled_auroc": 0.3846153846153846,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5104166666666667,
+        "real_auroc": 0.546875,
+        "shuffled_balanced_accuracy": 0.6388888888888888,
+        "shuffled_auroc": 0.7204861111111112,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6324278438030561,
+        "real_auroc": 0.6893039049235994,
+        "shuffled_balanced_accuracy": 0.5356536502546689,
+        "shuffled_auroc": 0.5585738539898133,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.7668308702791462,
+        "real_auroc": 0.7766830870279147,
+        "shuffled_balanced_accuracy": 0.5164203612479474,
+        "shuffled_auroc": 0.5894909688013137,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 45,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.6153846153846154,
+        "real_auroc": 0.7292899408284024,
+        "shuffled_balanced_accuracy": 0.4230769230769231,
+        "shuffled_auroc": 0.46597633136094674,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7692307692307692,
+        "real_auroc": 0.7810650887573964,
+        "shuffled_balanced_accuracy": 0.42307692307692313,
+        "shuffled_auroc": 0.4082840236686391,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5243055555555556,
+        "real_auroc": 0.5434027777777777,
+        "shuffled_balanced_accuracy": 0.5659722222222222,
+        "shuffled_auroc": 0.640625,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6485568760611206,
+        "real_auroc": 0.7045840407470289,
+        "shuffled_balanced_accuracy": 0.48726655348047543,
+        "shuffled_auroc": 0.5297113752122241,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.7085385878489326,
+        "real_auroc": 0.7602627257799671,
+        "shuffled_balanced_accuracy": 0.5467980295566502,
+        "shuffled_auroc": 0.555008210180624,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 46,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5961538461538461,
+        "real_auroc": 0.7381656804733727,
+        "shuffled_balanced_accuracy": 0.4807692307692308,
+        "shuffled_auroc": 0.5636094674556213,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.75,
+        "real_auroc": 0.7943786982248521,
+        "shuffled_balanced_accuracy": 0.34615384615384615,
+        "shuffled_auroc": 0.35798816568047337,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5381944444444444,
+        "real_auroc": 0.5017361111111112,
+        "shuffled_balanced_accuracy": 0.5625,
+        "shuffled_auroc": 0.6649305555555556,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6485568760611206,
+        "real_auroc": 0.7096774193548386,
+        "shuffled_balanced_accuracy": 0.6307300509337861,
+        "shuffled_auroc": 0.7028862478777589,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.7085385878489326,
+        "real_auroc": 0.7996715927750411,
+        "shuffled_balanced_accuracy": 0.4926108374384236,
+        "shuffled_auroc": 0.5320197044334976,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 47,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.6153846153846154,
+        "real_auroc": 0.7514792899408285,
+        "shuffled_balanced_accuracy": 0.5384615384615384,
+        "shuffled_auroc": 0.6109467455621301,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.8076923076923077,
+        "real_auroc": 0.849112426035503,
+        "shuffled_balanced_accuracy": 0.4423076923076923,
+        "shuffled_auroc": 0.5207100591715976,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5694444444444444,
+        "real_auroc": 0.5208333333333333,
+        "shuffled_balanced_accuracy": 0.5451388888888888,
+        "shuffled_auroc": 0.6493055555555556,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6646859083191851,
+        "real_auroc": 0.6994906621392191,
+        "shuffled_balanced_accuracy": 0.5780984719864176,
+        "shuffled_auroc": 0.533106960950764,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6912972085385878,
+        "real_auroc": 0.7865353037766831,
+        "shuffled_balanced_accuracy": 0.4170771756978654,
+        "shuffled_auroc": 0.477832512315271,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 48,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.6538461538461539,
+        "real_auroc": 0.7707100591715976,
+        "shuffled_balanced_accuracy": 0.5576923076923077,
+        "shuffled_auroc": 0.6967455621301775,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7884615384615384,
+        "real_auroc": 0.8446745562130177,
+        "shuffled_balanced_accuracy": 0.5384615384615384,
+        "shuffled_auroc": 0.5517751479289941,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5104166666666667,
+        "real_auroc": 0.5729166666666667,
+        "shuffled_balanced_accuracy": 0.45833333333333337,
+        "shuffled_auroc": 0.6059027777777778,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6485568760611206,
+        "real_auroc": 0.7164685908319184,
+        "shuffled_balanced_accuracy": 0.3718166383701188,
+        "shuffled_auroc": 0.41595925297113756,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6223316912972086,
+        "real_auroc": 0.7963875205254516,
+        "shuffled_balanced_accuracy": 0.5098522167487685,
+        "shuffled_auroc": 0.4761904761904763,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 49,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.6538461538461537,
+        "real_auroc": 0.7795857988165681,
+        "shuffled_balanced_accuracy": 0.6346153846153846,
+        "shuffled_auroc": 0.7159763313609467,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7692307692307692,
+        "real_auroc": 0.8639053254437871,
+        "shuffled_balanced_accuracy": 0.4807692307692308,
+        "shuffled_auroc": 0.4970414201183432,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5243055555555556,
+        "real_auroc": 0.5711805555555556,
+        "shuffled_balanced_accuracy": 0.53125,
+        "shuffled_auroc": 0.6145833333333334,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6808149405772496,
+        "real_auroc": 0.699490662139219,
+        "shuffled_balanced_accuracy": 0.4142614601018676,
+        "shuffled_auroc": 0.41256366723259763,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6912972085385878,
+        "real_auroc": 0.8078817733990148,
+        "shuffled_balanced_accuracy": 0.4236453201970443,
+        "shuffled_auroc": 0.41215106732348117,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 50,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.6730769230769231,
+        "real_auroc": 0.7781065088757396,
+        "shuffled_balanced_accuracy": 0.5576923076923077,
+        "shuffled_auroc": 0.621301775147929,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7692307692307692,
+        "real_auroc": 0.8668639053254438,
+        "shuffled_balanced_accuracy": 0.4615384615384615,
+        "shuffled_auroc": 0.47633136094674555,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5104166666666667,
+        "real_auroc": 0.5972222222222222,
+        "shuffled_balanced_accuracy": 0.5243055555555556,
+        "shuffled_auroc": 0.6354166666666666,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.7130730050933787,
+        "real_auroc": 0.7351443123938879,
+        "shuffled_balanced_accuracy": 0.5152801358234296,
+        "shuffled_auroc": 0.5636672325976231,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.7085385878489326,
+        "real_auroc": 0.768472906403941,
+        "shuffled_balanced_accuracy": 0.2939244663382594,
+        "shuffled_auroc": 0.3201970443349754,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 51,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.6923076923076923,
+        "real_auroc": 0.7973372781065089,
+        "shuffled_balanced_accuracy": 0.5769230769230769,
+        "shuffled_auroc": 0.650887573964497,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.8269230769230769,
+        "real_auroc": 0.8550295857988166,
+        "shuffled_balanced_accuracy": 0.4807692307692308,
+        "shuffled_auroc": 0.492603550295858,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5555555555555556,
+        "real_auroc": 0.59375,
+        "shuffled_balanced_accuracy": 0.5520833333333334,
+        "shuffled_auroc": 0.609375,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.7716468590831917,
+        "real_auroc": 0.7504244482173175,
+        "shuffled_balanced_accuracy": 0.5517826825127334,
+        "shuffled_auroc": 0.5585738539898133,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.7192118226600985,
+        "real_auroc": 0.7717569786535304,
+        "shuffled_balanced_accuracy": 0.4277504105090312,
+        "shuffled_auroc": 0.48932676518883417,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 52,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7115384615384615,
+        "real_auroc": 0.8195266272189349,
+        "shuffled_balanced_accuracy": 0.5961538461538461,
+        "shuffled_auroc": 0.6627218934911243,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.75,
+        "real_auroc": 0.8106508875739645,
+        "shuffled_balanced_accuracy": 0.4807692307692308,
+        "shuffled_auroc": 0.45414201183431946,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5416666666666667,
+        "real_auroc": 0.6024305555555556,
+        "shuffled_balanced_accuracy": 0.5381944444444444,
+        "shuffled_auroc": 0.6163194444444444,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.7292020373514432,
+        "real_auroc": 0.7640067911714771,
+        "shuffled_balanced_accuracy": 0.5942275042444821,
+        "shuffled_auroc": 0.5432937181663837,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.7430213464696223,
+        "real_auroc": 0.7668308702791462,
+        "shuffled_balanced_accuracy": 0.44499178981937604,
+        "shuffled_auroc": 0.5254515599343186,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 53,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7115384615384615,
+        "real_auroc": 0.7958579881656804,
+        "shuffled_balanced_accuracy": 0.5576923076923077,
+        "shuffled_auroc": 0.6745562130177515,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7884615384615384,
+        "real_auroc": 0.8313609467455622,
+        "shuffled_balanced_accuracy": 0.4230769230769231,
+        "shuffled_auroc": 0.430473372781065,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5416666666666667,
+        "real_auroc": 0.576388888888889,
+        "shuffled_balanced_accuracy": 0.5486111111111112,
+        "shuffled_auroc": 0.6076388888888888,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.7130730050933787,
+        "real_auroc": 0.7707979626485568,
+        "shuffled_balanced_accuracy": 0.5780984719864176,
+        "shuffled_auroc": 0.5127334465195246,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.7906403940886699,
+        "real_auroc": 0.7668308702791462,
+        "shuffled_balanced_accuracy": 0.41050903119868637,
+        "shuffled_auroc": 0.555008210180624,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 54,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7115384615384615,
+        "real_auroc": 0.8150887573964497,
+        "shuffled_balanced_accuracy": 0.5192307692307692,
+        "shuffled_auroc": 0.6523668639053254,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7692307692307692,
+        "real_auroc": 0.834319526627219,
+        "shuffled_balanced_accuracy": 0.4615384615384615,
+        "shuffled_auroc": 0.4585798816568047,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5277777777777778,
+        "real_auroc": 0.5677083333333334,
+        "shuffled_balanced_accuracy": 0.5520833333333334,
+        "shuffled_auroc": 0.5920138888888888,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6910016977928692,
+        "real_auroc": 0.7623089983022072,
+        "shuffled_balanced_accuracy": 0.5619694397283531,
+        "shuffled_auroc": 0.5449915110356537,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.7668308702791462,
+        "real_auroc": 0.7898193760262726,
+        "shuffled_balanced_accuracy": 0.46223316912972084,
+        "shuffled_auroc": 0.5435139573070608,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 55,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7115384615384615,
+        "real_auroc": 0.7958579881656804,
+        "shuffled_balanced_accuracy": 0.5961538461538461,
+        "shuffled_auroc": 0.6627218934911243,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.75,
+        "real_auroc": 0.8106508875739644,
+        "shuffled_balanced_accuracy": 0.46153846153846156,
+        "shuffled_auroc": 0.46893491124260356,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5694444444444444,
+        "real_auroc": 0.545138888888889,
+        "shuffled_balanced_accuracy": 0.4930555555555556,
+        "shuffled_auroc": 0.5694444444444443,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.7071307300509337,
+        "real_auroc": 0.7741935483870968,
+        "shuffled_balanced_accuracy": 0.5517826825127334,
+        "shuffled_auroc": 0.5178268251273345,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6715927750410509,
+        "real_auroc": 0.7323481116584566,
+        "shuffled_balanced_accuracy": 0.49917898193760263,
+        "shuffled_auroc": 0.5648604269293924,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 56,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7115384615384615,
+        "real_auroc": 0.7943786982248521,
+        "shuffled_balanced_accuracy": 0.5576923076923077,
+        "shuffled_auroc": 0.6242603550295858,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.8076923076923077,
+        "real_auroc": 0.8269230769230769,
+        "shuffled_balanced_accuracy": 0.4230769230769231,
+        "shuffled_auroc": 0.4319526627218935,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5416666666666667,
+        "real_auroc": 0.546875,
+        "shuffled_balanced_accuracy": 0.5104166666666666,
+        "shuffled_auroc": 0.6024305555555555,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6808149405772496,
+        "real_auroc": 0.7555178268251274,
+        "shuffled_balanced_accuracy": 0.6264855687606112,
+        "shuffled_auroc": 0.5280135823429541,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6781609195402298,
+        "real_auroc": 0.755336617405583,
+        "shuffled_balanced_accuracy": 0.49917898193760263,
+        "shuffled_auroc": 0.5221674876847291,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 57,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7115384615384615,
+        "real_auroc": 0.8002958579881657,
+        "shuffled_balanced_accuracy": 0.4807692307692307,
+        "shuffled_auroc": 0.6213017751479291,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7884615384615384,
+        "real_auroc": 0.8357988165680474,
+        "shuffled_balanced_accuracy": 0.4230769230769231,
+        "shuffled_auroc": 0.40236686390532544,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5416666666666667,
+        "real_auroc": 0.5503472222222222,
+        "shuffled_balanced_accuracy": 0.5104166666666666,
+        "shuffled_auroc": 0.5902777777777778,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6969439728353142,
+        "real_auroc": 0.7589134125636673,
+        "shuffled_balanced_accuracy": 0.5415959252971138,
+        "shuffled_auroc": 0.5297113752122241,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6477832512315271,
+        "real_auroc": 0.7471264367816093,
+        "shuffled_balanced_accuracy": 0.451559934318555,
+        "shuffled_auroc": 0.4926108374384237,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 58,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.6730769230769231,
+        "real_auroc": 0.7988165680473372,
+        "shuffled_balanced_accuracy": 0.5384615384615384,
+        "shuffled_auroc": 0.606508875739645,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7884615384615384,
+        "real_auroc": 0.8328402366863905,
+        "shuffled_balanced_accuracy": 0.46153846153846156,
+        "shuffled_auroc": 0.42159763313609466,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5416666666666667,
+        "real_auroc": 0.5538194444444444,
+        "shuffled_balanced_accuracy": 0.46875,
+        "shuffled_auroc": 0.5989583333333333,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6646859083191851,
+        "real_auroc": 0.7402376910016978,
+        "shuffled_balanced_accuracy": 0.5679117147707979,
+        "shuffled_auroc": 0.5415959252971138,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6412151067323482,
+        "real_auroc": 0.7307060755336617,
+        "shuffled_balanced_accuracy": 0.4753694581280788,
+        "shuffled_auroc": 0.5123152709359606,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 59,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7115384615384616,
+        "real_auroc": 0.7988165680473372,
+        "shuffled_balanced_accuracy": 0.4807692307692307,
+        "shuffled_auroc": 0.5473372781065089,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.8076923076923077,
+        "real_auroc": 0.8165680473372781,
+        "shuffled_balanced_accuracy": 0.4230769230769231,
+        "shuffled_auroc": 0.44526627218934905,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5243055555555556,
+        "real_auroc": 0.5434027777777779,
+        "shuffled_balanced_accuracy": 0.5277777777777778,
+        "shuffled_auroc": 0.6475694444444445,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6808149405772496,
+        "real_auroc": 0.733446519524618,
+        "shuffled_balanced_accuracy": 0.5356536502546689,
+        "shuffled_auroc": 0.5127334465195246,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6001642036124795,
+        "real_auroc": 0.638752052545156,
+        "shuffled_balanced_accuracy": 0.5336617405582923,
+        "shuffled_auroc": 0.5878489326765189,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 60,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7115384615384615,
+        "real_auroc": 0.7455621301775148,
+        "shuffled_balanced_accuracy": 0.4615384615384615,
+        "shuffled_auroc": 0.46153846153846156,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7692307692307692,
+        "real_auroc": 0.8372781065088758,
+        "shuffled_balanced_accuracy": 0.5,
+        "shuffled_auroc": 0.4334319526627219,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5416666666666667,
+        "real_auroc": 0.5347222222222222,
+        "shuffled_balanced_accuracy": 0.5104166666666666,
+        "shuffled_auroc": 0.6215277777777778,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.7393887945670627,
+        "real_auroc": 0.7334465195246179,
+        "shuffled_balanced_accuracy": 0.4728353140916808,
+        "shuffled_auroc": 0.5246179966044142,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6001642036124795,
+        "real_auroc": 0.625615763546798,
+        "shuffled_balanced_accuracy": 0.555008210180624,
+        "shuffled_auroc": 0.6305418719211823,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 61,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.6730769230769231,
+        "real_auroc": 0.7307692307692308,
+        "shuffled_balanced_accuracy": 0.4807692307692307,
+        "shuffled_auroc": 0.47633136094674555,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.7884615384615384,
+        "real_auroc": 0.8357988165680474,
+        "shuffled_balanced_accuracy": 0.5576923076923077,
+        "shuffled_auroc": 0.4585798816568047,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5,
+        "real_auroc": 0.5277777777777778,
+        "shuffled_balanced_accuracy": 0.4930555555555556,
+        "shuffled_auroc": 0.6458333333333335,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.7555178268251272,
+        "real_auroc": 0.7470288624787776,
+        "shuffled_balanced_accuracy": 0.4728353140916808,
+        "shuffled_auroc": 0.5280135823429541,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6067323481116584,
+        "real_auroc": 0.6206896551724138,
+        "shuffled_balanced_accuracy": 0.5829228243021347,
+        "shuffled_auroc": 0.6617405582922824,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 62,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.6730769230769231,
+        "real_auroc": 0.7159763313609468,
+        "shuffled_balanced_accuracy": 0.4807692307692307,
+        "shuffled_auroc": 0.5029585798816568,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.8269230769230769,
+        "real_auroc": 0.8461538461538461,
+        "shuffled_balanced_accuracy": 0.4807692307692308,
+        "shuffled_auroc": 0.43934911242603547,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5416666666666667,
+        "real_auroc": 0.5347222222222222,
+        "shuffled_balanced_accuracy": 0.4409722222222222,
+        "shuffled_auroc": 0.578125,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.7232597623089982,
+        "real_auroc": 0.767402376910017,
+        "shuffled_balanced_accuracy": 0.5619694397283531,
+        "shuffled_auroc": 0.629881154499151,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6067323481116584,
+        "real_auroc": 0.6075533661740559,
+        "shuffled_balanced_accuracy": 0.4770114942528736,
+        "shuffled_auroc": 0.5057471264367817,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  },
+  {
+    "layer": 63,
+    "folds": [
+      {
+        "held_out_tasks": [
+          "B01",
+          "M04",
+          "R01",
+          "R02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5961538461538461,
+        "real_auroc": 0.7071005917159763,
+        "shuffled_balanced_accuracy": 0.4230769230769231,
+        "shuffled_auroc": 0.4689349112426035,
+        "nonneural_balanced_accuracy": 0.7115384615384615,
+        "nonneural_auroc": 0.6967455621301776
+      },
+      {
+        "held_out_tasks": [
+          "B04",
+          "M01",
+          "R03",
+          "R04"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.8461538461538461,
+        "real_auroc": 0.8624260355029586,
+        "shuffled_balanced_accuracy": 0.46153846153846156,
+        "shuffled_auroc": 0.43195266272189353,
+        "nonneural_balanced_accuracy": 0.7115384615384616,
+        "nonneural_auroc": 0.71301775147929
+      },
+      {
+        "held_out_tasks": [
+          "A01",
+          "A02",
+          "B03",
+          "O02"
+        ],
+        "n_test": 52,
+        "real_balanced_accuracy": 0.5416666666666667,
+        "real_auroc": 0.5538194444444445,
+        "shuffled_balanced_accuracy": 0.4375,
+        "shuffled_auroc": 0.5243055555555555,
+        "nonneural_balanced_accuracy": 0.5034722222222222,
+        "nonneural_auroc": 0.44270833333333337
+      },
+      {
+        "held_out_tasks": [
+          "B02",
+          "M03",
+          "O03",
+          "O04"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.7393887945670627,
+        "real_auroc": 0.7792869269949065,
+        "shuffled_balanced_accuracy": 0.4567062818336163,
+        "shuffled_auroc": 0.48896434634974534,
+        "nonneural_balanced_accuracy": 0.6264855687606112,
+        "nonneural_auroc": 0.7809847198641765
+      },
+      {
+        "held_out_tasks": [
+          "A03",
+          "A04",
+          "M02",
+          "O01"
+        ],
+        "n_test": 50,
+        "real_balanced_accuracy": 0.6067323481116584,
+        "real_auroc": 0.6190476190476191,
+        "shuffled_balanced_accuracy": 0.47044334975369456,
+        "shuffled_auroc": 0.5090311986863711,
+        "nonneural_balanced_accuracy": 0.7602627257799671,
+        "nonneural_auroc": 0.8949096880131363
+      }
+    ]
+  }
+]

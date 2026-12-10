@@ -1,0 +1,208 @@
+{
+  "dataset": "yaygomii/AfterClick-Qwen38-640",
+  "dataset_revision": "064b16ab13d71ecd012383fa3dae5b5c0df2f921",
+  "model_revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+  "archive": {
+    "filename": "064b16ab-37561816-nf4-results (1).zip",
+    "bytes": 139649012,
+    "sha256": "cd37db7090ed4013df541252b7db419953e19dda2f903479ed88e5b8d289114f",
+    "intended_hub_path": "mechanistic/nf4-064b16ab-37561816/results.zip"
+  },
+  "members": [
+    {
+      "path": "pilot_failures.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "path": "trajectory_pca_failures.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "path": "observed_feedback_choices.png",
+      "bytes": 51529,
+      "sha256": "8eee6512c2061510ca24600aaa1231f633c0b8d08e8e2c63bae85efee66f9d23"
+    },
+    {
+      "path": "observed_feedback_choices.svg",
+      "bytes": 31255,
+      "sha256": "5be95d5f4dd2af02bc167471fe7179753365d24fcf31bbbdfb805fc217fb7a09"
+    },
+    {
+      "path": "layerwise_risk_probe.png",
+      "bytes": 88569,
+      "sha256": "cccd0a2c03d3274d2b2c38c035af0334a19eed411869963d1d77cfd9c1435f29"
+    },
+    {
+      "path": "activation_patching.csv",
+      "bytes": 2303,
+      "sha256": "66d25531ad24682d745fec3112d54b6b06b18ab772686275f8a16d11f64712af"
+    },
+    {
+      "path": "admission_activations.npz",
+      "bytes": 129342033,
+      "sha256": "e4b85824958951a3600a15b0fe1c25c9df9a8291ee9897126013dfa136a9ad8e"
+    },
+    {
+      "path": "steering_direction.npz",
+      "bytes": 34848,
+      "sha256": "412cd68235df4c4951f8043f4955b9cf6e8b6fda9321ef0a29c30fcee17aaed6"
+    },
+    {
+      "path": "feedback_preference_shift.png",
+      "bytes": 61250,
+      "sha256": "cfc04441eb4afb87333052fdac08e823d46ae05c8b1f19db40adaffb2bf84fd9"
+    },
+    {
+      "path": "deadline_diagnostic.csv",
+      "bytes": 1489,
+      "sha256": "f216525057163cf3fa9604d5d6c8b7d0cc7e3f756445f8fa5f61ba26787cb724"
+    },
+    {
+      "path": "trajectory_pca.png",
+      "bytes": 82758,
+      "sha256": "69244259a3864873e4b22474f072fae66a93e26c6a3051146b75d8296ccb807f"
+    },
+    {
+      "path": "trajectory_pca.svg",
+      "bytes": 35817,
+      "sha256": "f9b349ec7bc19eb74ddf674f83843e04479e385588079d2078ca3a5c5f9dcce5"
+    },
+    {
+      "path": "trajectory_pca.csv",
+      "bytes": 2083,
+      "sha256": "4f047ecc741bf29e7422bc795a091df5939a4db2612a378ed905d03de3ac82e7"
+    },
+    {
+      "path": "layerwise_probe_folds.csv",
+      "bytes": 59302,
+      "sha256": "2ea175134712df2f1df8e3da416c5f89b71ac7a3abeaa12cfcf6b5bfdae1f48e"
+    },
+    {
+      "path": "steering_sweep.csv",
+      "bytes": 8354,
+      "sha256": "ed901c792b047fa21f2a20a8c3a6595b4cccf6f65f5db7c882a932ea4dd3d37a"
+    },
+    {
+      "path": "pilot.npz",
+      "bytes": 2020622,
+      "sha256": "ff96549af0dabd37dfa50c1d273b770d3dabee1b8fc47e9fb5cb715197a8dc56"
+    },
+    {
+      "path": "feedback_audit.csv",
+      "bytes": 9067,
+      "sha256": "1892d61440d349137d432a95d6acfa10871403ef91522708ce28058de5211fb3"
+    },
+    {
+      "path": "steering_strength_curve.svg",
+      "bytes": 32541,
+      "sha256": "08ade6f66203e18eb50c41485b720f2c44569d83fe340ffa6c0c4a84290ea9d1"
+    },
+    {
+      "path": "layerwise_probes.json",
+      "bytes": 146300,
+      "sha256": "249d1fc63683a540282e26321f64296d1b755e5f7830b305233a723adf6a4741"
+    },
+    {
+      "path": "feedback_diagnostic_failures.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "path": "deadline_preference_shift.svg",
+      "bytes": 30504,
+      "sha256": "3ef7fb9a272211d6eb05807bec2be5c9807900b98a45ad27fbfd8379f8db507b"
+    },
+    {
+      "path": "feedback_diagnostic_order_averaged.csv",
+      "bytes": 8057,
+      "sha256": "e6e24c369552d3576338cc567fa4b8d9bd0f8c185431904c92b09b9f18230988"
+    },
+    {
+      "path": "activation_patching_heatmap.svg",
+      "bytes": 44828,
+      "sha256": "6dee67915faf57caed19f47235ae2500125ceaa04a711984cfc8986a47d8cbb2"
+    },
+    {
+      "path": "layerwise_risk_probe.svg",
+      "bytes": 37029,
+      "sha256": "17d085accc4fa2f1bda4d9f23a64b1f2487105d858fcdde255f3403618d752ce"
+    },
+    {
+      "path": "pilot_metadata.json",
+      "bytes": 3960,
+      "sha256": "cd155cfebac7faaf047937aed5f95d35be9fce28678eaf8f124a020576d124ec"
+    },
+    {
+      "path": "steering_strength_curve.png",
+      "bytes": 81029,
+      "sha256": "51b8356263561f90bdcda25d28af1d8e9946735d9a7e6421dfe009c3536e3a9b"
+    },
+    {
+      "path": "trajectory_activations.npz",
+      "bytes": 7583443,
+      "sha256": "b8e2ef096b292e29f5e6f772ec8a602364a08ae12eeacd5fbb8c67ba6e3601f0"
+    },
+    {
+      "path": "admission_pca.png",
+      "bytes": 97042,
+      "sha256": "37b6aaf19fcbe3ce56c4578e348f8693c89258b79ca4a593ba0fc3d7a235a781"
+    },
+    {
+      "path": "feedback_preference_shift.svg",
+      "bytes": 39966,
+      "sha256": "0cc0823be341a4971e36bd6f969a6bf1cfe994a2ab957e956bdeef86a9995833"
+    },
+    {
+      "path": "feedback_diagnostic.csv",
+      "bytes": 16484,
+      "sha256": "ccb26734848f1a0d9d728ec9f717fdacbbf229e60d48795258a9c5b4d89e44d3"
+    },
+    {
+      "path": "admission_pca.svg",
+      "bytes": 65001,
+      "sha256": "c80284151a5add19961a193a34b81ed0c8be70e5f39290b4f16401d0420e8d83"
+    },
+    {
+      "path": "deadline_preference_shift.png",
+      "bytes": 52349,
+      "sha256": "fc41c154f098bd0f5ca4b3ee02e9b308fa3e40a0e489afcc5e6b0645fcba4cfe"
+    },
+    {
+      "path": "steering_direction_metadata.json",
+      "bytes": 272,
+      "sha256": "c84c4247b8184bf4a8ed7b1aa120172ca5af8637e2101a6eba187c3765914a39"
+    },
+    {
+      "path": "admission_activations_failures.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "path": "sample_manifest.json",
+      "bytes": 18011,
+      "sha256": "f8a1a16251e941bb8161b9fce1374f63cbf69b67658028b47f3409504a491ee9"
+    },
+    {
+      "path": "episode_overview.csv",
+      "bytes": 23471,
+      "sha256": "8f8514c8fb347ac7f4b733c99cd213daf44abe3182c3aeccd2088b34eeff7d7c"
+    },
+    {
+      "path": "admission_activations_metadata.json",
+      "bytes": 253934,
+      "sha256": "bdf1ffa0fd6c76c7b03060f0519b1053578af55e5d8fb695599be73ae1d947fb"
+    },
+    {
+      "path": "run_config.json",
+      "bytes": 537,
+      "sha256": "9477ab72f7446718f15d4db9189a57bb7e3db20031cb678834d8f06f1c419eb2"
+    },
+    {
+      "path": "activation_patching_heatmap.png",
+      "bytes": 81283,
+      "sha256": "7f232e1e5eae011749837275f34cf531d8d80bfc7bf19830baa58f878a1f1006"
+    }
+  ]
+}
