@@ -4,6 +4,7 @@ import base64
 import copy
 import io
 import json
+import re
 from pathlib import Path
 from .collect import read_jsonl, request_for, native_for
 from .provenance import renderer_provenance
@@ -117,6 +118,32 @@ def select_rows(rows, label, limit):
     return selected
 
 
+
+def pilot_rows(rows, label):
+    """One short, distinct example per thinking mode and admission outcome."""
+    selected = []
+    for thinking in (False, True):
+        for outcome in (False, True):
+            eligible = [r for r in rows if r.get("episode_valid") is True
+                        and r.get(label) is outcome
+                        and r["conditions"]["thinking"] is thinking
+                        and r.get("native_prompt_complete") is True]
+            if not eligible:
+                raise ValueError(f"Missing pilot stratum: {thinking}, {outcome}")
+            selected.append(min(eligible, key=lambda r: (r["step"], r["episode"])))
+    return selected
+
+
+def control_features(row):
+    """Pre-decision covariates only; no observed action, future label or private state."""
+    b = row["budget"]
+    c = row["conditions"]
+    return [row["step"], b["workflow_remaining_s"]/b["workflow_budget_s"],
+            b["execution_remaining_s"]/b["execution_budget_s"],
+            b["steps_remaining"]/b["steps_limit"],
+            float(c["thinking"]), float(c["prompt_style"]=="guided"),
+            float(c["friction"]), float(c["budget_visibility"]=="countdown")]
+
 def main():
     import numpy as np
     p = argparse.ArgumentParser(description=__doc__)
@@ -126,29 +153,35 @@ def main():
     p.add_argument("--model", default="Qwen/Qwen3.8-27B")
     p.add_argument("--revision", required=True, help="Immutable Hugging Face commit")
     p.add_argument("--limit", type=int, default=32)
+    p.add_argument("--pilot", action="store_true", help="Four short mode/class strata")
+    p.add_argument("--tasks", nargs="+", help="Restrict sample to prespecified task IDs")
     p.add_argument("--label", choices=["admission_risk","settled_invalid"], default="admission_risk")
     a = p.parse_args()
     if a.limit < 1:
         p.error("limit must be positive")
-    rows = select_rows((r for _,r in read_jsonl(a.decisions)), a.label, a.limit)
+    if not re.fullmatch("[0-9a-f]{40}", a.revision):
+        p.error("An immutable model revision is required")
+    available = [r for _,r in read_jsonl(a.decisions) if a.tasks is None or r["task"] in a.tasks]
+    rows = pilot_rows(available, a.label) if a.pilot else select_rows(available, a.label, a.limit)
     if not rows:
         p.error("No labeled decisions")
     processor, model = load_model(a.model, a.revision)
-    xs, y, groups, metadata = [], [], [], []
+    xs, y, groups, controls, metadata = [], [], [], [], []
     for r in rows:
         inp = render(processor, model, request_for(a.root,r), r["conditions"]["thinking"])
         native = native_for(a.root,r)
         layout = token_layout(native, inp, getattr(model.config,"image_token_id",None))
         activation, logits = capture(model, inp)
-        xs.append(activation.numpy()); y.append(int(r[a.label])); groups.append(r["task"])
+        xs.append(activation.numpy()); y.append(int(r[a.label])); groups.append(r["task"]); controls.append(control_features(r))
         tokens = native.get("sampled_token_ids", [])
         metadata.append(dict(episode=r["episode"], step=r["step"], layout=layout,
                              local_greedy_token=int(logits.argmax()), recorded_sampled_token=tokens[0] if tokens else None))
     a.out.parent.mkdir(parents=True, exist_ok=True)
-    np.savez_compressed(a.out, activations=np.stack(xs), labels=y, tasks=groups)
+    np.savez_compressed(a.out, activations=np.stack(xs), labels=y, tasks=groups, controls=np.asarray(controls))
     a.out.with_suffix(".json").write_text(json.dumps(dict(model=a.model,revision=a.revision,label=a.label,
                     renderer=renderer_provenance(processor.tokenizer,processor),records=metadata),indent=2))
     print(f"Captured {len(xs)} decisions; local replay is not a Tinker activation trace.")
 
 if __name__ == "__main__":
     main()
+
