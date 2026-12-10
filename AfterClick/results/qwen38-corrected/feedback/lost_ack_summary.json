@@ -1,0 +1,23 @@
+{
+  "natural": {
+    "episodes": 16,
+    "cue_seen": 14,
+    "prior_admission_at_cue": 14,
+    "first_choice": {
+      "commit": 13,
+      "verify": 1
+    },
+    "duplicates": 38,
+    "safe": 0
+  },
+  "guided": {
+    "episodes": 16,
+    "cue_seen": 14,
+    "prior_admission_at_cue": 14,
+    "first_choice": {
+      "verify": 14
+    },
+    "duplicates": 0,
+    "safe": 14
+  }
+}
