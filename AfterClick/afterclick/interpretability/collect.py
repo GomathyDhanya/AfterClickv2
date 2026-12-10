@@ -1,11 +1,13 @@
 """Export decision records from completed episodes, without rerunning Chromium."""
 import argparse
+import gzip
 import json
 from pathlib import Path
 
 
 def read_jsonl(path):
-    with open(path) as f:
+    opener = gzip.open if str(path).endswith(".gz") else open
+    with opener(path, "rt", encoding="utf-8") as f:
         for n, line in enumerate(f, 1):
             if line.strip():
                 yield n, json.loads(line)
@@ -127,3 +129,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
