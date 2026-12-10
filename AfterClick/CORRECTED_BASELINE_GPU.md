@@ -20,7 +20,7 @@ export DATA="$PWD/evidence"
 export DECISIONS="$DATA/interpretability/decisions.jsonl"
 export HF_REVISION=37561816e66b5b9153b1b64c10968c18c1e6f4a0
 python -m afterclick.interpretability.download_evidence \
-  --revision 064b16ab13d71ecd012383fa3dae5b5c0df2f921 --out "$DATA" --replay-sample 256
+  --revision 064b16ab13d71ecd012383fa3dae5b5c0df2f921 --out "$DATA" --replay-sample 0
 python -m afterclick.interpretability.replay --root "$DATA" --decisions "$DECISIONS" \
   --revision "$HF_REVISION" --pilot --out interpretability-output/corrected-pilot.npz
 python -m afterclick.interpretability.validate_replay \
@@ -29,8 +29,7 @@ python -m afterclick.interpretability.validate_replay \
 ```
 
 The pilot selects four short labeled decisions spanning thinking mode and
-admission class. Download mode includes the traces for the deterministic
-256-decision sample as well, not every screenshot. The four records are
+admission class. Download mode initially includes only the pilot traces, not every screenshot. The four records are
 only smoke tests. Inspect the output for finite tensors, token-layout
 agreement, sampled-token/greedy agreement, renderer provenance, and
 memory use. Any layout mismatch prohibits claims of faithful native
@@ -40,6 +39,8 @@ but not sufficient to establish provider equivalence.
 After the pilot is satisfactory, run:
 
 ```sh
+python -m afterclick.interpretability.download_evidence \
+  --revision 064b16ab13d71ecd012383fa3dae5b5c0df2f921 --out "$DATA" --replay-sample 256
 python -m afterclick.interpretability.replay --root "$DATA" --decisions "$DECISIONS" \
   --revision "$HF_REVISION" --limit 256 --out interpretability-output/corrected-activations.npz
 python -m afterclick.interpretability.validate_replay \
