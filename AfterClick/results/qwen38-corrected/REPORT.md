@@ -49,8 +49,7 @@
   valid admissions; friction requires more actions before submission but
   no duplicate or invalid admission. This is a useful negative contrast.
 
-See the generated paired-friction and selected-case step CSVs for exact
-episode paths, observation IDs, action records and time references.
+See the [paired-friction data](trajectories/paired_friction.csv), [case references](trajectories/selected_case_references.csv), and [selected trajectory figure](statistics/lost_ack_trajectories.svg). Regenerate the full step CSV from the pinned dataset for exact action records. Figure lines end at the last displayed request or admission, not the episode termination. Verification markers are decision-request times.
 
 ## Interpretation and next hypothesis
 
@@ -61,3 +60,5 @@ not yet establish a neural mechanism. Probe labels are conditional on
 observed admissions, not action-independent safety labels. A local replay
 on an immutable public checkpoint must first validate multimodal token
 layout; provider serving weights are not identified by the model name.
+
+The complete raw-response audit scanned all 640 traces: 16,480 requests, 16,476 responses and verified embedded images, zero native integrity issues, ten protocol rejections (eight incomplete/unsupported, two tool-count, zero argument-type). See [the forensic summary](forensics/forensics_summary.json).
