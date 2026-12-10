@@ -16,11 +16,11 @@ def evaluate(x, y, groups, seed=42, controls=None):
         raise ValueError("Need two outcome classes and at least two task groups")
     splits = list(GroupKFold(n_splits=n).split(x, y, groups))
     rng = np.random.default_rng(seed)
-    controls = [rng.permutation(y[train]) for train, _ in splits]
+    shuffled_labels = [rng.permutation(y[train]) for train, _ in splits]
     output = []
     for layer in range(x.shape[1]):
         folds = []
-        for (train, test), shuffled in zip(splits, controls):
+        for (train, test), shuffled in zip(splits, shuffled_labels):
             if len(set(y[train])) != 2 or len(set(y[test])) != 2:
                 continue
             row = {"held_out_tasks": sorted(set(groups[test])), "n_test": len(test)}
