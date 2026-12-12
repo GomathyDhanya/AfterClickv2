@@ -1,0 +1,5 @@
+{
+  "valid_episodes": 24,
+  "task_pairs_per_contrast_per_model": 2,
+  "interpretation": "Descriptive matched pilot; no population inference or p-values. Token counts are reported harness usage, not invoices. Feedback emitted is not proof of agent attention. Claims retained for independent annotation."
+}
