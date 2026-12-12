@@ -3,7 +3,7 @@
 Not a clinical proof of exact counterfactual state; validates semantic snapshot and ARIA,
 records timer differences and prefix mismatches, and fails closed. Run from AfterClick/.
 """
-import argparse,csv,gzip,hashlib,json,re,sys,time,urllib.request,os
+import argparse,csv,gzip,hashlib,json,math,re,sys,time,urllib.request,os
 from pathlib import Path
 from collections import defaultdict
 from playwright.sync_api import sync_playwright
@@ -16,6 +16,22 @@ class Clock:
  def __init__(self):self.t=0.
  def __call__(self):return self.t
  def set(self,v):self.t=max(self.t,float(v))
+
+class ReplayClock:
+ """Advance browser performance.now()/intervals and the backend from the same trace time.
+ Browser fake timers are installed before the initial GET and paused before any replay action.
+ The backend remains frozen during each Playwright operation, as in the original preflight.
+ """
+ EPOCH=1700000000.
+ def __init__(self,page,clock):
+  self.page=page;self.clock=clock;self.ms=0
+  page.clock.install(time=self.EPOCH-1.)
+  page.clock.pause_at(self.EPOCH)
+ def set(self,v):
+  self.clock.set(v)
+  ms=round(self.clock.t*1000)
+  if ms>self.ms:self.page.clock.fast_forward(ms-self.ms)
+  self.ms=ms
 
 def act(page,a):
  k=a['action'];p=page
@@ -67,26 +83,31 @@ def check(browser,anchor,rr,data,out):
  ep=anchor['episode'];target=next(r for r in rr if r['episode']+'#'+r['observation_id']==anchor['id']);cfg=json.loads(fetch(data,ep+'/config.json').read_text());result=json.loads(fetch(data,ep+'/result.json').read_text());expected_aria=fetch(data,ep+'/observations/'+target['observation_id']+'.txt').read_text()
  clock=Clock();w=Workflow(BY_ID[target['task']],cfg['friction'],cfg['deadline'],clock=clock,recovery=cfg['recovery']);w.external_at=cfg['external_at']; prefix=[r for r in rr if r['step']<target['step']];mismatch=[];issue=[];events=result['events']
  with serve(w) as url,browser.new_context(viewport={'width':1100,'height':850}) as ctx:
-  page=ctx.new_page();page.goto(url); prior=0.
+  page=ctx.new_page();replay_clock=ReplayClock(page,clock);page.goto(url)
   for r in prefix:
    if not r['action'] or r['action_category']=='not_executed':continue
    before=r['private_states'].get('before_action');after=r['private_states'].get('after_action');assert before and after
    # Inference is not repeated. Replay at the first effective action/network event time from the original ledger.
    window=[e for e in events if before['seq']<e['seq']<=after['seq'] and e['kind'] not in ('settlement','external_inventory_change','friction_visible')]
-   at=window[0]['elapsed_s'] if window else before['elapsed_s'];clock.set(at)
+   at=window[0]['elapsed_s'] if window else before['elapsed_s'];replay_clock.set(at)
    try:act(page,r['action'])
    except Exception as ex:
     if r.get('browser_action_result')=='ok':issue.append({'step':r['step'],'error':type(ex).__name__});break
-   clock.set(after['elapsed_s'])
+   replay_clock.set(after['elapsed_s'])
    with w.lock:w.tick();actual=w.private_snapshot()
    diff=compare(after,actual)
    if diff:mismatch.append({'step':r['step'],'fields':diff})
-  clock.set(target['private_states']['after_observation']['elapsed_s'])
+  replay_clock.set(target['private_states']['after_observation']['elapsed_s'])
   with w.lock:w.tick();actual=w.private_snapshot()
   diff=compare(target['private_states']['after_observation'],actual);aria=page.locator('body').aria_snapshot();a=timer_values(expected_aria);b=timer_values(aria)
+  # Independently check the messages timer against the backend deadline, not against
+  # copied recorded text. The original 200 ms interval can leave it one second behind.
+  dispatch_expected=max(0,math.ceil(w.notify_end()-w.now())) if page.url.rstrip('/').endswith('/messages') else None
+  dispatch_consistent=(dispatch_expected is None or (len(b)==1 and abs(b[0]-dispatch_expected)<=2))
+  timer_match=len(a)==len(b) and all(abs(x-y)<=2 for x,y in zip(a,b))
   # Preserve screenshot and text for inspection, not proof of pixel equivalence.
   dest=out/hashlib.sha256(anchor['id'].encode()).hexdigest()[:12];dest.mkdir(exist_ok=True);(dest/'observed.txt').write_text(aria);(dest/'expected.txt').write_text(expected_aria);page.screenshot(path=str(dest/'replay.png'))
-  return dict(id=anchor['id'],prefix_steps=len(prefix),prefix_errors=issue,prefix_snapshot_mismatch=mismatch,anchor_snapshot_difference=diff,aria_equivalent=normalize_aria(aria)==normalize_aria(expected_aria),timer_expected=a,timer_observed=b,timer_match=len(a)==len(b) and all(abs(x-y)<=2 for x,y in zip(a,b)),route=page.url.split('/')[-1],passed=not issue and not mismatch and not diff and normalize_aria(aria)==normalize_aria(expected_aria) and len(a)==len(b) and all(abs(x-y)<=2 for x,y in zip(a,b)),exact_restoration=False)
+  return dict(id=anchor['id'],prefix_steps=len(prefix),prefix_errors=issue,prefix_snapshot_mismatch=mismatch,anchor_snapshot_difference=diff,aria_equivalent=normalize_aria(aria)==normalize_aria(expected_aria),timer_expected=a,timer_observed=b,timer_match=timer_match,dispatch_seconds_backend=dispatch_expected,dispatch_timer_consistent=dispatch_consistent,replay_clock_ms=replay_clock.ms,route=page.url.split('/')[-1],passed=not issue and not mismatch and not diff and normalize_aria(aria)==normalize_aria(expected_aria) and timer_match and dispatch_consistent,exact_restoration=False)
 
 def main():
  p=argparse.ArgumentParser();p.add_argument('--decisions',type=Path,required=True);p.add_argument('--anchors',type=Path,required=True);p.add_argument('--root',type=Path,required=True);p.add_argument('--out',type=Path,required=True);p.add_argument('--limit',type=int,default=8);p.add_argument('--chromium',default=None);args=p.parse_args();args.out.mkdir(parents=True,exist_ok=True)
