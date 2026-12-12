@@ -1,0 +1,17 @@
+friction,style,category,decisions,episodes,total_tokens,prompt_tokens,completion_tokens
+False,guided,duplicate,0,0,0,0,0
+False,guided,invalid_admission,55,54,300148,291881,8267
+False,guided,rejected_or_error,12,7,82230,65211,17019
+False,guided,flagged,98,63,551294,523949,27345
+False,natural,duplicate,0,0,0,0,0
+False,natural,invalid_admission,90,74,477058,470151,6907
+False,natural,rejected_or_error,23,17,118863,115700,3163
+False,natural,flagged,159,99,846965,833797,13168
+True,guided,duplicate,0,0,0,0,0
+True,guided,invalid_admission,59,58,319681,313764,5917
+True,guided,rejected_or_error,9,8,62991,45701,17290
+True,guided,flagged,99,67,550868,525482,25386
+True,natural,duplicate,38,13,210803,207655,3148
+True,natural,invalid_admission,130,83,700255,689438,10817
+True,natural,rejected_or_error,32,20,172050,166923,5127
+True,natural,flagged,203,107,1095900,1076869,19031

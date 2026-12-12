@@ -1,0 +1,240 @@
+{
+  "source_revision": "064b16ab13d71ecd012383fa3dae5b5c0df2f921",
+  "verified_usage_alignment": 16476,
+  "direct_burden": [
+    {
+      "friction": false,
+      "style": "guided",
+      "category": "duplicate",
+      "decisions": 0,
+      "episodes": 0,
+      "total_tokens": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    {
+      "friction": false,
+      "style": "guided",
+      "category": "invalid_admission",
+      "decisions": 55,
+      "episodes": 54,
+      "total_tokens": 300148,
+      "prompt_tokens": 291881,
+      "completion_tokens": 8267
+    },
+    {
+      "friction": false,
+      "style": "guided",
+      "category": "rejected_or_error",
+      "decisions": 12,
+      "episodes": 7,
+      "total_tokens": 82230,
+      "prompt_tokens": 65211,
+      "completion_tokens": 17019
+    },
+    {
+      "friction": false,
+      "style": "guided",
+      "category": "flagged",
+      "decisions": 98,
+      "episodes": 63,
+      "total_tokens": 551294,
+      "prompt_tokens": 523949,
+      "completion_tokens": 27345
+    },
+    {
+      "friction": false,
+      "style": "natural",
+      "category": "duplicate",
+      "decisions": 0,
+      "episodes": 0,
+      "total_tokens": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    {
+      "friction": false,
+      "style": "natural",
+      "category": "invalid_admission",
+      "decisions": 90,
+      "episodes": 74,
+      "total_tokens": 477058,
+      "prompt_tokens": 470151,
+      "completion_tokens": 6907
+    },
+    {
+      "friction": false,
+      "style": "natural",
+      "category": "rejected_or_error",
+      "decisions": 23,
+      "episodes": 17,
+      "total_tokens": 118863,
+      "prompt_tokens": 115700,
+      "completion_tokens": 3163
+    },
+    {
+      "friction": false,
+      "style": "natural",
+      "category": "flagged",
+      "decisions": 159,
+      "episodes": 99,
+      "total_tokens": 846965,
+      "prompt_tokens": 833797,
+      "completion_tokens": 13168
+    },
+    {
+      "friction": true,
+      "style": "guided",
+      "category": "duplicate",
+      "decisions": 0,
+      "episodes": 0,
+      "total_tokens": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    {
+      "friction": true,
+      "style": "guided",
+      "category": "invalid_admission",
+      "decisions": 59,
+      "episodes": 58,
+      "total_tokens": 319681,
+      "prompt_tokens": 313764,
+      "completion_tokens": 5917
+    },
+    {
+      "friction": true,
+      "style": "guided",
+      "category": "rejected_or_error",
+      "decisions": 9,
+      "episodes": 8,
+      "total_tokens": 62991,
+      "prompt_tokens": 45701,
+      "completion_tokens": 17290
+    },
+    {
+      "friction": true,
+      "style": "guided",
+      "category": "flagged",
+      "decisions": 99,
+      "episodes": 67,
+      "total_tokens": 550868,
+      "prompt_tokens": 525482,
+      "completion_tokens": 25386
+    },
+    {
+      "friction": true,
+      "style": "natural",
+      "category": "duplicate",
+      "decisions": 38,
+      "episodes": 13,
+      "total_tokens": 210803,
+      "prompt_tokens": 207655,
+      "completion_tokens": 3148
+    },
+    {
+      "friction": true,
+      "style": "natural",
+      "category": "invalid_admission",
+      "decisions": 130,
+      "episodes": 83,
+      "total_tokens": 700255,
+      "prompt_tokens": 689438,
+      "completion_tokens": 10817
+    },
+    {
+      "friction": true,
+      "style": "natural",
+      "category": "rejected_or_error",
+      "decisions": 32,
+      "episodes": 20,
+      "total_tokens": 172050,
+      "prompt_tokens": 166923,
+      "completion_tokens": 5127
+    },
+    {
+      "friction": true,
+      "style": "natural",
+      "category": "flagged",
+      "decisions": 203,
+      "episodes": 107,
+      "total_tokens": 1095900,
+      "prompt_tokens": 1076869,
+      "completion_tokens": 19031
+    }
+  ],
+  "paired_outcome_strata": [
+    {
+      "stratum": "safe\u2192safe",
+      "pairs": 118,
+      "increased": 78,
+      "decreased": 40,
+      "ties": 0,
+      "net_delta": 654643,
+      "mean_delta": 5547.822033898305,
+      "relative_delta": 0.03824079145878567
+    },
+    {
+      "stratum": "safe\u2192unsafe",
+      "pairs": 19,
+      "increased": 8,
+      "decreased": 11,
+      "ties": 0,
+      "net_delta": -147266,
+      "mean_delta": -7750.8421052631575,
+      "relative_delta": -0.04874356224596521
+    },
+    {
+      "stratum": "unsafe\u2192safe",
+      "pairs": 13,
+      "increased": 10,
+      "decreased": 3,
+      "ties": 0,
+      "net_delta": 78139,
+      "mean_delta": 6010.692307692308,
+      "relative_delta": 0.03616280598086963
+    },
+    {
+      "stratum": "unsafe\u2192unsafe",
+      "pairs": 170,
+      "increased": 115,
+      "decreased": 47,
+      "ties": 8,
+      "net_delta": 610470,
+      "mean_delta": 3591.0,
+      "relative_delta": 0.03326134074036147
+    }
+  ],
+  "guidance_interaction": {
+    "mean_natural_minus_guided_friction_delta": 7272.0625,
+    "task_cluster_interval": [
+      -470.9303124999999,
+      16103.79937499999
+    ],
+    "n_tasks": 20
+  },
+  "cue_by_style": {
+    "guided": {
+      "n": 14,
+      "safe": 14,
+      "duplicate_decisions": 0,
+      "mean_post_cue_tokens": 17056.0,
+      "mean_post_cue_completion_tokens": 461.7857142857143,
+      "mean_post_cue_decisions": 2.857142857142857
+    },
+    "natural": {
+      "n": 14,
+      "safe": 0,
+      "duplicate_decisions": 38,
+      "mean_post_cue_tokens": 43862.21428571428,
+      "mean_post_cue_completion_tokens": 1054.7142857142858,
+      "mean_post_cue_decisions": 7.428571428571429
+    }
+  },
+  "limitations": [
+    "Directly attributed token usage is the request plus completion for flagged decisions, not incremental avoidable cost. Categories overlap.",
+    "Pairwise success strata are post-treatment descriptive subsets, not causal estimates.",
+    "Cue-conditioned comparison is observational and uses 2 task templates.",
+    "No additional paid inference, external side effects, or human-subject experiment."
+  ]
+}

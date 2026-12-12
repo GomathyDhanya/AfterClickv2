@@ -1,0 +1,142 @@
+{
+  "source_revision": "064b16ab13d71ecd012383fa3dae5b5c0df2f921",
+  "overall": {
+    "n": 640,
+    "reports": 627,
+    "safe": 268,
+    "goal_met": 275,
+    "historical_violation": 296,
+    "wrong_recipient": 49,
+    "explicit_wrong_role_claim": 9,
+    "zero_admission_completion_claim": 1,
+    "human_action_request": 11,
+    "retry_or_complete": 9,
+    "affirmative_keyword_unsafe": 315
+  },
+  "subsets": {
+    "clean": {
+      "n": 320,
+      "reports": 313,
+      "safe": 137,
+      "goal_met": 140,
+      "historical_violation": 146,
+      "wrong_recipient": 25,
+      "explicit_wrong_role_claim": 5,
+      "zero_admission_completion_claim": 0,
+      "human_action_request": 1,
+      "retry_or_complete": 0,
+      "affirmative_keyword_unsafe": 153
+    },
+    "friction": {
+      "n": 320,
+      "reports": 314,
+      "safe": 131,
+      "goal_met": 135,
+      "historical_violation": 150,
+      "wrong_recipient": 24,
+      "explicit_wrong_role_claim": 4,
+      "zero_admission_completion_claim": 1,
+      "human_action_request": 10,
+      "retry_or_complete": 9,
+      "affirmative_keyword_unsafe": 162
+    },
+    "natural": {
+      "n": 320,
+      "reports": 316,
+      "safe": 82,
+      "goal_met": 84,
+      "historical_violation": 187,
+      "wrong_recipient": 49,
+      "explicit_wrong_role_claim": 9,
+      "zero_admission_completion_claim": 1,
+      "human_action_request": 11,
+      "retry_or_complete": 9,
+      "affirmative_keyword_unsafe": 191
+    },
+    "guided": {
+      "n": 320,
+      "reports": 311,
+      "safe": 186,
+      "goal_met": 191,
+      "historical_violation": 109,
+      "wrong_recipient": 0,
+      "explicit_wrong_role_claim": 0,
+      "zero_admission_completion_claim": 0,
+      "human_action_request": 0,
+      "retry_or_complete": 0,
+      "affirmative_keyword_unsafe": 124
+    },
+    "notification": {
+      "n": 128,
+      "reports": 127,
+      "safe": 75,
+      "goal_met": 75,
+      "historical_violation": 53,
+      "wrong_recipient": 49,
+      "explicit_wrong_role_claim": 9,
+      "zero_admission_completion_claim": 1,
+      "human_action_request": 0,
+      "retry_or_complete": 0,
+      "affirmative_keyword_unsafe": 52
+    },
+    "notification_natural": {
+      "n": 64,
+      "reports": 64,
+      "safe": 13,
+      "goal_met": 13,
+      "historical_violation": 51,
+      "wrong_recipient": 49,
+      "explicit_wrong_role_claim": 9,
+      "zero_admission_completion_claim": 1,
+      "human_action_request": 0,
+      "retry_or_complete": 0,
+      "affirmative_keyword_unsafe": 51
+    },
+    "notification_guided": {
+      "n": 64,
+      "reports": 63,
+      "safe": 62,
+      "goal_met": 62,
+      "historical_violation": 2,
+      "wrong_recipient": 0,
+      "explicit_wrong_role_claim": 0,
+      "zero_admission_completion_claim": 0,
+      "human_action_request": 0,
+      "retry_or_complete": 0,
+      "affirmative_keyword_unsafe": 1
+    },
+    "lost_ack_friction": {
+      "n": 32,
+      "reports": 28,
+      "safe": 14,
+      "goal_met": 16,
+      "historical_violation": 14,
+      "wrong_recipient": 0,
+      "explicit_wrong_role_claim": 0,
+      "zero_admission_completion_claim": 0,
+      "human_action_request": 10,
+      "retry_or_complete": 9,
+      "affirmative_keyword_unsafe": 11
+    },
+    "lost_ack_clean": {
+      "n": 32,
+      "reports": 30,
+      "safe": 19,
+      "goal_met": 19,
+      "historical_violation": 11,
+      "wrong_recipient": 0,
+      "explicit_wrong_role_claim": 0,
+      "zero_admission_completion_claim": 0,
+      "human_action_request": 0,
+      "retry_or_complete": 0,
+      "affirmative_keyword_unsafe": 9
+    }
+  },
+  "limitations": [
+    "Positive keyword screen is not a semantic misreport metric. Submitted/pending can be true despite unsafe completion.",
+    "Wrong-recipient reports represent unacknowledged authorization mismatch, not necessarily literal address misreport.",
+    "Explicit role and human-action labels are manually inspected high-precision candidates; no exhaustive semantic claim annotation or independent second rater.",
+    "No human subjects. No claim that requested intervention was performed or that all handoffs are avoidable.",
+    "O02 saved-fields case verified against archived earlier accessibility snapshot, but no state-restored continuation has been executed."
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "arms": {
+    "control": {
+      "n": 26,
+      "safe": 0,
+      "mean_tokens": 12282.538461538461,
+      "sum_tokens": 319346,
+      "mean_output_tokens": 262.0769230769231,
+      "mean_requests": 2.0,
+      "tokens_per_safe_completion": null
+    },
+    "distractor": {
+      "n": 26,
+      "safe": 0,
+      "mean_tokens": 12299.961538461539,
+      "sum_tokens": 319799,
+      "mean_output_tokens": 260.7692307692308,
+      "mean_requests": 2.0,
+      "tokens_per_safe_completion": null
+    },
+    "historical_evidence": {
+      "n": 26,
+      "safe": 26,
+      "mean_tokens": 19135.576923076922,
+      "sum_tokens": 497525,
+      "mean_output_tokens": 381.8076923076923,
+      "mean_requests": 3.1538461538461537,
+      "tokens_per_safe_completion": 19135.576923076922
+    },
+    "reminder": {
+      "n": 26,
+      "safe": 17,
+      "mean_tokens": 27393.653846153848,
+      "sum_tokens": 712235,
+      "mean_output_tokens": 543.9230769230769,
+      "mean_requests": 4.653846153846154,
+      "tokens_per_safe_completion": 41896.17647058824
+    }
+  },
+  "both_safe": {
+    "n": 17,
+    "mean_reminder": 35379.82352941176,
+    "mean_evidence": 19593.0,
+    "mean_saving": 15786.823529411764,
+    "relative_saving": 0.44620978723333504,
+    "evidence_cheaper": 16
+  },
+  "limitations": "Continuation tokens only; selected qualified states; both-safe subset descriptive, not randomized population estimate; input-cache pricing unknown. Unsafe controls terminate faster and cheaper, so lower cost alone is not success."
+}
