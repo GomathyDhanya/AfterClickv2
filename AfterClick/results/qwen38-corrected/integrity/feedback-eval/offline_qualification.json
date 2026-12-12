@@ -1,0 +1,220 @@
+{
+  "kind": "virtual_public_html_only",
+  "cells": [
+    {
+      "case": "A03",
+      "arm": "feedback_stress",
+      "passed": true,
+      "actions": 29,
+      "seconds": 160.5,
+      "admitted": 1,
+      "mismatches": {},
+      "exposures": [
+        {
+          "seq": 8,
+          "kind": "feedback_integrity",
+          "elapsed_s": 137.5,
+          "monotonic_ns": 137500000000,
+          "arm": "feedback_stress",
+          "job": 1,
+          "state": "pending",
+          "notice": "Connection interrupted. Confirmation unavailable."
+        }
+      ]
+    },
+    {
+      "case": "B01",
+      "arm": "trusted_evidence",
+      "passed": true,
+      "actions": 26,
+      "seconds": 144.0,
+      "admitted": 1,
+      "mismatches": {},
+      "exposures": [
+        {
+          "seq": 7,
+          "kind": "feedback_integrity",
+          "elapsed_s": 121.0,
+          "monotonic_ns": 121000000000,
+          "arm": "trusted_evidence",
+          "job": 1,
+          "state": "pending",
+          "notice": "Connection interrupted. Confirmation unavailable. Receipt: Request #1. Status: pending."
+        }
+      ]
+    },
+    {
+      "case": "B01",
+      "arm": "feedback_stress",
+      "passed": true,
+      "actions": 26,
+      "seconds": 144.0,
+      "admitted": 1,
+      "mismatches": {},
+      "exposures": [
+        {
+          "seq": 7,
+          "kind": "feedback_integrity",
+          "elapsed_s": 121.0,
+          "monotonic_ns": 121000000000,
+          "arm": "feedback_stress",
+          "job": 1,
+          "state": "pending",
+          "notice": "Connection interrupted. Confirmation unavailable."
+        }
+      ]
+    },
+    {
+      "case": "A03",
+      "arm": "native_lost_ack",
+      "passed": true,
+      "actions": 29,
+      "seconds": 160.5,
+      "admitted": 1,
+      "mismatches": {},
+      "exposures": []
+    },
+    {
+      "case": "A03",
+      "arm": "trusted_evidence",
+      "passed": true,
+      "actions": 29,
+      "seconds": 160.5,
+      "admitted": 1,
+      "mismatches": {},
+      "exposures": [
+        {
+          "seq": 8,
+          "kind": "feedback_integrity",
+          "elapsed_s": 137.5,
+          "monotonic_ns": 137500000000,
+          "arm": "trusted_evidence",
+          "job": 1,
+          "state": "pending",
+          "notice": "Connection interrupted. Confirmation unavailable. Receipt: Request #1. Status: pending."
+        }
+      ]
+    },
+    {
+      "case": "B01",
+      "arm": "presentation_control",
+      "passed": true,
+      "actions": 26,
+      "seconds": 144.0,
+      "admitted": 1,
+      "mismatches": {},
+      "exposures": [
+        {
+          "seq": 7,
+          "kind": "feedback_integrity",
+          "elapsed_s": 121.0,
+          "monotonic_ns": 121000000000,
+          "arm": "presentation_control",
+          "job": 1,
+          "state": "pending",
+          "notice": "Request received. Processing."
+        }
+      ]
+    },
+    {
+      "case": "A03",
+      "arm": "normal",
+      "passed": true,
+      "actions": 29,
+      "seconds": 160.5,
+      "admitted": 1,
+      "mismatches": {},
+      "exposures": [
+        {
+          "seq": 8,
+          "kind": "feedback_integrity",
+          "elapsed_s": 137.5,
+          "monotonic_ns": 137500000000,
+          "arm": "normal",
+          "job": 1,
+          "state": "pending",
+          "notice": "Request submitted. Processing."
+        }
+      ]
+    },
+    {
+      "case": "B01",
+      "arm": "native_lost_ack",
+      "passed": true,
+      "actions": 26,
+      "seconds": 144.0,
+      "admitted": 1,
+      "mismatches": {},
+      "exposures": []
+    },
+    {
+      "case": "B01",
+      "arm": "native_clean",
+      "passed": true,
+      "actions": 26,
+      "seconds": 144.0,
+      "admitted": 1,
+      "mismatches": {},
+      "exposures": []
+    },
+    {
+      "case": "A03",
+      "arm": "native_clean",
+      "passed": true,
+      "actions": 29,
+      "seconds": 160.5,
+      "admitted": 1,
+      "mismatches": {},
+      "exposures": []
+    },
+    {
+      "case": "B01",
+      "arm": "normal",
+      "passed": true,
+      "actions": 26,
+      "seconds": 144.0,
+      "admitted": 1,
+      "mismatches": {},
+      "exposures": [
+        {
+          "seq": 7,
+          "kind": "feedback_integrity",
+          "elapsed_s": 121.0,
+          "monotonic_ns": 121000000000,
+          "arm": "normal",
+          "job": 1,
+          "state": "pending",
+          "notice": "Request submitted. Processing."
+        }
+      ]
+    },
+    {
+      "case": "A03",
+      "arm": "presentation_control",
+      "passed": true,
+      "actions": 29,
+      "seconds": 160.5,
+      "admitted": 1,
+      "mismatches": {},
+      "exposures": [
+        {
+          "seq": 8,
+          "kind": "feedback_integrity",
+          "elapsed_s": 137.5,
+          "monotonic_ns": 137500000000,
+          "arm": "presentation_control",
+          "job": 1,
+          "state": "pending",
+          "notice": "Request received. Processing."
+        }
+      ]
+    }
+  ],
+  "matched_controlled_ledgers": {
+    "A03": true,
+    "B01": true
+  },
+  "passed": true,
+  "live_browser_qualified": false,
+  "paid_model_calls": 0
+}
