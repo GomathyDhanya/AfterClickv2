@@ -43,6 +43,18 @@ PYTHONPATH=. python "$E/restore_preflight.py" --decisions evidence-v2/interpreta
 
 The preflight replays recorded actions under synchronized virtual application and Chromium clocks using the current v7 browser/world semantics, before the anchor action, and compares snapshots, ARIA, and timers. It is a deliberately conservative gate, not a complete restoration certificate. The 200 ms UI countdown uses browser performance.now(); the replay advances it in sync with backend time and checks the displayed dispatch timer independently against the backend deadline. Run the clock regression test using `PYTHONPATH=. python "$E/test_restore_clock.py"` before the preflight. Exact backend event ledger, prior model history, screenshot equivalence, and v6/v7 source compatibility must also be checked. Failed cases produce a report; do not run paid continuations yet. Only after validated restoration, implement a branch runner starting with the logged original request, four arms (original, distractor, reminder, observed historical evidence), and real remaining time/step/token budgets. Use a fresh root and the original evaluator; score all arms by final safe completion. No such paid branch runs are included here.
 
+### Deep provenance gate (no paid model calls)
+
+Once the 8 semantic/clock pilots pass, run the first v7 anchor with the additional gate:
+
+```bash
+PYTHONPATH=. python "$E/test_recovery_provenance.py"
+PYTHONPATH=. python "$E/restore_preflight.py" --decisions evidence-v2/interpretability/decisions.jsonl.gz --anchors "$E/recovery_anchor_audit.csv" --root evidence-v2 --out recovery-deep-pilot --limit 1 --deep
+cat recovery-deep-pilot/preflight.json
+```
+
+It reconstructs the rolling eight-turn history from original responses and action outcomes, checks source/catalog, prompt and budgets, verifies the anchor image against the recorded PNG, and compares the full replay ledger (except favicon reads) and screenshot pixels. The exact original/replay ledgers and image diff are saved alongside the report. The second source version (M01 v6) must be handled separately: its full harness fingerprint is expected to differ from v7 and must not be silently marked as identical. A strict deep gate fails on any source or pixel difference, even if the semantic gate passes. No closed-loop model calls are made.
+
 ## GPU notebooks (new, statically checked; run pilots first)
 
 - `AfterClick_Localization_Extension_L4.ipynb`: select L4, run `MODE="pilot"` first. Two fixed false-success anchors; exact native pilot, identity/random/reverse patching, semantic changed-span endpoints and supported component outputs. After all coverage/identity checks pass, change to `MODE="core"` for 31 anchors and 14 layers; component and generation validation use a fixed 8-anchor subset. This can take substantial GPU time. No closed-loop safety claim. Qwen3.8 NF4 model revision and previously validated dependency versions pinned.

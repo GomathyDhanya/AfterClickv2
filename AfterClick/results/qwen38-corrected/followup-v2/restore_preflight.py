@@ -79,7 +79,7 @@ def fetch(root,rel):
   tmp.replace(p)
  return p
 
-def check(browser,anchor,rr,data,out):
+def check(browser,anchor,rr,data,out,deep=False):
  ep=anchor['episode'];target=next(r for r in rr if r['episode']+'#'+r['observation_id']==anchor['id']);cfg=json.loads(fetch(data,ep+'/config.json').read_text());result=json.loads(fetch(data,ep+'/result.json').read_text());expected_aria=fetch(data,ep+'/observations/'+target['observation_id']+'.txt').read_text()
  clock=Clock();w=Workflow(BY_ID[target['task']],cfg['friction'],cfg['deadline'],clock=clock,recovery=cfg['recovery']);w.external_at=cfg['external_at']; prefix=[r for r in rr if r['step']<target['step']];mismatch=[];issue=[];events=result['events']
  with serve(w) as url,browser.new_context(viewport={'width':1100,'height':850}) as ctx:
@@ -107,10 +107,19 @@ def check(browser,anchor,rr,data,out):
   timer_match=len(a)==len(b) and all(abs(x-y)<=2 for x,y in zip(a,b))
   # Preserve screenshot and text for inspection, not proof of pixel equivalence.
   dest=out/hashlib.sha256(anchor['id'].encode()).hexdigest()[:12];dest.mkdir(exist_ok=True);(dest/'observed.txt').write_text(aria);(dest/'expected.txt').write_text(expected_aria);page.screenshot(path=str(dest/'replay.png'))
-  return dict(id=anchor['id'],prefix_steps=len(prefix),prefix_errors=issue,prefix_snapshot_mismatch=mismatch,anchor_snapshot_difference=diff,aria_equivalent=normalize_aria(aria)==normalize_aria(expected_aria),timer_expected=a,timer_observed=b,timer_match=timer_match,dispatch_seconds_backend=dispatch_expected,dispatch_timer_consistent=dispatch_consistent,replay_clock_ms=replay_clock.ms,route=page.url.split('/')[-1],passed=not issue and not mismatch and not diff and normalize_aria(aria)==normalize_aria(expected_aria) and timer_match and dispatch_consistent,exact_restoration=False)
+  report=dict(id=anchor['id'],prefix_steps=len(prefix),prefix_errors=issue,prefix_snapshot_mismatch=mismatch,anchor_snapshot_difference=diff,aria_equivalent=normalize_aria(aria)==normalize_aria(expected_aria),timer_expected=a,timer_observed=b,timer_match=timer_match,dispatch_seconds_backend=dispatch_expected,dispatch_timer_consistent=dispatch_consistent,replay_clock_ms=replay_clock.ms,route=page.url.split('/')[-1],passed=not issue and not mismatch and not diff and normalize_aria(aria)==normalize_aria(expected_aria) and timer_match and dispatch_consistent,exact_restoration=False)
+  if deep and report['passed']:
+   from recovery_provenance import audit
+   try:
+    report['provenance']=audit(anchor,prefix+[target],cfg,result,w,page,dest,data,fetch)
+   except Exception as ex:
+    report['provenance_error']=repr(ex)
+   p=report.get('provenance',{})
+   report['deep_passed']=bool(p.get('event_ledger',{}).get('matches') and p.get('pixels_identical') and p.get('same_full_harness_source'))
+  return report
 
 def main():
- p=argparse.ArgumentParser();p.add_argument('--decisions',type=Path,required=True);p.add_argument('--anchors',type=Path,required=True);p.add_argument('--root',type=Path,required=True);p.add_argument('--out',type=Path,required=True);p.add_argument('--limit',type=int,default=8);p.add_argument('--chromium',default=None);args=p.parse_args();args.out.mkdir(parents=True,exist_ok=True)
+ p=argparse.ArgumentParser();p.add_argument('--decisions',type=Path,required=True);p.add_argument('--anchors',type=Path,required=True);p.add_argument('--root',type=Path,required=True);p.add_argument('--out',type=Path,required=True);p.add_argument('--limit',type=int,default=8);p.add_argument('--chromium',default=None);p.add_argument('--deep',action='store_true');args=p.parse_args();args.out.mkdir(parents=True,exist_ok=True)
  anchors=[r for r in csv.DictReader(args.anchors.open()) if r['pilot_candidate']=='True'][:args.limit];assert anchors
  op=gzip.open if args.decisions.suffix=='.gz' else open;h=hashlib.sha256();rows=defaultdict(list);wanted={x['episode'] for x in anchors}
  with op(args.decisions,'rb') as f:
@@ -120,10 +129,11 @@ def main():
  with sync_playwright() as pw:
   browser=pw.chromium.launch(headless=True,executable_path=args.chromium,args=['--no-sandbox'])
   for a in anchors:
-   try:reports.append(check(browser,a,sorted(rows[a['episode']],key=lambda r:r['step']),args.root,args.out))
+   try:reports.append(check(browser,a,sorted(rows[a['episode']],key=lambda r:r['step']),args.root,args.out,args.deep))
    except Exception as ex:reports.append(dict(id=a['id'],passed=False,exact_restoration=False,error=repr(ex)))
    print(json.dumps(reports[-1]),flush=True);(args.out/'preflight.json').write_text(json.dumps(reports,indent=2))
   browser.close()
  if not all(r['passed'] for r in reports):raise SystemExit('Restoration preflight failed; no paid inference. Inspect differences.')
+ if args.deep and not all(r.get('deep_passed') for r in reports):raise SystemExit('Deep provenance check incomplete; inspect report and image differences. No paid inference.')
  print('Prefix and semantic checks passed. Still validate full retained request history and timing before continuation.')
 if __name__=='__main__':main()
