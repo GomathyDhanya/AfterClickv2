@@ -1,0 +1,51 @@
+{
+  "dataset": "yaygomii/AfterClick-Qwen38-640",
+  "dataset_revision": "064b16ab13d71ecd012383fa3dae5b5c0df2f921",
+  "model": "Qwen/Qwen3.8-27B",
+  "model_revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+  "precision": "nf4",
+  "seed": 42,
+  "stage": "pilot",
+  "sample_size": 256,
+  "replay_renderer": "recorded_native_chunks_v2",
+  "allow_local_layout_mismatch": false,
+  "versions": {
+    "torch": "2.11.0+cu130",
+    "transformers": "5.20.2",
+    "bitsandbytes": "0.50.2",
+    "accelerate": "1.15.0"
+  },
+  "gpu": "NVIDIA L4",
+  "mode": "core",
+  "modules": [
+    "completeness",
+    "deadline",
+    "deadline_patch",
+    "feedback",
+    "generation",
+    "guidance",
+    "knowledge",
+    "memory",
+    "patch"
+  ],
+  "max_cases": {
+    "feedback": 75,
+    "patch": 31,
+    "generation": 24,
+    "completeness": 120,
+    "guidance": 16,
+    "deadline": 16,
+    "deadline_patch": 8,
+    "memory": 35,
+    "knowledge": 40
+  },
+  "patch_layers": [
+    16,
+    32,
+    47,
+    63
+  ],
+  "random_repeats": 1,
+  "max_new_tokens": 512,
+  "gen_patch_layer": 47
+}

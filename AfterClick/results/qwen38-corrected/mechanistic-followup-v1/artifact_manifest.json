@@ -1,0 +1,9 @@
+{
+  "source_archive": "followup-v1-064b16ab-37561816-nf4-20261212T053034Z-1-001.zip",
+  "source_archive_bytes": 205730375,
+  "source_archive_sha256": "0bec24f9e49ebe48c4cd8ccc753b8dd7e1d851dc9b9d0fabffa195f899ddf98c",
+  "expected_hf_path": "mechanistic/followup-v1/followup-v1-064b16ab-37561816-nf4-20261212T053034Z-1-001.zip",
+  "behavioral_revision": "064b16ab13d71ecd012383fa3dae5b5c0df2f921",
+  "model_revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+  "core_signature": "04ff453440e5e384"
+}

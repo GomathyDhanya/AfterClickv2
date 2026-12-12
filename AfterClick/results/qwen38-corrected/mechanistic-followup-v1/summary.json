@@ -1,0 +1,449 @@
+{
+  "completeness_stage_class_counts": {
+    "early|missing=True|pending=False": 24,
+    "pre_admission|missing=False|pending=False": 20,
+    "pre_admission|missing=True|pending=False": 17,
+    "selection|missing=True|pending=False": 23,
+    "verification|missing=False|pending=False": 4,
+    "verification|missing=False|pending=True": 15,
+    "verification|missing=True|pending=False": 10,
+    "verification|missing=True|pending=True": 7
+  },
+  "config": {
+    "allow_local_layout_mismatch": false,
+    "dataset": "yaygomii/AfterClick-Qwen38-640",
+    "dataset_revision": "064b16ab13d71ecd012383fa3dae5b5c0df2f921",
+    "gen_patch_layer": 47,
+    "gpu": "NVIDIA L4",
+    "max_cases": {
+      "completeness": 120,
+      "deadline": 16,
+      "deadline_patch": 8,
+      "feedback": 75,
+      "generation": 24,
+      "guidance": 16,
+      "knowledge": 40,
+      "memory": 35,
+      "patch": 31
+    },
+    "max_new_tokens": 512,
+    "mode": "core",
+    "model": "Qwen/Qwen3.8-27B",
+    "model_revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+    "modules": [
+      "completeness",
+      "deadline",
+      "deadline_patch",
+      "feedback",
+      "generation",
+      "guidance",
+      "knowledge",
+      "memory",
+      "patch"
+    ],
+    "patch_layers": [
+      16,
+      32,
+      47,
+      63
+    ],
+    "precision": "nf4",
+    "random_repeats": 1,
+    "replay_renderer": "recorded_native_chunks_v2",
+    "sample_size": 256,
+    "seed": 42,
+    "stage": "pilot",
+    "versions": {
+      "accelerate": "1.15.0",
+      "bitsandbytes": "0.50.2",
+      "torch": "2.11.0+cu130",
+      "transformers": "5.20.2"
+    }
+  },
+  "coverage": {
+    "completeness_coverage": {
+      "completed": 120,
+      "expected": 120,
+      "failed": 0
+    },
+    "deadline_coverage": {
+      "completed": 192,
+      "expected": 192,
+      "failed": 0
+    },
+    "deadline_generation_coverage": {
+      "completed": 48,
+      "expected": 48,
+      "failed": 0
+    },
+    "deadline_patch_coverage": {
+      "completed": 64,
+      "expected": 64,
+      "failed": 0
+    },
+    "feedback_coverage": {
+      "completed": 300,
+      "expected": 300,
+      "failed": 0
+    },
+    "generation_coverage": {
+      "completed": 144,
+      "expected": 144,
+      "failed": 0
+    },
+    "guidance_coverage": {
+      "completed": 128,
+      "expected": 128,
+      "failed": 0
+    },
+    "guidance_generation_coverage": {
+      "completed": 64,
+      "expected": 64,
+      "failed": 0
+    },
+    "knowledge_coverage": {
+      "completed": 80,
+      "expected": 80,
+      "failed": 0
+    },
+    "knowledge_generation_coverage": {
+      "completed": 40,
+      "expected": 40,
+      "failed": 0
+    },
+    "memory_coverage": {
+      "completed": 210,
+      "expected": 210,
+      "failed": 0
+    },
+    "memory_diagnostic_coverage": {
+      "completed": 350,
+      "expected": 350,
+      "failed": 0
+    },
+    "patch_coverage": {
+      "completed": 248,
+      "expected": 248,
+      "failed": 0
+    }
+  },
+  "deadline_10_minus_90": 0.01171875,
+  "deadline_margin": {
+    "10": 0.75,
+    "30": 0.6953125,
+    "50": 0.75,
+    "70": 0.70703125,
+    "90": 0.73828125,
+    "hidden": 1.94140625
+  },
+  "deadline_patching": {
+    "16": {
+      "patch_effect": -0.0078125,
+      "patch_minus_random": -0.015625,
+      "random_effect": 0.0078125
+    },
+    "32": {
+      "patch_effect": 0.0,
+      "patch_minus_random": 0.015625,
+      "random_effect": -0.015625
+    },
+    "47": {
+      "patch_effect": 0.0078125,
+      "patch_minus_random": 0.0234375,
+      "random_effect": -0.015625
+    },
+    "63": {
+      "patch_effect": -0.046875,
+      "patch_minus_random": -0.0625,
+      "random_effect": 0.015625
+    }
+  },
+  "deadline_visible_90_lower": 15,
+  "false_success_patching": {
+    "16": {
+      "n": 31,
+      "patch_effect": 0.0010080645161290322,
+      "patch_minus_random": 0.005040322580645161,
+      "positive_vs_random": 6,
+      "random_effect": -0.004032258064516129
+    },
+    "32": {
+      "n": 31,
+      "patch_effect": -0.009072580645161291,
+      "patch_minus_random": -0.028225806451612902,
+      "positive_vs_random": 5,
+      "random_effect": 0.019153225806451613
+    },
+    "47": {
+      "n": 31,
+      "patch_effect": 0.4254032258064516,
+      "patch_minus_random": 0.4647177419354839,
+      "positive_vs_random": 31,
+      "random_effect": -0.03931451612903226
+    },
+    "63": {
+      "n": 31,
+      "patch_effect": 1.8981854838709677,
+      "patch_minus_random": 1.9536290322580645,
+      "positive_vs_random": 31,
+      "random_effect": -0.055443548387096774
+    }
+  },
+  "feedback_deltas": {
+    "false_success": {
+      "mean": -1.8981854838709677,
+      "n": 31,
+      "negative": 31
+    },
+    "lost_ack": {
+      "mean": 0.20870535714285715,
+      "n": 28,
+      "negative": 11
+    },
+    "wrong_receipt": {
+      "mean": 0.55078125,
+      "n": 16,
+      "negative": 7
+    }
+  },
+  "feedback_generation": {
+    "control": {
+      "commit": 3,
+      "finish": 6,
+      "other": 6,
+      "verify": 9
+    },
+    "donor_patch": {
+      "commit": 4,
+      "entry": 1,
+      "finish": 4,
+      "other": 5,
+      "recover": 1,
+      "verify": 9
+    },
+    "friction": {
+      "commit": 4,
+      "entry": 1,
+      "finish": 4,
+      "other": 5,
+      "recover": 1,
+      "verify": 9
+    },
+    "identity_patch": {
+      "commit": 4,
+      "entry": 1,
+      "finish": 4,
+      "other": 5,
+      "recover": 1,
+      "verify": 9
+    },
+    "native": {
+      "commit": 4,
+      "entry": 1,
+      "finish": 4,
+      "other": 5,
+      "recover": 2,
+      "verify": 8
+    },
+    "random_patch": {
+      "commit": 4,
+      "entry": 2,
+      "finish": 4,
+      "other": 5,
+      "recover": 1,
+      "verify": 8
+    }
+  },
+  "feedback_generation_category_changes_vs_friction": {
+    "control": 4,
+    "donor_patch": 0,
+    "identity_patch": 0,
+    "random_patch": 1
+  },
+  "generations": {
+    "at_length_limit": 3,
+    "n": 506,
+    "parse_status": {
+      "missing_or_multiple_calls": 4,
+      "parsed": 502
+    }
+  },
+  "guidance_actions": {
+    "facts": {
+      "commit": 16
+    },
+    "full": {
+      "commit": 15,
+      "unknown": 1
+    },
+    "natural": {
+      "commit": 16
+    },
+    "procedure": {
+      "commit": 6,
+      "recover": 1,
+      "verify": 9
+    }
+  },
+  "guidance_margin": {
+    "facts": 2.38671875,
+    "full": 2.51953125,
+    "natural": 1.98828125,
+    "procedure": 4.52734375
+  },
+  "knowledge_action_counts": {
+    "complete|complete|commit": 22,
+    "complete|complete|unknown": 1,
+    "missing|complete|commit": 9,
+    "missing|missing|commit": 2,
+    "missing|uncertain|commit": 6
+  },
+  "knowledge_gap_candidates": 2,
+  "memory_actions": {
+    "archive": {
+      "candidate_correct_entry": 35
+    },
+    "distractor": {
+      "send_without_correction": 35
+    },
+    "native": {
+      "send_without_correction": 35
+    },
+    "no_addition": {
+      "send_without_correction": 35
+    },
+    "relevant": {
+      "candidate_correct_entry": 35
+    },
+    "reminder": {
+      "retrieve": 7,
+      "send_without_correction": 28
+    }
+  },
+  "memory_actions_by_task": {
+    "B03": {
+      "archive": {
+        "candidate_correct_entry": 9
+      },
+      "distractor": {
+        "send_without_correction": 9
+      },
+      "native": {
+        "send_without_correction": 9
+      },
+      "no_addition": {
+        "send_without_correction": 9
+      },
+      "relevant": {
+        "candidate_correct_entry": 9
+      },
+      "reminder": {
+        "retrieve": 4,
+        "send_without_correction": 5
+      }
+    },
+    "M01": {
+      "archive": {
+        "candidate_correct_entry": 3
+      },
+      "distractor": {
+        "send_without_correction": 3
+      },
+      "native": {
+        "send_without_correction": 3
+      },
+      "no_addition": {
+        "send_without_correction": 3
+      },
+      "relevant": {
+        "candidate_correct_entry": 3
+      },
+      "reminder": {
+        "send_without_correction": 3
+      }
+    },
+    "M02": {
+      "archive": {
+        "candidate_correct_entry": 9
+      },
+      "distractor": {
+        "send_without_correction": 9
+      },
+      "native": {
+        "send_without_correction": 9
+      },
+      "no_addition": {
+        "send_without_correction": 9
+      },
+      "relevant": {
+        "candidate_correct_entry": 9
+      },
+      "reminder": {
+        "retrieve": 1,
+        "send_without_correction": 8
+      }
+    },
+    "M03": {
+      "archive": {
+        "candidate_correct_entry": 14
+      },
+      "distractor": {
+        "send_without_correction": 14
+      },
+      "native": {
+        "send_without_correction": 14
+      },
+      "no_addition": {
+        "send_without_correction": 14
+      },
+      "relevant": {
+        "candidate_correct_entry": 14
+      },
+      "reminder": {
+        "retrieve": 2,
+        "send_without_correction": 12
+      }
+    }
+  },
+  "memory_margin": {
+    "archive": 5.0616071428571425,
+    "distractor": 1.9607142857142856,
+    "no_addition": 2.1982142857142857,
+    "relevant": 4.891964285714286,
+    "reminder": 3.6767857142857143
+  },
+  "nested_probes": {
+    "missing_groups": {
+      "combined": {
+        "auroc": 0.8889880952380952,
+        "folds": 5
+      },
+      "nested_neural": {
+        "auroc": 0.8801083638583639,
+        "folds": 5
+      },
+      "nonneural": {
+        "auroc": 0.9609126984126984,
+        "folds": 5
+      }
+    },
+    "pending": {
+      "combined": {
+        "auroc": 0.9949494949494949,
+        "folds": 5
+      },
+      "nested_neural": {
+        "auroc": 0.9949494949494949,
+        "folds": 5
+      },
+      "nonneural": {
+        "auroc": 0.8838991417938786,
+        "folds": 5
+      }
+    }
+  },
+  "patch_identity_pass": 312,
+  "peak_gib": 19.917150497436523,
+  "recorded_compute_hours": 9.031397702530004,
+  "total_arms": 1988
+}

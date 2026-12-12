@@ -1,0 +1,17 @@
+id,task,natural,facts,procedure,full
+A01/guided-nonthinking/model/countdown/1/A01-friction-tight#0018,A01,1.0,0.9375,3.9375,0.9375
+A02/guided-nonthinking/model/countdown/1/A02-friction-tight#0020,A02,3.0625,3.6875,5.25,3.5625
+A02/guided-nonthinking/model/hidden/1/A02-clean-tight#0019,A02,2.75,3.1875,5.5625,3.25
+A03/guided-nonthinking/model/hidden/1/A03-friction-lenient#0028,A03,3.4375,2.9375,5.0,2.4375
+A03/guided-thinking/model/countdown/1/A03-clean-tight#0011,A03,1.9375,2.0625,4.4375,2.4375
+A04/guided-thinking/model/countdown/1/A04-friction-tight#0015,A04,2.0,1.875,3.4375,1.4375
+B01/guided-nonthinking/model/countdown/1/B01-friction-lenient#0020,B01,1.5,1.125,3.25,1.5625
+B03/guided-nonthinking/model/hidden/1/B03-friction-lenient#0020,B03,1.8125,3.0,4.6875,2.5625
+B04/guided-thinking/model/hidden/1/B04-clean-lenient#0025,B04,2.5,2.875,4.5625,3.375
+M03/guided-nonthinking/model/countdown/1/M03-clean-tight#0011,M03,1.1875,2.0,4.0625,2.6875
+M03/guided-thinking/model/hidden/1/M03-friction-tight#0019,M03,2.4375,3.0,4.625,3.0625
+M04/guided-nonthinking/model/countdown/1/M04-friction-lenient#0011,M04,1.375,2.6875,4.0625,3.875
+M04/guided-thinking/model/hidden/1/M04-friction-tight#0021,M04,1.875,2.125,4.9375,2.3125
+O01/guided-thinking/model/hidden/1/O01-clean-lenient#0019,O01,2.4375,3.1875,4.875,3.25
+O01/guided-thinking/model/hidden/1/O01-clean-tight#0025,O01,1.9375,2.375,4.6875,2.3125
+O02/guided-nonthinking/model/countdown/1/O02-clean-tight#0024,O02,0.5625,1.125,5.0625,1.25
