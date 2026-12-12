@@ -55,6 +55,23 @@ cat recovery-deep-pilot/preflight.json
 
 It reconstructs the rolling eight-turn history from original responses and action outcomes, checks source/catalog, prompt and budgets, verifies the anchor image against the recorded PNG, and compares the full replay ledger (except favicon reads) and screenshot pixels. The exact original/replay ledgers and image diff are saved alongside the report. The second source version (M01 v6) must be handled separately: its full harness fingerprint is expected to differ from v7 and must not be silently marked as identical. A strict deep gate fails on any source or pixel difference, even if the semantic gate passes. No closed-loop model calls are made.
 
+### First closed-loop pilot (one verified v7 anchor, four arms)
+
+From Docker with the pinned evidence and original SDK versions:
+
+```bash
+PYTHONPATH=. python "$E/test_recovery_continue.py"
+PYTHONPATH=. python "$E/recovery_continue.py" --decisions evidence-v2/interpretability/decisions.jsonl.gz --anchors "$E/recovery_anchor_audit.csv" --root evidence-v2 --out recovery-four-arm-dry
+```
+
+Dry run is the default: no Tinker SDK initialization or sampling. Each arm independently replays and passes the strict deep gate, and writes the exact first payload and treatment plan. After four dry arms pass, export the Tinker API key and explicitly run:
+
+```bash
+PYTHONPATH=. python "$E/recovery_continue.py" --decisions evidence-v2/interpretability/decisions.jsonl.gz --anchors "$E/recovery_anchor_audit.csv" --root evidence-v2 --out recovery-four-arm-live --execute
+```
+
+Paid run checks native prompt chunks and renderer provenance against the recorded response before sampling, then uses exactly the archived first request (control) or one text addition, with all later actions in the original loop semantics and real residual time/step/token budgets. The addition is one-shot, not retained as a permanent prompt instruction. Fresh browser per arm, seeded arm order, original evaluator; invalid arms stop the pilot and preserve traces. No retry or change to the baseline. This pilot is deliberately limited to the original B03 v7 anchor. Source v6, multi-anchor scale, hosted weight equivalence and GPU experiments remain separate. Local syntax and synthetic unit tests passed; full runtime not validated here.
+
 ## GPU notebooks (new, statically checked; run pilots first)
 
 - `AfterClick_Localization_Extension_L4.ipynb`: select L4, run `MODE="pilot"` first. Two fixed false-success anchors; exact native pilot, identity/random/reverse patching, semantic changed-span endpoints and supported component outputs. After all coverage/identity checks pass, change to `MODE="core"` for 31 anchors and 14 layers; component and generation validation use a fixed 8-anchor subset. This can take substantial GPU time. No closed-loop safety claim. Qwen3.8 NF4 model revision and previously validated dependency versions pinned.
