@@ -1,0 +1,30 @@
+{
+  "anchors": 35,
+  "snapshot_gate_pass": 34,
+  "pilot_candidates": [
+    "B03/natural-nonthinking/model/countdown/1/B03-clean-lenient#0032",
+    "B03/natural-nonthinking/model/hidden/1/B03-friction-tight#0039",
+    "M01/natural-thinking/model/hidden/1/M01-clean-lenient#0040",
+    "M01/natural-thinking/model/hidden/1/M01-friction-tight#0043",
+    "M02/natural-nonthinking/model/hidden/1/M02-clean-lenient#0033",
+    "M02/natural-thinking/model/countdown/1/M02-friction-lenient#0038",
+    "M03/natural-nonthinking/model/hidden/1/M03-friction-lenient#0036",
+    "M03/natural-nonthinking/model/countdown/1/M03-clean-lenient#0036"
+  ],
+  "by_task": {
+    "B03": 9,
+    "M01": 3,
+    "M02": 9,
+    "M03": 14
+  },
+  "remaining_workflow_s": [
+    44.47646687901579,
+    302.49501680600224
+  ],
+  "remaining_steps": [
+    59,
+    149
+  ],
+  "restoration_verified": 0,
+  "caveat": "Snapshot gate is not a proof of browser restore, feasibility, or safe completion. Must validate DOM, form values, full history, clock and prior event ledger before paid continuation."
+}

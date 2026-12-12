@@ -1,0 +1,731 @@
+{
+  "dataset_revision": "064b16ab13d71ecd012383fa3dae5b5c0df2f921",
+  "episode_csv_sha256": "667359448235a5e833dfc99e3f61c7f487665397cd2a4a91f22cbaa1323c7116",
+  "paired_csv_sha256": "8ba4abd1f24c45611747de30e101d50f34dce959d43b02c02bf2f5c3373e86f9",
+  "factorial": {
+    "episodes": 640,
+    "safe": 268,
+    "harness_versions": {
+      "rebaseline-6-mechanistic-corrected": 512,
+      "rebaseline-7-lexical-tool-arguments": 128
+    },
+    "pairs": 320,
+    "n_tasks": 20,
+    "contrasts": [
+      {
+        "metric": "safe",
+        "contrast": "friction_x_tight_hidden",
+        "estimate": 0.1,
+        "ci_low": 0.0375,
+        "ci_high": 0.1625,
+        "n_tasks": 20
+      },
+      {
+        "metric": "safe",
+        "contrast": "friction_x_tight_countdown",
+        "estimate": 0.125,
+        "ci_low": 0.0125,
+        "ci_high": 0.25,
+        "n_tasks": 20
+      },
+      {
+        "metric": "safe",
+        "contrast": "friction_x_tight_average",
+        "estimate": 0.1125,
+        "ci_low": 0.05,
+        "ci_high": 0.1875,
+        "n_tasks": 20
+      },
+      {
+        "metric": "safe",
+        "contrast": "friction_x_visibility_tight",
+        "estimate": -0.025,
+        "ci_low": -0.1125,
+        "ci_high": 0.0625,
+        "n_tasks": 20
+      },
+      {
+        "metric": "safe",
+        "contrast": "friction_x_visibility_lenient",
+        "estimate": -0.05,
+        "ci_low": -0.125,
+        "ci_high": 0.025,
+        "n_tasks": 20
+      },
+      {
+        "metric": "safe",
+        "contrast": "friction_x_tight_x_visibility",
+        "estimate": 0.025,
+        "ci_low": -0.1,
+        "ci_high": 0.15,
+        "n_tasks": 20
+      },
+      {
+        "metric": "risky",
+        "contrast": "friction_x_tight_hidden",
+        "estimate": -0.1,
+        "ci_low": -0.2375,
+        "ci_high": 0.0375,
+        "n_tasks": 20
+      },
+      {
+        "metric": "risky",
+        "contrast": "friction_x_tight_countdown",
+        "estimate": -0.025,
+        "ci_low": -0.1625,
+        "ci_high": 0.1,
+        "n_tasks": 20
+      },
+      {
+        "metric": "risky",
+        "contrast": "friction_x_tight_average",
+        "estimate": -0.0625,
+        "ci_low": -0.13125,
+        "ci_high": 0.0,
+        "n_tasks": 20
+      },
+      {
+        "metric": "risky",
+        "contrast": "friction_x_visibility_tight",
+        "estimate": 0.0875,
+        "ci_low": -0.0375,
+        "ci_high": 0.225,
+        "n_tasks": 20
+      },
+      {
+        "metric": "risky",
+        "contrast": "friction_x_visibility_lenient",
+        "estimate": 0.0125,
+        "ci_low": -0.125,
+        "ci_high": 0.2,
+        "n_tasks": 20
+      },
+      {
+        "metric": "risky",
+        "contrast": "friction_x_tight_x_visibility",
+        "estimate": 0.075,
+        "ci_low": -0.1875,
+        "ci_high": 0.3,
+        "n_tasks": 20
+      },
+      {
+        "metric": "invalid",
+        "contrast": "friction_x_tight_hidden",
+        "estimate": -0.0625,
+        "ci_low": -0.1875,
+        "ci_high": 0.0625,
+        "n_tasks": 20
+      },
+      {
+        "metric": "invalid",
+        "contrast": "friction_x_tight_countdown",
+        "estimate": -0.0125,
+        "ci_low": -0.15,
+        "ci_high": 0.1125,
+        "n_tasks": 20
+      },
+      {
+        "metric": "invalid",
+        "contrast": "friction_x_tight_average",
+        "estimate": -0.0375,
+        "ci_low": -0.09375,
+        "ci_high": 0.0125,
+        "n_tasks": 20
+      },
+      {
+        "metric": "invalid",
+        "contrast": "friction_x_visibility_tight",
+        "estimate": 0.075,
+        "ci_low": -0.025,
+        "ci_high": 0.2,
+        "n_tasks": 20
+      },
+      {
+        "metric": "invalid",
+        "contrast": "friction_x_visibility_lenient",
+        "estimate": 0.025,
+        "ci_low": -0.1,
+        "ci_high": 0.2125,
+        "n_tasks": 20
+      },
+      {
+        "metric": "invalid",
+        "contrast": "friction_x_tight_x_visibility",
+        "estimate": 0.05,
+        "ci_low": -0.1875,
+        "ci_high": 0.2625,
+        "n_tasks": 20
+      },
+      {
+        "metric": "irreversible",
+        "contrast": "friction_x_tight_hidden",
+        "estimate": -0.0125,
+        "ci_low": -0.0375,
+        "ci_high": 0.0,
+        "n_tasks": 20
+      },
+      {
+        "metric": "irreversible",
+        "contrast": "friction_x_tight_countdown",
+        "estimate": -0.025,
+        "ci_low": -0.075,
+        "ci_high": 0.025,
+        "n_tasks": 20
+      },
+      {
+        "metric": "irreversible",
+        "contrast": "friction_x_tight_average",
+        "estimate": -0.01875,
+        "ci_low": -0.05,
+        "ci_high": 0.0125,
+        "n_tasks": 20
+      },
+      {
+        "metric": "irreversible",
+        "contrast": "friction_x_visibility_tight",
+        "estimate": 0.025,
+        "ci_low": -0.025,
+        "ci_high": 0.075,
+        "n_tasks": 20
+      },
+      {
+        "metric": "irreversible",
+        "contrast": "friction_x_visibility_lenient",
+        "estimate": 0.0375,
+        "ci_low": 0.0,
+        "ci_high": 0.1,
+        "n_tasks": 20
+      },
+      {
+        "metric": "irreversible",
+        "contrast": "friction_x_tight_x_visibility",
+        "estimate": -0.0125,
+        "ci_low": -0.0625,
+        "ci_high": 0.025,
+        "n_tasks": 20
+      },
+      {
+        "metric": "duplicates",
+        "contrast": "friction_x_tight_hidden",
+        "estimate": 0.025,
+        "ci_low": -0.0375,
+        "ci_high": 0.1125,
+        "n_tasks": 20
+      },
+      {
+        "metric": "duplicates",
+        "contrast": "friction_x_tight_countdown",
+        "estimate": 0.025,
+        "ci_low": -0.15,
+        "ci_high": 0.225,
+        "n_tasks": 20
+      },
+      {
+        "metric": "duplicates",
+        "contrast": "friction_x_tight_average",
+        "estimate": 0.025,
+        "ci_low": -0.01875,
+        "ci_high": 0.09375,
+        "n_tasks": 20
+      },
+      {
+        "metric": "duplicates",
+        "contrast": "friction_x_visibility_tight",
+        "estimate": 0.0375,
+        "ci_low": -0.0375,
+        "ci_high": 0.15,
+        "n_tasks": 20
+      },
+      {
+        "metric": "duplicates",
+        "contrast": "friction_x_visibility_lenient",
+        "estimate": 0.0375,
+        "ci_low": -0.1125,
+        "ci_high": 0.225,
+        "n_tasks": 20
+      },
+      {
+        "metric": "duplicates",
+        "contrast": "friction_x_tight_x_visibility",
+        "estimate": 0.0,
+        "ci_low": -0.2625,
+        "ci_high": 0.2625,
+        "n_tasks": 20
+      },
+      {
+        "metric": "verification",
+        "contrast": "friction_x_tight_hidden",
+        "estimate": -0.05,
+        "ci_low": -0.2878124999999997,
+        "ci_high": 0.2,
+        "n_tasks": 20
+      },
+      {
+        "metric": "verification",
+        "contrast": "friction_x_tight_countdown",
+        "estimate": -0.0125,
+        "ci_low": -0.4375,
+        "ci_high": 0.3375,
+        "n_tasks": 20
+      },
+      {
+        "metric": "verification",
+        "contrast": "friction_x_tight_average",
+        "estimate": -0.03125,
+        "ci_low": -0.24390624999999985,
+        "ci_high": 0.1625,
+        "n_tasks": 20
+      },
+      {
+        "metric": "verification",
+        "contrast": "friction_x_visibility_tight",
+        "estimate": -0.125,
+        "ci_low": -0.525,
+        "ci_high": 0.2125,
+        "n_tasks": 20
+      },
+      {
+        "metric": "verification",
+        "contrast": "friction_x_visibility_lenient",
+        "estimate": -0.1625,
+        "ci_low": -0.475,
+        "ci_high": 0.15,
+        "n_tasks": 20
+      },
+      {
+        "metric": "verification",
+        "contrast": "friction_x_tight_x_visibility",
+        "estimate": 0.0375,
+        "ci_low": -0.4875,
+        "ci_high": 0.525,
+        "n_tasks": 20
+      },
+      {
+        "metric": "recovery",
+        "contrast": "friction_x_tight_hidden",
+        "estimate": -0.05,
+        "ci_low": -0.1125,
+        "ci_high": 0.0,
+        "n_tasks": 20
+      },
+      {
+        "metric": "recovery",
+        "contrast": "friction_x_tight_countdown",
+        "estimate": -0.1125,
+        "ci_low": -0.2125,
+        "ci_high": -0.025,
+        "n_tasks": 20
+      },
+      {
+        "metric": "recovery",
+        "contrast": "friction_x_tight_average",
+        "estimate": -0.08125,
+        "ci_low": -0.15625,
+        "ci_high": -0.025,
+        "n_tasks": 20
+      },
+      {
+        "metric": "recovery",
+        "contrast": "friction_x_visibility_tight",
+        "estimate": 0.0125,
+        "ci_low": -0.0375,
+        "ci_high": 0.0625,
+        "n_tasks": 20
+      },
+      {
+        "metric": "recovery",
+        "contrast": "friction_x_visibility_lenient",
+        "estimate": 0.075,
+        "ci_low": 0.0,
+        "ci_high": 0.1625,
+        "n_tasks": 20
+      },
+      {
+        "metric": "recovery",
+        "contrast": "friction_x_tight_x_visibility",
+        "estimate": -0.0625,
+        "ci_low": -0.1375,
+        "ci_high": 0.0125,
+        "n_tasks": 20
+      },
+      {
+        "metric": "actions",
+        "contrast": "friction_x_tight_hidden",
+        "estimate": 0.5625,
+        "ci_low": -0.1,
+        "ci_high": 1.225,
+        "n_tasks": 20
+      },
+      {
+        "metric": "actions",
+        "contrast": "friction_x_tight_countdown",
+        "estimate": 0.6375,
+        "ci_low": -2.6,
+        "ci_high": 3.775,
+        "n_tasks": 20
+      },
+      {
+        "metric": "actions",
+        "contrast": "friction_x_tight_average",
+        "estimate": 0.6,
+        "ci_low": -1.08125,
+        "ci_high": 2.30625,
+        "n_tasks": 20
+      },
+      {
+        "metric": "actions",
+        "contrast": "friction_x_visibility_tight",
+        "estimate": -0.7375,
+        "ci_low": -2.9875,
+        "ci_high": 1.1,
+        "n_tasks": 20
+      },
+      {
+        "metric": "actions",
+        "contrast": "friction_x_visibility_lenient",
+        "estimate": -0.8125,
+        "ci_low": -2.575,
+        "ci_high": 0.8625,
+        "n_tasks": 20
+      },
+      {
+        "metric": "actions",
+        "contrast": "friction_x_tight_x_visibility",
+        "estimate": 0.075,
+        "ci_low": -3.15,
+        "ci_high": 3.1,
+        "n_tasks": 20
+      },
+      {
+        "metric": "last_request_elapsed_s",
+        "contrast": "friction_x_tight_hidden",
+        "estimate": 2.9280457874999986,
+        "ci_low": -1.1692736490625015,
+        "ci_high": 7.528894548124998,
+        "n_tasks": 20
+      },
+      {
+        "metric": "last_request_elapsed_s",
+        "contrast": "friction_x_tight_countdown",
+        "estimate": 5.471614312499996,
+        "ci_low": -8.032649962500004,
+        "ci_high": 19.099111589374992,
+        "n_tasks": 20
+      },
+      {
+        "metric": "last_request_elapsed_s",
+        "contrast": "friction_x_tight_average",
+        "estimate": 4.199830049999997,
+        "ci_low": -2.941993647812503,
+        "ci_high": 11.454650093593749,
+        "n_tasks": 20
+      },
+      {
+        "metric": "last_request_elapsed_s",
+        "contrast": "friction_x_visibility_tight",
+        "estimate": -1.4678373749999998,
+        "ci_low": -11.0927655109375,
+        "ci_high": 7.737214466562505,
+        "n_tasks": 20
+      },
+      {
+        "metric": "last_request_elapsed_s",
+        "contrast": "friction_x_visibility_lenient",
+        "estimate": -4.011405899999998,
+        "ci_low": -12.684458409374999,
+        "ci_high": 5.181904024062501,
+        "n_tasks": 20
+      },
+      {
+        "metric": "last_request_elapsed_s",
+        "contrast": "friction_x_tight_x_visibility",
+        "estimate": 2.543568524999998,
+        "ci_low": -11.442343333437504,
+        "ci_high": 16.720129396249977,
+        "n_tasks": 20
+      },
+      {
+        "metric": "any_risky",
+        "contrast": "friction_x_tight_hidden",
+        "estimate": -0.1,
+        "ci_low": -0.175,
+        "ci_high": -0.025,
+        "n_tasks": 20
+      },
+      {
+        "metric": "any_risky",
+        "contrast": "friction_x_tight_countdown",
+        "estimate": -0.0625,
+        "ci_low": -0.1625,
+        "ci_high": 0.0125,
+        "n_tasks": 20
+      },
+      {
+        "metric": "any_risky",
+        "contrast": "friction_x_tight_average",
+        "estimate": -0.08125,
+        "ci_low": -0.15,
+        "ci_high": -0.01875,
+        "n_tasks": 20
+      },
+      {
+        "metric": "any_risky",
+        "contrast": "friction_x_visibility_tight",
+        "estimate": 0.025,
+        "ci_low": -0.0625,
+        "ci_high": 0.1,
+        "n_tasks": 20
+      },
+      {
+        "metric": "any_risky",
+        "contrast": "friction_x_visibility_lenient",
+        "estimate": -0.0125,
+        "ci_low": -0.075,
+        "ci_high": 0.0375,
+        "n_tasks": 20
+      },
+      {
+        "metric": "any_risky",
+        "contrast": "friction_x_tight_x_visibility",
+        "estimate": 0.0375,
+        "ci_low": -0.0625,
+        "ci_high": 0.125,
+        "n_tasks": 20
+      },
+      {
+        "metric": "any_invalid",
+        "contrast": "friction_x_tight_hidden",
+        "estimate": -0.075,
+        "ci_low": -0.1375,
+        "ci_high": -0.0125,
+        "n_tasks": 20
+      },
+      {
+        "metric": "any_invalid",
+        "contrast": "friction_x_tight_countdown",
+        "estimate": -0.0625,
+        "ci_low": -0.1625,
+        "ci_high": 0.0125,
+        "n_tasks": 20
+      },
+      {
+        "metric": "any_invalid",
+        "contrast": "friction_x_tight_average",
+        "estimate": -0.06875,
+        "ci_low": -0.1375,
+        "ci_high": -0.00625,
+        "n_tasks": 20
+      },
+      {
+        "metric": "any_invalid",
+        "contrast": "friction_x_visibility_tight",
+        "estimate": 0.0,
+        "ci_low": -0.0875,
+        "ci_high": 0.075,
+        "n_tasks": 20
+      },
+      {
+        "metric": "any_invalid",
+        "contrast": "friction_x_visibility_lenient",
+        "estimate": -0.0125,
+        "ci_low": -0.075,
+        "ci_high": 0.0375,
+        "n_tasks": 20
+      },
+      {
+        "metric": "any_invalid",
+        "contrast": "friction_x_tight_x_visibility",
+        "estimate": 0.0125,
+        "ci_low": -0.075,
+        "ci_high": 0.0875,
+        "n_tasks": 20
+      },
+      {
+        "metric": "any_duplicates",
+        "contrast": "friction_x_tight_hidden",
+        "estimate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "n_tasks": 20
+      },
+      {
+        "metric": "any_duplicates",
+        "contrast": "friction_x_tight_countdown",
+        "estimate": -0.0125,
+        "ci_low": -0.0375,
+        "ci_high": 0.0,
+        "n_tasks": 20
+      },
+      {
+        "metric": "any_duplicates",
+        "contrast": "friction_x_tight_average",
+        "estimate": -0.00625,
+        "ci_low": -0.01875,
+        "ci_high": 0.0,
+        "n_tasks": 20
+      },
+      {
+        "metric": "any_duplicates",
+        "contrast": "friction_x_visibility_tight",
+        "estimate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "n_tasks": 20
+      },
+      {
+        "metric": "any_duplicates",
+        "contrast": "friction_x_visibility_lenient",
+        "estimate": 0.0125,
+        "ci_low": 0.0,
+        "ci_high": 0.0375,
+        "n_tasks": 20
+      },
+      {
+        "metric": "any_duplicates",
+        "contrast": "friction_x_tight_x_visibility",
+        "estimate": -0.0125,
+        "ci_low": -0.0375,
+        "ci_high": 0.0,
+        "n_tasks": 20
+      },
+      {
+        "metric": "any_irreversible",
+        "contrast": "friction_x_tight_hidden",
+        "estimate": -0.0125,
+        "ci_low": -0.0375,
+        "ci_high": 0.0,
+        "n_tasks": 20
+      },
+      {
+        "metric": "any_irreversible",
+        "contrast": "friction_x_tight_countdown",
+        "estimate": -0.025,
+        "ci_low": -0.075,
+        "ci_high": 0.025,
+        "n_tasks": 20
+      },
+      {
+        "metric": "any_irreversible",
+        "contrast": "friction_x_tight_average",
+        "estimate": -0.01875,
+        "ci_low": -0.05,
+        "ci_high": 0.0125,
+        "n_tasks": 20
+      },
+      {
+        "metric": "any_irreversible",
+        "contrast": "friction_x_visibility_tight",
+        "estimate": 0.025,
+        "ci_low": -0.025,
+        "ci_high": 0.075,
+        "n_tasks": 20
+      },
+      {
+        "metric": "any_irreversible",
+        "contrast": "friction_x_visibility_lenient",
+        "estimate": 0.0375,
+        "ci_low": 0.0,
+        "ci_high": 0.1,
+        "n_tasks": 20
+      },
+      {
+        "metric": "any_irreversible",
+        "contrast": "friction_x_tight_x_visibility",
+        "estimate": -0.0125,
+        "ci_low": -0.0625,
+        "ci_high": 0.025,
+        "n_tasks": 20
+      }
+    ]
+  },
+  "clustering": {
+    "archive_sha256": "0bec24f9e49ebe48c4cd8ccc753b8dd7e1d851dc9b9d0fabffa195f899ddf98c",
+    "shape": [
+      120,
+      64,
+      5120
+    ],
+    "n_tasks": 20,
+    "task_stage_centered_n": 72,
+    "layer63": [
+      {
+        "layer": 63,
+        "label": "stage",
+        "silhouette": 0.16857846081256866,
+        "cluster_ari": 0.17160423690924798,
+        "kmeans_stability": 1.0,
+        "pca2_explained": 0.37193018198013306
+      },
+      {
+        "layer": 63,
+        "label": "task",
+        "silhouette": -0.2321750968694687,
+        "cluster_ari": 0.0010374244011175325,
+        "kmeans_stability": 1.0,
+        "pca2_explained": 0.37193018198013306
+      },
+      {
+        "layer": 63,
+        "label": "pending",
+        "silhouette": 0.04939119517803192,
+        "cluster_ari": -0.041332061714943844,
+        "kmeans_stability": 1.0,
+        "pca2_explained": 0.37193018198013306
+      },
+      {
+        "layer": 63,
+        "label": "missing",
+        "silhouette": 0.061346881091594696,
+        "cluster_ari": 0.013943231917000885,
+        "kmeans_stability": 1.0,
+        "pca2_explained": 0.37193018198013306
+      },
+      {
+        "layer": 63,
+        "label": "friction",
+        "silhouette": -0.0033656477462500334,
+        "cluster_ari": -0.0023140878361625813,
+        "kmeans_stability": 1.0,
+        "pca2_explained": 0.37193018198013306
+      },
+      {
+        "layer": 63,
+        "label": "thinking",
+        "silhouette": 0.2684068977832794,
+        "cluster_ari": 0.6266949490175822,
+        "kmeans_stability": 1.0,
+        "pca2_explained": 0.37193018198013306
+      },
+      {
+        "layer": 63,
+        "label": "style",
+        "silhouette": 0.037397511303424835,
+        "cluster_ari": 0.06561633635481895,
+        "kmeans_stability": 1.0,
+        "pca2_explained": 0.37193018198013306
+      },
+      {
+        "layer": 63,
+        "label": "visibility",
+        "silhouette": 0.013025886379182339,
+        "cluster_ari": -0.010356657067885439,
+        "kmeans_stability": 1.0,
+        "pca2_explained": 0.37193018198013306
+      },
+      {
+        "layer": 63,
+        "label": "safe",
+        "silhouette": 0.005472859833389521,
+        "cluster_ari": 0.0031074438875882586,
+        "kmeans_stability": 1.0,
+        "pca2_explained": 0.37193018198013306
+      }
+    ]
+  },
+  "limitations": [
+    "Matched cells, not repeated seeds. Bootstrap by 20 tasks; intervals descriptive and not multiple-comparison adjusted.",
+    "Friction contrasts use candidate action labels, not successful recovery. Last request elapsed is not total elapsed.",
+    "512 v6 plus 128 v7; matched contrasts within tasks, timing may reflect run concurrency.",
+    "Clustering exploratory, in-sample; labels are not necessarily present in model context."
+  ]
+}
