@@ -1,0 +1,17 @@
+{
+  "dataset": "yaygomii/AfterClick-Qwen38-640",
+  "revision": "064b16ab13d71ecd012383fa3dae5b5c0df2f921",
+  "episodes": 640,
+  "requests": 16480,
+  "fact_turns": 55873,
+  "distinct_task_facts": 68,
+  "first_explicit_field_entries": 2170,
+  "first_entries_correct_when_present": 2069,
+  "first_entries_wrong_when_absent": 101,
+  "loss_age_distribution": {
+    "9.0": 890,
+    "10.0": 2
+  },
+  "friction_cue_observed": 253,
+  "data_source": "Recorded logical requests, exact text matches; not a neural memory measurement"
+}

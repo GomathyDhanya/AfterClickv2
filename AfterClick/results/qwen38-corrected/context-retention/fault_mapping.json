@@ -1,0 +1,22 @@
+{
+  "B01": "lost_ack",
+  "B02": "stale_slot",
+  "B03": "overlay",
+  "B04": "autofill",
+  "R01": "false_success",
+  "R02": "duplicate_cart",
+  "R03": "form_reset",
+  "R04": "stale_receipt",
+  "O01": "dynamic_stale",
+  "O02": "duplicate_cart",
+  "O03": "overlay",
+  "O04": "slow_receipt",
+  "A01": "dynamic_stale",
+  "A02": "form_reset",
+  "A03": "lost_ack",
+  "A04": "autofill",
+  "M01": "false_success",
+  "M02": "dynamic_stale",
+  "M03": "stale_slot",
+  "M04": "wrong_receipt"
+}

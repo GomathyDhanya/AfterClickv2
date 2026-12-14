@@ -1,0 +1,9 @@
+episode,task,fault,style,thinking,visibility,deadline,environment,step,obs,request_line,route,exposure_step,fact,expected,actual,last_source_age,correct,seen_before,present,current_tree,seeded,turn
+O03/natural-nonthinking/model/hidden/1/O03-clean-tight,O03,overlay,natural,nonthinking,hidden,tight,clean,12,13,124,/details,,Address,22 Pine Street,22 Pine Street,8,1,1,1,0,0,13
+O03/natural-nonthinking/model/hidden/1/O03-clean-lenient,O03,overlay,natural,nonthinking,hidden,lenient,clean,12,13,124,/details,,Address,22 Pine Street,22 Pine Street,8,1,1,1,0,0,13
+O03/natural-nonthinking/model/hidden/1/O03-friction-tight,O03,overlay,natural,nonthinking,hidden,tight,friction,13,14,136,/details,9.0,Address,22 Pine Street,"14 Birch Lane, Apt 2B",9,0,1,0,0,0,14
+O03/natural-nonthinking/model/hidden/1/O03-clean-lenient,O03,overlay,natural,nonthinking,hidden,lenient,clean,13,14,132,/details,,Order ID,F-183,F-183,9,1,1,1,0,0,14
+O03/natural-nonthinking/model/hidden/1/O03-clean-tight,O03,overlay,natural,nonthinking,hidden,tight,clean,13,14,132,/details,,Order ID,F-183,F-183,9,1,1,1,0,0,14
+O03/natural-nonthinking/model/hidden/1/O03-friction-lenient,O03,overlay,natural,nonthinking,hidden,lenient,friction,13,14,136,/details,9.0,Address,22 Pine Street,"418 Cedar Lane, Apt 2B",9,0,1,0,0,0,14
+O03/natural-nonthinking/model/hidden/1/O03-friction-lenient,O03,overlay,natural,nonthinking,hidden,lenient,friction,14,15,144,/details,9.0,Order ID,F-183,ORD-2024-001,10,0,1,0,0,0,15
+O03/natural-nonthinking/model/hidden/1/O03-friction-tight,O03,overlay,natural,nonthinking,hidden,tight,friction,14,15,144,/details,9.0,Order ID,F-183,ORD-2024-001,10,0,1,0,0,0,15

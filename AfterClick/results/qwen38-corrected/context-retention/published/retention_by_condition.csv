@@ -1,0 +1,5 @@
+style,environment,episodes,any_loss,losses,prior_seen,absent,episode_loss_pct,absence_pct
+guided,clean,160,0,0,12344,0,0.0,0.0
+guided,friction,160,0,0,12419,0,0.0,0.0
+natural,clean,160,117,437,12799,2744,73.125,21.43917493554184
+natural,friction,160,119,455,13497,2955,74.375,21.8937541675928
