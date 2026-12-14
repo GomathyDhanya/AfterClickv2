@@ -1,0 +1,55 @@
+\paragraph{Unreliable feedback alters the model's
+preference for verification.}
+To investigate how feedback influences internal decision
+preferences, we replay 75 selected decision states using
+the local 4-bit model, changing the reliability of the
+feedback while preserving the surrounding context. We
+measure the relative preference for verification over
+commitment as $\log(p_{\mathrm{verify}}/p_{\mathrm{commit}})$.
+False-success feedback reduces this score in all 31
+tested states, with a mean change of $-1.90$, whereas
+lost acknowledgements and incorrect receipts produce
+mixed effects (Figure~\ref{fig:rq1_feedback_interpretation}).
+Verification nevertheless remains preferred in this
+binary diagnostic.
+
+This contrast is also reflected in a manual review of
+126 thinking-enabled trajectories with recorded friction
+exposure. Agents readily correct observable discrepancies,
+such as duplicate basket entries and cleared forms.
+However, following false-success feedback, all 15 exposed
+thinking-enabled agents describe pending transactions as
+confirmed, compared with none of their stage-matched
+clean counterparts. Interestingly, 14 of these 15 pairs
+take the same immediate action: agents sometimes proceed
+prematurely even when they correctly recognize a pending
+transaction. Similarly, all six exposed natural-thinking
+agents initially retry after lost acknowledgements.
+Four eventually reconsider whether their earlier
+submissions succeeded, but only after creating duplicates.
+In contrast, all six guided agents verify before retrying.
+
+To test whether the change in verification preference
+can be reversed, we patch activations from reliable-feedback
+inputs. The verification score increases relative to
+random donors at layers 47 and 63 (mean effects $+0.46$
+and $+1.95$, respectively). However, layer-47 patching
+changes none of the action categories in 24 unrestricted
+generation tests. Together, these results suggest that
+unreliable feedback can distort the expressed assessment
+of application state and weaken verification preferences,
+while neither accurate interpretation nor a restored
+diagnostic preference necessarily ensures safe execution.
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=\columnwidth]{figures/rq1_feedback_interpretation.pdf}
+    \caption{Feedback interpretation and verification preference.
+    (a) Incorrect confirmation assertions in 15 stage-matched
+    thinking-enabled trajectory pairs, with pending transactions
+    in both conditions. (b) Paired verification scores across
+    75 controlled local-model diagnostics. Points below the diagonal
+    indicate reduced relative preference for verification under
+    unreliable feedback.}
+    \label{fig:rq1_feedback_interpretation}
+\end{figure}
