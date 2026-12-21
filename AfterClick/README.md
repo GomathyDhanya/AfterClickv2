@@ -1,5 +1,9 @@
 # AfterClick: run the hardened 640-episode rebaseline
 
+To analyze the completed collection, start with the
+[canonical 640-episode dataset](results/qwen38-corrected/DATASET.md).
+The commands below are for collecting new runs.
+
 This quickstart is for the `research/mechanistic-interpretability` branch, using
 Qwen3.8-27B on Tinker. It preserves the 640 historical runs on `main`.
 No local GPU or model weights are required.

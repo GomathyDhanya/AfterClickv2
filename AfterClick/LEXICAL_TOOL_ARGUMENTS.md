@@ -1,9 +1,12 @@
 # v7: schema-aware lexical tool arguments
 
-The 640 completed v6 Qwen3.8 episodes and their evidence are frozen at the
-revisions in [DATASET.md](results/qwen38-v6/DATASET.md). Do not overwrite
-them, replace their labels or pool v6/v7 episodes. This patch changes the
-inference interface, not the application, task prompts, budgets or evaluator.
+The original 640 v6 Qwen3.8 episodes are archived at the revisions in
+[the v6 dataset guide](results/qwen38-v6/DATASET.md). The
+[canonical analysis dataset](results/qwen38-corrected/DATASET.md) uses v7
+episodes for all 32 cells of each of the four affected tasks and retains v6
+episodes for the other 16 tasks. The parser correction applies to the
+inference interface. The reruns use the same application, task prompts,
+budgets, and evaluator.
 
 ## Observed evidence (operator's offline forensic run, 2026-12-09)
 
@@ -87,11 +90,13 @@ for task in A02 B03 M02 M03; do
 done
 ```
 
-Default output: workflow-lexical-v7-tinker-qwen38-640. Compare v7 only
-against matching v6 cells. Record the number of restored and unresolved
-arguments before interpreting success differences. If the interface
-correction materially changes outcomes, run the complete *separate* v7
-factorial baseline before claiming an overall corrected success rate.
-Do not overwrite the frozen v6 evidence or treat the 128 targeted tasks as
-an independently sampled benchmark. Full-export behavioral analysis
-requires all 640 cells and rejects mixed harness versions.
+The default output directory is `workflow-lexical-v7-tinker-qwen38-640`.
+For a before/after comparison, match rerun episodes to the original v6 cells
+and report restored and unresolved arguments. The targeted rerun covers 128
+episodes from four tasks. Changes in serving concurrency limit the
+interpretation of before/after comparisons.
+
+Use the [canonical release](results/qwen38-corrected/DATASET.md) for aggregate
+behavioral results. It supplies one episode per cell and a manifest that
+validates the four whole-task replacements. Behavioral analysis requires
+all 640 cells and checks both harness versions against that manifest.

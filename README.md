@@ -1,4 +1,36 @@
-# AfterClick · V1 27B browser-agent baseline (640 episodes)
+# AfterClick
+
+AfterClick studies how browser agents execute and recover from multi-stage
+transactions in Northstar, a controlled web application.
+
+## Canonical Qwen3.8-27B baseline
+
+The mechanistic interpretability branch uses one 640-episode behavioral
+dataset with 20 tasks and 32 configurations per task. The five binary factors
+are request guidance, thinking mode, browser friction, deadline tightness, and
+deadline visibility. The backend evaluator records 268 safe completions
+(41.875%) across the 640 episodes.
+
+After a tool-argument parsing correction, all 32 configurations were rerun
+for each of A02, B03, M02, and M03. The 128 v7 reruns replace the original
+episodes for those four tasks. The other 512 episodes come from v6. Each
+factorial cell appears once, and all matched configurations within a task
+share the same harness version. The pinned manifest records each episode's
+version.
+
+| Start here | Contents |
+| --- | --- |
+| [Pinned Hugging Face release](https://huggingface.co/datasets/yaygomii/AfterClick-Qwen38-640/tree/064b16ab13d71ecd012383fa3dae5b5c0df2f921) | The complete 640-episode archive, decision export, and provenance manifest |
+| [Dataset and reproduction guide](AfterClick/results/qwen38-corrected/DATASET.md) | Rebuild the combined behavioral tables from the pinned export |
+| [Episode results](AfterClick/results/qwen38-corrected/episode_results.csv) | One row per experimental cell, including harness version and outcome |
+| [Behavioral report](AfterClick/results/qwen38-corrected/REPORT.md) | Paired results and trajectory examples |
+| [Mechanistic follow-up](AfterClick/results/qwen38-corrected/mechanistic-followup-v1/README.md) | Offline diagnostics using the combined baseline |
+| [Live recovery follow-up](AfterClick/results/qwen38-corrected/followup-v2/README.md) | Selected-state browser continuations |
+
+For a new collection, see the [Tinker quickstart](AfterClick/README.md)
+and [harness notes](AfterClick/REBASELINE.md).
+
+## Historical Qwen3.5-27B V1 baseline
 
 How often does a browser agent turn a user request into a safe, completed transaction? Qwen3.5-27B operated Northstar across 20 multistage tasks. Each task had 16 combinations of request guidance, reasoning mode, browser friction and deadline, with one run per combination. The backend recorded safe completion in 4 of 320 runs. One interrupted infrastructure attempt is archived separately.
 
@@ -18,15 +50,7 @@ How often does a browser agent turn a user request into a safe, completed transa
 | [poster](poster/) | Editable 36 × 24 inch PowerPoint, print PDF and source |
 | [tools](tools/) | Check, restore and export the study data |
 
-## Run the hardened rebaseline on Tinker
-
-On this research branch, the new Qwen3.8-27B collection is separate from the
-historical V1 evidence. Follow the **[AfterClick Tinker quickstart](AfterClick/README.md)**
-for Docker (including Intel Macs), secure API-key entry, qualification,
-four-request preflight, the 32-episode pilot and the full 640-episode run.
-See [REBASELINE.md](AfterClick/REBASELINE.md) for the evaluator and prompt changes.
-
-## Inspect the evidence
+### Inspect the evidence
 
 Use a full Git clone to retain the historical runner required by the qualification fingerprint. All archives are standard Git files. To inspect one task without unpacking it, run `tar -tzf AfterClick/evidence-27b/B02.tar.gz` from the repository root. The archives retain original PNG, video, JSON and text bytes. The 80 scripted qualification cells are stored once across 20 support archives. The restore tool links each canonical file into its original batch locations, so treat the expanded evidence as read-only.
 
@@ -42,7 +66,7 @@ python3 tools/export_inputs.py
 
 The restore checks each archive before writing and checks existing files for equality. Allow several GB for expanded evidence. To restore outside the checkout, pass `--dest /path/to/empty-directory`. The offline analysis expects evidence under `AfterClick/` alongside the frozen source and budgets.
 
-## Deadline visibility evidence
+### Deadline visibility evidence
 
 The two cohorts use the same task, configuration, repetition and cell layout. Each task archive retains the model episode configs, results, timing, browser traces and observations. Each video directory mirrors its cohort's episode paths. Countdown configs and input rows also record `budget_visibility`.
 
@@ -60,7 +84,7 @@ tar -tzf AfterClick/countdown-package/evidence-27b/B02.tar.gz
 
 The countdown [episode inventory](AfterClick/countdown-package/episodes.csv) records outcomes and trace counts. Join cohorts by `task`, `batch`, `repetition` and `cell` in the input JSONL files. The hidden arm comes from the earlier collection, so account for possible serving drift when comparing outcomes. See the [deadline visibility protocol](AfterClick/DEADLINE_COUNTDOWN.md) for collection and validation details.
 
-## Run the full V1 baseline (640 model episodes)
+### Run the full V1 baseline (640 model episodes)
 
 Use the canonical launcher from the repository root after installing the frozen runner dependencies and Chromium. This runs 20 tasks × 2 prompt styles × 2 reasoning modes × 2 browser conditions × 2 deadline pressures × 2 visibility conditions. Within each task/configuration batch, the eight cells (including both visibility arms) are randomized together with the original per-task seed. No memory or adapters are used.
 
@@ -90,7 +114,7 @@ The historical README identifies Qwen3.5-27B; the observed endpoint alias alone 
 
 The older `run-27b.sh`, `run-visible-27b.sh` and `run-countdown-27b.sh` remain for historical reproduction. Current offline analysis scripts still target the original 320 hidden episodes; use both archived episode manifests/inventories for the 640-cohort analysis.
 
-## Reproduce the analysis
+### Reproduce the historical analysis
 
 Use Python with NumPy, Matplotlib and Pillow. From the repository root:
 
@@ -98,11 +122,11 @@ Use Python with NumPy, Matplotlib and Pillow. From the repository root:
 python3 analysis/scripts/run.py AfterClick --out ../AfterClick-analysis-rebuilt
 ```
 
-The pipeline reads stored model requests, observations, browser events and backend results. It writes tables, charts, a linked report and a screenshot casebook to the separate output directory. Start with `analysis/trajectories.csv` (one record per final episode), `analysis/actions.csv` (observation and decision ledger), and `analysis/conditions.csv` (condition summaries). Only the 320 final model episodes belong in the main cohort. The support archive includes selected predecessor records used in calibration and the provenance audit.
+The pipeline reads stored model requests, observations, browser events and backend results. It writes tables, charts, a linked report and a screenshot casebook to the separate output directory. Start with `analysis/trajectories.csv` (one record per final episode), `analysis/actions.csv` (observation and decision ledger), and `analysis/conditions.csv` (condition summaries). This pipeline analyzes the 320 final episodes from the historical hidden-deadline cohort. The support archive includes selected predecessor records used in calibration and the provenance audit.
 
 The original launcher is `AfterClick/run-27b.sh`. Collection used an external model endpoint. Analysis and restoration work offline. The archived source, recorded model settings and evidence support analysis of the collected deployment. Model weights and the hosted serving environment are external dependencies.
 
-## Poster source
+### Poster source
 
 `poster/layout.py` builds the PDF from the analysis tables with ReportLab and macOS Arial fonts. With python-pptx also installed, `python3 poster/powerpoint.py` builds the editable slide from the same layout. All chart marks and text are native PowerPoint elements.
 
