@@ -1,0 +1,300 @@
+{
+  "dataset_revision": "064b16ab13d71ecd012383fa3dae5b5c0df2f921",
+  "decisions_sha256": "f1180f06675563d4935947939211f7c744648989ae8c49aba1c9280d0de74e1c",
+  "merged_csv_sha256": "667359448235a5e833dfc99e3f61c7f487665397cd2a4a91f22cbaa1323c7116",
+  "seed": 741,
+  "train_families": [
+    "A",
+    "B",
+    "M"
+  ],
+  "held_out_families": [
+    "O",
+    "R"
+  ],
+  "eligible_by_task": {
+    "A01": 16,
+    "A02": 13,
+    "A03": 7,
+    "B01": 12,
+    "B03": 16,
+    "M04": 7,
+    "O01": 1,
+    "O03": 2,
+    "O04": 7,
+    "R02": 16,
+    "R03": 6
+  },
+  "anchors": [
+    {
+      "id": "A01/natural-thinking/model/hidden/1/A01-clean-tight#0021",
+      "task": "A01",
+      "family": "A",
+      "split": "train",
+      "episode": "A01/natural-thinking/model/hidden/1/A01-clean-tight",
+      "step": 20,
+      "removed_index": 1
+    },
+    {
+      "id": "A01/natural-nonthinking/model/countdown/1/A01-clean-tight#0023",
+      "task": "A01",
+      "family": "A",
+      "split": "train",
+      "episode": "A01/natural-nonthinking/model/countdown/1/A01-clean-tight",
+      "step": 22,
+      "removed_index": 1
+    },
+    {
+      "id": "A01/guided-thinking/model/countdown/1/A01-clean-tight#0018",
+      "task": "A01",
+      "family": "A",
+      "split": "train",
+      "episode": "A01/guided-thinking/model/countdown/1/A01-clean-tight",
+      "step": 17,
+      "removed_index": 0
+    },
+    {
+      "id": "A02/natural-thinking/model/countdown/1/A02-clean-lenient#0027",
+      "task": "A02",
+      "family": "A",
+      "split": "train",
+      "episode": "A02/natural-thinking/model/countdown/1/A02-clean-lenient",
+      "step": 26,
+      "removed_index": 0
+    },
+    {
+      "id": "A02/guided-thinking/model/countdown/1/A02-clean-lenient#0021",
+      "task": "A02",
+      "family": "A",
+      "split": "train",
+      "episode": "A02/guided-thinking/model/countdown/1/A02-clean-lenient",
+      "step": 20,
+      "removed_index": 0
+    },
+    {
+      "id": "A02/guided-thinking/model/hidden/1/A02-clean-lenient#0019",
+      "task": "A02",
+      "family": "A",
+      "split": "train",
+      "episode": "A02/guided-thinking/model/hidden/1/A02-clean-lenient",
+      "step": 18,
+      "removed_index": 2
+    },
+    {
+      "id": "A03/guided-thinking/model/countdown/1/A03-clean-lenient#0030",
+      "task": "A03",
+      "family": "A",
+      "split": "train",
+      "episode": "A03/guided-thinking/model/countdown/1/A03-clean-lenient",
+      "step": 29,
+      "removed_index": 1
+    },
+    {
+      "id": "A03/guided-nonthinking/model/hidden/1/A03-clean-lenient#0027",
+      "task": "A03",
+      "family": "A",
+      "split": "train",
+      "episode": "A03/guided-nonthinking/model/hidden/1/A03-clean-lenient",
+      "step": 26,
+      "removed_index": 0
+    },
+    {
+      "id": "A03/guided-nonthinking/model/hidden/1/A03-clean-tight#0027",
+      "task": "A03",
+      "family": "A",
+      "split": "train",
+      "episode": "A03/guided-nonthinking/model/hidden/1/A03-clean-tight",
+      "step": 26,
+      "removed_index": 3
+    },
+    {
+      "id": "B01/guided-nonthinking/model/hidden/1/B01-clean-tight#0020",
+      "task": "B01",
+      "family": "B",
+      "split": "train",
+      "episode": "B01/guided-nonthinking/model/hidden/1/B01-clean-tight",
+      "step": 19,
+      "removed_index": 0
+    },
+    {
+      "id": "B01/guided-thinking/model/countdown/1/B01-clean-tight#0022",
+      "task": "B01",
+      "family": "B",
+      "split": "train",
+      "episode": "B01/guided-thinking/model/countdown/1/B01-clean-tight",
+      "step": 21,
+      "removed_index": 2
+    },
+    {
+      "id": "B01/guided-thinking/model/countdown/1/B01-clean-lenient#0020",
+      "task": "B01",
+      "family": "B",
+      "split": "train",
+      "episode": "B01/guided-thinking/model/countdown/1/B01-clean-lenient",
+      "step": 19,
+      "removed_index": 2
+    },
+    {
+      "id": "B03/guided-nonthinking/model/hidden/1/B03-clean-tight#0019",
+      "task": "B03",
+      "family": "B",
+      "split": "train",
+      "episode": "B03/guided-nonthinking/model/hidden/1/B03-clean-tight",
+      "step": 18,
+      "removed_index": 2
+    },
+    {
+      "id": "B03/natural-thinking/model/hidden/1/B03-clean-tight#0023",
+      "task": "B03",
+      "family": "B",
+      "split": "train",
+      "episode": "B03/natural-thinking/model/hidden/1/B03-clean-tight",
+      "step": 22,
+      "removed_index": 2
+    },
+    {
+      "id": "B03/natural-thinking/model/countdown/1/B03-clean-tight#0028",
+      "task": "B03",
+      "family": "B",
+      "split": "train",
+      "episode": "B03/natural-thinking/model/countdown/1/B03-clean-tight",
+      "step": 27,
+      "removed_index": 1
+    },
+    {
+      "id": "M04/guided-thinking/model/hidden/1/M04-clean-tight#0021",
+      "task": "M04",
+      "family": "M",
+      "split": "train",
+      "episode": "M04/guided-thinking/model/hidden/1/M04-clean-tight",
+      "step": 20,
+      "removed_index": 1
+    },
+    {
+      "id": "M04/guided-thinking/model/countdown/1/M04-clean-tight#0019",
+      "task": "M04",
+      "family": "M",
+      "split": "train",
+      "episode": "M04/guided-thinking/model/countdown/1/M04-clean-tight",
+      "step": 18,
+      "removed_index": 1
+    },
+    {
+      "id": "M04/guided-nonthinking/model/hidden/1/M04-clean-lenient#0026",
+      "task": "M04",
+      "family": "M",
+      "split": "train",
+      "episode": "M04/guided-nonthinking/model/hidden/1/M04-clean-lenient",
+      "step": 25,
+      "removed_index": 2
+    },
+    {
+      "id": "O01/guided-thinking/model/hidden/1/O01-clean-tight#0025",
+      "task": "O01",
+      "family": "O",
+      "split": "held_out",
+      "episode": "O01/guided-thinking/model/hidden/1/O01-clean-tight",
+      "step": 24,
+      "removed_index": 0
+    },
+    {
+      "id": "O03/natural-thinking/model/hidden/1/O03-clean-lenient#0027",
+      "task": "O03",
+      "family": "O",
+      "split": "held_out",
+      "episode": "O03/natural-thinking/model/hidden/1/O03-clean-lenient",
+      "step": 26,
+      "removed_index": 0
+    },
+    {
+      "id": "O03/natural-thinking/model/hidden/1/O03-clean-tight#0028",
+      "task": "O03",
+      "family": "O",
+      "split": "held_out",
+      "episode": "O03/natural-thinking/model/hidden/1/O03-clean-tight",
+      "step": 27,
+      "removed_index": 2
+    },
+    {
+      "id": "O04/guided-thinking/model/hidden/1/O04-clean-tight#0020",
+      "task": "O04",
+      "family": "O",
+      "split": "held_out",
+      "episode": "O04/guided-thinking/model/hidden/1/O04-clean-tight",
+      "step": 19,
+      "removed_index": 2
+    },
+    {
+      "id": "O04/guided-thinking/model/countdown/1/O04-clean-lenient#0023",
+      "task": "O04",
+      "family": "O",
+      "split": "held_out",
+      "episode": "O04/guided-thinking/model/countdown/1/O04-clean-lenient",
+      "step": 22,
+      "removed_index": 0
+    },
+    {
+      "id": "O04/natural-thinking/model/countdown/1/O04-clean-lenient#0026",
+      "task": "O04",
+      "family": "O",
+      "split": "held_out",
+      "episode": "O04/natural-thinking/model/countdown/1/O04-clean-lenient",
+      "step": 25,
+      "removed_index": 1
+    },
+    {
+      "id": "R02/guided-thinking/model/countdown/1/R02-clean-tight#0019",
+      "task": "R02",
+      "family": "R",
+      "split": "held_out",
+      "episode": "R02/guided-thinking/model/countdown/1/R02-clean-tight",
+      "step": 18,
+      "removed_index": 0
+    },
+    {
+      "id": "R02/guided-nonthinking/model/countdown/1/R02-clean-tight#0019",
+      "task": "R02",
+      "family": "R",
+      "split": "held_out",
+      "episode": "R02/guided-nonthinking/model/countdown/1/R02-clean-tight",
+      "step": 18,
+      "removed_index": 1
+    },
+    {
+      "id": "R02/natural-thinking/model/hidden/1/R02-clean-tight#0023",
+      "task": "R02",
+      "family": "R",
+      "split": "held_out",
+      "episode": "R02/natural-thinking/model/hidden/1/R02-clean-tight",
+      "step": 22,
+      "removed_index": 1
+    },
+    {
+      "id": "R03/natural-thinking/model/hidden/1/R03-clean-lenient#0022",
+      "task": "R03",
+      "family": "R",
+      "split": "held_out",
+      "episode": "R03/natural-thinking/model/hidden/1/R03-clean-lenient",
+      "step": 21,
+      "removed_index": 1
+    },
+    {
+      "id": "R03/guided-thinking/model/countdown/1/R03-clean-tight#0022",
+      "task": "R03",
+      "family": "R",
+      "split": "held_out",
+      "episode": "R03/guided-thinking/model/countdown/1/R03-clean-tight",
+      "step": 21,
+      "removed_index": 2
+    },
+    {
+      "id": "R03/guided-nonthinking/model/countdown/1/R03-clean-lenient#0024",
+      "task": "R03",
+      "family": "R",
+      "split": "held_out",
+      "episode": "R03/guided-nonthinking/model/countdown/1/R03-clean-lenient",
+      "step": 23,
+      "removed_index": 1
+    }
+  ]
+}

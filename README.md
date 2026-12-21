@@ -27,6 +27,7 @@ version.
 | [Behavioral report](AfterClick/results/qwen38-corrected/REPORT.md) | Paired results and trajectory examples |
 | [Mechanistic follow-up](AfterClick/results/qwen38-corrected/mechanistic-followup-v1/README.md) | Offline diagnostics using the combined baseline |
 | [Live recovery follow-up](AfterClick/results/qwen38-corrected/followup-v2/README.md) | Selected-state browser continuations |
+| [Held-out verify-or-proceed experiment](AfterClick/results/qwen38-corrected/followup-v2/VERIFY_PROCEED.md) | Matched checkout states, activation controls, and browser outcomes |
 
 For a new collection, see the [Tinker quickstart](AfterClick/README.md)
 and [harness notes](AfterClick/REBASELINE.md).

@@ -34,12 +34,19 @@ def messages_for(payload):
     return messages
 
 
-def load_model(model_id, revision):
+def load_model(model_id, revision, *, precision="bf16"):
     import torch
     from transformers import AutoProcessor, AutoModelForImageTextToText
+    options = {}
+    if precision == "nf4":
+        from transformers import BitsAndBytesConfig
+        options["quantization_config"] = BitsAndBytesConfig(
+            load_in_4bit=True, bnb_4bit_quant_type="nf4", bnb_4bit_compute_dtype=torch.bfloat16)
+    elif precision != "bf16":
+        raise ValueError(f"Unsupported precision: {precision}")
     processor = AutoProcessor.from_pretrained(model_id, revision=revision)
     model = AutoModelForImageTextToText.from_pretrained(model_id, revision=revision,
-                    torch_dtype=torch.bfloat16, device_map="auto").eval()
+                    torch_dtype=torch.bfloat16, device_map="auto", **options).eval()
     return processor, model
 
 

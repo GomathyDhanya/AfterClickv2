@@ -82,7 +82,7 @@ def fetch(root,rel):
   tmp.replace(p)
  return p
 
-def check(browser,anchor,rr,data,out,deep=False,continuation=None):
+def check(browser,anchor,rr,data,out,deep=False,continuation=None,*,on_semantic_restore=None):
  ep=anchor['episode'];target=next(r for r in rr if r['episode']+'#'+r['observation_id']==anchor['id']);cfg=json.loads(fetch(data,ep+'/config.json').read_text());result=json.loads(fetch(data,ep+'/result.json').read_text());expected_aria=fetch(data,ep+'/observations/'+target['observation_id']+'.txt').read_text()
  clock=Clock();w=Workflow(BY_ID[target['task']],cfg['friction'],cfg['deadline'],clock=clock,recovery=cfg['recovery']);w.external_at=cfg['external_at']; prefix=[r for r in rr if r['step']<target['step']];mismatch=[];issue=[];events=result['events']
  with serve(w) as url,browser.new_context(viewport={'width':1100,'height':850}) as ctx:
@@ -121,6 +121,8 @@ def check(browser,anchor,rr,data,out,deep=False,continuation=None):
    report['deep_passed']=bool(p.get('event_ledger',{}).get('matches') and p.get('pixels_identical') and p.get('same_full_harness_source'))
   if continuation is not None and report.get('deep_passed'):
    report['continuation']=continuation(anchor,prefix+[target],cfg,w,page,clock,dest,report)
+  if on_semantic_restore is not None and report['passed']:
+   report['measurement']=on_semantic_restore(cfg,w,page,replay_clock,report)
   return report
 
 def main():

@@ -34,20 +34,22 @@ def stop_patterns(values, tokenizer):
 
 
 class LocalBackend:
-    def __init__(self, model_id, revision, direction, alpha):
+    def __init__(self, model_id, revision, direction=None, alpha=0, *, precision="bf16"):
         import torch
         if not torch.cuda.is_available():
             raise RuntimeError("CUDA required")
         from tinker_cookbook import renderers
         self.model_id,self.revision,self.alpha=model_id,revision,alpha
-        self.vector,self.metadata=load_direction(direction,model_id,revision)
-        self.processor,self.model=load_model(model_id,revision)
-        self.layer=layers_for(self.model)[self.metadata["layer"]]
+        self.precision=precision
+        self.metadata=None
+        if direction is not None:
+            self.vector,self.metadata=load_direction(direction,model_id,revision)
+        self.processor,self.model=load_model(model_id,revision,precision=precision)
         self.renderers={effort:renderers.get_renderer(name,self.processor.tokenizer,
                          image_processor=self.processor.image_processor,model_name=model_id)
                         for effort,name in RENDERERS.items()}
 
-    def complete(self,payload):
+    def complete(self,payload,*,intervention=None):
         import torch
         from transformers import StoppingCriteria, StoppingCriteriaList
         effort=payload.get("reasoning_effort")
@@ -73,13 +75,19 @@ class LocalBackend:
             def __call__(self,input_ids,scores,**kwargs):
                 return torch.tensor([matched(row[n:].tolist()) for row in input_ids],
                                     device=input_ids.device,dtype=torch.bool)
-        handle=self.layer.register_forward_hook(prefill_hook(self.vector,self.alpha))
+        if intervention is None and self.metadata is not None:
+            intervention=(self.metadata["layer"],prefill_hook(self.vector,self.alpha))
+        handle=None
+        if intervention is not None:
+            layer,hook=intervention
+            handle=layers_for(self.model)[layer].register_forward_hook(hook)
         try:
             with torch.inference_mode():
                 output=self.model.generate(**inp,max_new_tokens=max_tokens,do_sample=False,
                     use_cache=True,stopping_criteria=StoppingCriteriaList([Stop()]))
         finally:
-            handle.remove()
+            if handle is not None:
+                handle.remove()
         tokens=output[0,n:].tolist()
         stopped=matched(tokens)
         try:
@@ -92,9 +100,11 @@ class LocalBackend:
                     tools=payload["tools"],tokenizer=self.processor.tokenizer)
         # Keep the existing response schema, but do not label local output as Tinker.
         metadata=raw.pop("tinker")
-        raw["local_steering"]={**metadata,"revision":self.revision,"alpha":self.alpha,
-            "layer":self.metadata["layer"],"direction_sha256":self.metadata["archive_sha256"],
-            "kind":self.metadata["kind"],"held_out_tasks":self.metadata["held_out_tasks"]}
+        raw["local_steering"]={**metadata,"revision":self.revision,"precision":self.precision}
+        if self.metadata is not None:
+            raw["local_steering"].update(alpha=self.alpha,layer=self.metadata["layer"],
+                direction_sha256=self.metadata["archive_sha256"],kind=self.metadata["kind"],
+                held_out_tasks=self.metadata["held_out_tasks"])
         return raw
 
 
