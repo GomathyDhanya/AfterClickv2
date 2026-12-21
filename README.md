@@ -5,6 +5,8 @@ transactions in Northstar, a controlled web application.
 
 ## Canonical Qwen3.8-27B baseline
 
+[Download the merged 640-episode CSV](dataset/afterclick-qwen38-640.csv).
+
 The mechanistic interpretability branch uses one 640-episode behavioral
 dataset with 20 tasks and 32 configurations per task. The five binary factors
 are request guidance, thinking mode, browser friction, deadline tightness, and
@@ -22,7 +24,6 @@ version.
 | --- | --- |
 | [Pinned Hugging Face release](https://huggingface.co/datasets/yaygomii/AfterClick-Qwen38-640/tree/064b16ab13d71ecd012383fa3dae5b5c0df2f921) | The complete 640-episode archive, decision export, and provenance manifest |
 | [Dataset and reproduction guide](AfterClick/results/qwen38-corrected/DATASET.md) | Rebuild the combined behavioral tables from the pinned export |
-| [Episode results](AfterClick/results/qwen38-corrected/episode_results.csv) | One row per experimental cell, including harness version and outcome |
 | [Behavioral report](AfterClick/results/qwen38-corrected/REPORT.md) | Paired results and trajectory examples |
 | [Mechanistic follow-up](AfterClick/results/qwen38-corrected/mechanistic-followup-v1/README.md) | Offline diagnostics using the combined baseline |
 | [Live recovery follow-up](AfterClick/results/qwen38-corrected/followup-v2/README.md) | Selected-state browser continuations |
